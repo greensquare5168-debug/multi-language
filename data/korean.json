@@ -2197,9 +2197,9 @@
    "src": "mymemory"
   },
   "船": {
-   "ko": "보트",
-   "ro": "boteu",
-   "src": "mymemory"
+   "ko": "선",
+   "ro": "seon",
+   "src": "llm"
   },
   "筏": {
    "ko": "뗏목",
