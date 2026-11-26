@@ -1987,9 +1987,9 @@
    "src": "wiki"
   },
   "施救車": {
-   "ko": "구조트럭",
-   "ro": "gujoteureok",
-   "src": "mymemory"
+   "ko": "구조차",
+   "ro": "gujocha",
+   "src": "llm"
   },
   "吊卡車": {
    "ko": "호이스트트럭",
@@ -3749,14 +3749,14 @@
    "src": "llm"
   },
   "海獅": {
-   "ko": "바다사자",
-   "ro": "badasaja",
-   "src": "mymemory"
+   "ko": "해사자",
+   "ro": "haesaja",
+   "src": "llm"
   },
   "海象": {
-   "ko": "왈러스",
-   "ro": "walreoseu",
-   "src": "mymemory"
+   "ko": "해바라기",
+   "ro": "haebaragi",
+   "src": "llm"
   },
   "海豚": {
    "ko": "돌고래",
