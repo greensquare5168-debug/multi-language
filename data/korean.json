@@ -2317,9 +2317,9 @@
    "src": "llm"
   },
   "嘟嘟車": {
-   "ko": "툭툭",
-   "ro": "tuktuk",
-   "src": "mymemory"
+   "ko": "투크",
+   "ro": "tukeu",
+   "src": "llm"
   },
   "貢多拉": {
    "ko": "곤돌라",
@@ -3659,9 +3659,9 @@
    "src": "mymemory"
   },
   "山羊": {
-   "ko": "염소",
-   "ro": "yeomso",
-   "src": "mymemory"
+   "ko": "양",
+   "ro": "yang",
+   "src": "llm"
   },
   "馬": {
    "ko": "말",
