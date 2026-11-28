@@ -637,9 +637,9 @@
    "src": "wiki"
   },
   "早上": {
-   "ko": "오전",
-   "ro": "ojeon",
-   "src": "mymemory"
+   "ko": "아침",
+   "ro": "achim",
+   "src": "llm"
   },
   "中午": {
    "ko": "한낮",
@@ -978,9 +978,9 @@
    "src": "llm"
   },
   "溜冰": {
-   "ko": "아이스스케이팅",
-   "ro": "aiseuseukeiting",
-   "src": "mymemory"
+   "ko": "스케이팅",
+   "ro": "seukeiting",
+   "src": "llm"
   },
   "曲棍球": {
    "ko": "하키",
@@ -2508,9 +2508,9 @@
    "src": "llm"
   },
   "大怒神": {
-   "ko": "분노의신",
-   "ro": "bunnouisin",
-   "src": "mymemory"
+   "ko": "분노의",
+   "ro": "bunnoui",
+   "src": "llm"
   }
  },
  "居家空間": {
