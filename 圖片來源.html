@@ -50,6 +50,21 @@ a{color:#1f6b3a}
   .site-head .head-row .topnav{margin-left:10px;gap:10px}
   .site-head .head-row .navbtn{font-size:13px;padding:8px 4px}
 }
+
+/* 2026-12-03 21:26 孝瓏：已登入 → 「名字 ▾」取代登入/註冊 */
+.site-head .head-row .authchip.user{position:relative;display:inline-flex;align-items:center}
+.site-head .head-row .authchip.user .userbtn{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;
+  padding:6px 2px;font-size:15px;font-weight:600;color:#1f2733;cursor:pointer;font-family:inherit;line-height:1.2}
+.site-head .head-row .authchip.user .userbtn:hover{color:#1a7f37;background:transparent}
+.site-head .head-row .authchip.user .ucaret{font-size:10px;color:#15803d;display:inline-block;line-height:1}
+.site-head .head-row .authchip.user.open .ucaret{transform:rotate(180deg)}
+.site-head .head-row .authchip.user .usermenu{display:none;position:absolute;right:0;top:calc(100% + 6px);min-width:132px;
+  background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(16,24,40,.14);padding:6px;z-index:80}
+.site-head .head-row .authchip.user.open .usermenu{display:block}
+.site-head .head-row .authchip.user .usermenu a{display:block;padding:9px 12px;border-radius:8px;color:#1f2733 !important;font-size:14px;text-decoration:none;white-space:nowrap}
+.site-head .head-row .authchip.user .usermenu a:hover{background:#f2f6fb;color:#1a7f37 !important}
+.site-head .head-row .authchip.user .usermenu a.ulogout{color:#b42318 !important}
+.site-head .head-row .authchip.user .usermenu a.ulogout:hover{background:#fff2f0}
 </style>
 <header class="site-head"><div class="wrap head-row">
   <a class="site-name" href="https://greensquare5168-debug.github.io/music-library/index.html">知識平台網</a><a class="brand" href="https://greensquare5168-debug.github.io/music-library/index.html">圖書館音樂研究所</a>
@@ -94,4 +109,4 @@ Häggström,</td><td>Public domain</td><td><a href="https://en.wikipedia.org/wik
 
 Diego Delso
 ninara</td><td>CC BY 2.0</td><td><a href="https://en.wikipedia.org/wiki/Ostrich" target="_blank" rel="noopener">Commons</a></td></tr><tr><td><img src="img/words/鳥類/005.jpg" alt="鳥類｜鴛鴦" loading="lazy"></td><td>鳥類｜鴛鴦</td><td class=t>Pair of mandarin ducks.jpg</td><td>Francis C. Franklin</td><td>CC BY-SA 3.0</td><td><a href="https://en.wikipedia.org/wiki/Mandarin_duck" target="_blank" rel="noopener">Commons</a></td></tr><tr><td><img src="img/words/鳥類/002.jpg" alt="鳥類｜鴨子" loading="lazy"></td><td>鳥類｜鴨子</td><td class=t>Bucephala-albeola-010.jpg</td><td>Mdf</td><td>CC BY-SA 3.0</td><td><a href="https://en.wikipedia.org/wiki/Duck" target="_blank" rel="noopener">Commons</a></td></tr><tr><td><img src="img/words/鳥類/031.jpg" alt="鳥類｜鴯鶓" loading="lazy"></td><td>鳥類｜鴯鶓</td><td class=t>HeadofEmu.jpg</td><td>Relativity</td><td>CC0</td><td><a href="https://commons.wikimedia.org/wiki/File:HeadofEmu.jpg" target="_blank" rel="noopener">Commons</a></td></tr><tr><td><img src="img/words/鳥類/006.jpg" alt="鳥類｜鴿子" loading="lazy"></td><td>鳥類｜鴿子</td><td class=t>Treron vernans male - Kent Ridge Park.jpg</td><td>JJ Harrison (https://tiny.jjharrison.com.au/t/3rUZckpXLJTJuAko)</td><td>CC BY-SA 4.0</td><td><a href="https://en.wikipedia.org/wiki/Columbidae" target="_blank" rel="noopener">Commons</a></td></tr><tr><td><img src="img/words/鳥類/003.jpg" alt="鳥類｜鵝" loading="lazy"></td><td>鳥類｜鵝</td><td class=t>Anser anser 1 (Piotr Kuczynski) (cropped).jpg</td><td>Piotr Kuczynski</td><td>CC BY-SA 3.0</td><td><a href="https://en.wikipedia.org/wiki/Goose" target="_blank" rel="noopener">Commons</a></td></tr><tr><td><img src="img/words/鳥類/022.jpg" alt="鳥類｜鸚鵡" loading="lazy"></td><td>鳥類｜鸚鵡</td><td class=t>Rainbow lorikeet (Trichoglossus moluccanus moluccanus) Sydney.jpg</td><td>Charles J. Sharp</td><td>CC BY-SA 4.0</td><td><a href="https://en.wikipedia.org/wiki/Parrot" target="_blank" rel="noopener">Commons</a></td></tr><tr><td><img src="img/words/鳥類/007.jpg" alt="鳥類｜麻雀" loading="lazy"></td><td>鳥類｜麻雀</td><td class=t>Tree Sparrow Japan Flip.jpg</td><td>Laitche</td><td>Public domain</td><td><a href="https://zh.wikipedia.org/wiki/%E9%BA%BB%E9%9B%80" target="_blank" rel="noopener">Commons</a></td></tr></tbody></table>
-</div></body></html>
+</div><script src="https://greensquare5168-debug.github.io/music-library/supabase-config.js"></script><script src="auth.js?v=1"></script></body></html>

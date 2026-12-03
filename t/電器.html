@@ -162,6 +162,21 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
   .site-head .head-row .topnav{margin-left:10px;gap:10px}
   .site-head .head-row .navbtn{font-size:13px;padding:8px 4px}
 }
+
+/* 2026-12-03 21:26 孝瓏：已登入 → 「名字 ▾」取代登入/註冊 */
+.site-head .head-row .authchip.user{position:relative;display:inline-flex;align-items:center}
+.site-head .head-row .authchip.user .userbtn{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;
+  padding:6px 2px;font-size:15px;font-weight:600;color:#1f2733;cursor:pointer;font-family:inherit;line-height:1.2}
+.site-head .head-row .authchip.user .userbtn:hover{color:#1a7f37;background:transparent}
+.site-head .head-row .authchip.user .ucaret{font-size:10px;color:#15803d;display:inline-block;line-height:1}
+.site-head .head-row .authchip.user.open .ucaret{transform:rotate(180deg)}
+.site-head .head-row .authchip.user .usermenu{display:none;position:absolute;right:0;top:calc(100% + 6px);min-width:132px;
+  background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(16,24,40,.14);padding:6px;z-index:80}
+.site-head .head-row .authchip.user.open .usermenu{display:block}
+.site-head .head-row .authchip.user .usermenu a{display:block;padding:9px 12px;border-radius:8px;color:#1f2733 !important;font-size:14px;text-decoration:none;white-space:nowrap}
+.site-head .head-row .authchip.user .usermenu a:hover{background:#f2f6fb;color:#1a7f37 !important}
+.site-head .head-row .authchip.user .usermenu a.ulogout{color:#b42318 !important}
+.site-head .head-row .authchip.user .usermenu a.ulogout:hover{background:#fff2f0}
 </style>
 <header class="site-head"><div class="wrap head-row">
   <a class="site-name" href="https://greensquare5168-debug.github.io/music-library/index.html">知識平台網</a><a class="brand" href="https://greensquare5168-debug.github.io/music-library/index.html">圖書館音樂研究所</a>
@@ -447,4 +462,4 @@ Promise.all([
    fillMedia();
    setTimeout(()=>{document.querySelectorAll('.spk').forEach(b=>{const m=VOICE_MAP[b.getAttribute('data-name')];if(m&&!hasVoice(m.lang)&&!m.fallback)b.classList.add('no');});},400);
  }).catch(e=>{box.innerHTML='<div class="status err">讀取失敗：'+e.message+'（此表可能未公開分享）</div>';});
-</script></body></html>
+</script><script src="https://greensquare5168-debug.github.io/music-library/supabase-config.js"></script><script src="../auth.js?v=1"></script></body></html>
