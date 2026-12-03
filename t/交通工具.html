@@ -129,42 +129,43 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 </style></head>
 <body>
 <style>
-/* topnav: 對齊主站頁首（2026-12-03 第三版：孝瓏指定「應該像這樣」＝主站 guest 狀態的純文字頁首）
-   :root 只宣告「頁首需要的變數」——不覆寫各站自己的 body 字體／背景 */
-body{--card2:#f1f5f9;--line:#e3e8ee;--fg:#1f2733;--muted:#5c6675;--link:#1a7f37}
-.site-head{background:#fff;border-bottom:1px solid var(--line);padding:20px 0;position:-webkit-sticky;position:sticky;top:0;z-index:60;box-shadow:0 1px 0 rgba(16,24,40,.06)}
-.site-head .wrap.head-row{max-width:1420px;margin:0 auto;padding:0 24px;box-sizing:border-box}
-.site-head .head-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:nowrap}
-.site-head .head-row>div:first-child{display:flex;align-items:center;flex:1 1 auto;min-width:0}
-.site-head .head-row .site-name{display:inline-flex;align-items:center;height:42px;margin-right:12px;white-space:nowrap;
-  font-size:18px;font-weight:700;letter-spacing:1px;color:var(--fg);text-decoration:none}
-.site-head .head-row .topnav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.site-head .head-row .topnav.navgrp{margin-left:auto}
-.site-head .head-row .navsep{margin:0 6px;color:var(--muted)}
+/* ===== 2026-12-03 20:2x 孝瓏：頁首改版（對齊主站新版）=====
+   知識平台網（最左）｜ 圖書館音樂研究所・語言學習區・知識補給站（緊接其右）｜ 最右 登入|註冊
+   純文字、無框線、滑過變綠 */
+.site-head{background:#fff;border-bottom:1px solid var(--line);padding:0;position:-webkit-sticky;position:sticky;top:0;z-index:60;box-shadow:0 1px 0 rgba(16,24,40,.06)}
+.site-head .wrap.head-row{max-width:1420px;margin:0 auto;padding:0 10px;box-sizing:border-box;min-height:64px;
+  display:flex;align-items:center;gap:0}
+.site-head .head-row{display:flex;justify-content:flex-start;align-items:center;gap:0;flex-wrap:nowrap;min-height:64px}
+.site-head .head-row>div:first-child{display:flex;align-items:center;flex:0 0 auto;margin:0}
+.site-head .head-row .site-name{display:inline-flex;align-items:center;margin:0 14px 0 0;white-space:nowrap;
+  font-size:20px;font-weight:700;letter-spacing:.5px;color:var(--fg);text-decoration:none}
+.site-head .head-row .brand{font-size:20px;font-weight:700;letter-spacing:.5px;color:var(--fg);text-decoration:none;white-space:nowrap}
+.site-head .head-row .topnav{display:flex;align-items:center;gap:22px;flex-wrap:nowrap;margin:0 0 0 22px}
+.site-head .head-row .topnav.navgrp{margin:0 0 0 auto;gap:0}
+.site-head .head-row .navsep{margin:0 10px;color:#6b7280}
 .site-head .head-row .navbtn{display:inline-flex;align-items:center;justify-content:center;background:transparent;
-  border:0;border-radius:0;padding:9px 16px;min-height:42px;box-sizing:border-box;
-  font-size:14px;color:var(--fg);text-decoration:none;font-weight:400;box-shadow:none;
+  border:0;border-radius:0;padding:10px 2px;box-sizing:border-box;
+  font-size:15px;color:var(--fg);text-decoration:none;font-weight:400;box-shadow:none;
   white-space:nowrap;line-height:1.4}
-/* 2026-12-03 19:55 孝瓏：「游標靠過去應該是字變綠，不是出現框影」→ 完全照主站規則：
-   一律黑、hover 只變綠（#1a7f37）、不加底色／框線／底線／陰影 */
+.site-head .head-row .navbtn.on{font-weight:600;color:var(--fg)}
 .site-head .head-row a:any-link{color:#1f2733 !important;text-decoration:none !important;background:transparent !important;
   border:0 !important;box-shadow:none !important}
 .site-head .head-row a:hover,.site-head .head-row a:focus,.site-head .head-row a:focus-visible{
   color:#1a7f37 !important;background:transparent !important;border:0 !important;box-shadow:none !important;
   text-decoration:none !important;transition:color .15s ease}
-
 .site-head .head-row .navbtn.userbtn{display:inline-flex;align-items:center;gap:6px;padding:6px 2px;font-weight:600;line-height:1.2}
 .site-head .head-row .navbtn.userbtn .ucaret{font-size:10px;line-height:1;color:#15803d;display:inline-block}
 @media(max-width:860px){
   .site-head .head-row{flex-wrap:wrap}
-  .site-head .head-row .site-name{font-size:14px;letter-spacing:0;margin-right:6px}
-  .site-head .head-row .navbtn{font-size:12px;padding:6px 8px}
+  .site-head .head-row .site-name{font-size:16px;margin-right:8px}
+  .site-head .head-row .brand{font-size:16px}
+  .site-head .head-row .topnav{margin-left:10px;gap:10px}
+  .site-head .head-row .navbtn{font-size:13px;padding:8px 4px}
 }
 </style>
 <header class="site-head"><div class="wrap head-row">
-  <div><a class="site-name" href="https://greensquare5168-debug.github.io/music-library/index.html">知識平台網</a><a class="brand" href="https://greensquare5168-debug.github.io/music-library/index.html">圖書館音樂研究所</a></div>
+  <a class="site-name" href="https://greensquare5168-debug.github.io/music-library/index.html">知識平台網</a><a class="brand" href="https://greensquare5168-debug.github.io/music-library/index.html">圖書館音樂研究所</a>
   <nav class="topnav">
-    <a class="navbtn" href="https://greensquare5168-debug.github.io/music-library/%E7%BD%90%E9%A0%AD%E9%9F%B3%E6%A8%82%E7%A0%94%E7%A9%B6%E6%89%80/%E5%9C%96%E6%9B%B8%E9%A4%A8%E9%9F%B3%E6%A8%82/index.html">音樂圖書館</a>
     <a class="navbtn" on data-cur="1" href="https://greensquare5168-debug.github.io/music-library/%E8%AA%9E%E8%A8%80%E5%AD%B8%E7%BF%92%E5%8D%80/index.html">語言學習區</a>
     <a class="navbtn" href="https://greensquare5168-debug.github.io/music-library/%E7%9F%A5%E8%AD%98%E8%A3%9C%E7%B5%A6%E7%AB%99/index.html">知識補給站</a>
   </nav>
