@@ -118,6 +118,15 @@ body{margin:0;padding:16px}
 .site-head .head-row .navbtn{padding:10px 8px !important}
 .site-head .head-row .topnav.navgrp{padding-right:0 !important}
 </style>
+<style>
+/* 2026-12-03 22:05 孝瓏：頁首左邊間距要和首頁「一模一樣」
+   → 主站：頁首內層 wrap 是 max-width:1420px + margin:0 auto，內容區 960px 置中
+           （1440 視窗時頁首內距剛好 10px、名稱在 12.5px）
+   這裡比照：頁首內層改 max-width:1420 + auto 置中；名稱左距用 2.5px 補到與主站同位置 */
+.site-head .wrap.head-row{max-width:1420px !important;width:100% !important;margin:0 auto !important;
+  padding:0 7.5px !important}
+.site-head .head-row .site-name{margin-left:-5px !important}
+</style>
 <header class="site-head"><div class="wrap head-row">
   <a class="site-name" href="https://greensquare5168-debug.github.io/music-library/index.html">知識平台網</a><a class="brand" href="https://greensquare5168-debug.github.io/music-library/index.html">圖書館音樂研究所</a>
   <nav class="topnav">
