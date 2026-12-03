@@ -47,6 +47,8 @@
     });
 
     var s = sbSession();
+    var row = document.querySelector('.site-head .head-row');
+    if (row) row.classList.toggle('is-loggedin', !!s);
 
     /* 已存在的「名字 ▾」先移除，避免重複 */
     var old = nav.querySelector('.authchip.user');
