@@ -180,12 +180,55 @@ body{margin:0}
 .site-head .head-row .authchip.user .usermenu a.ulogout:hover{background:#fff2f0}
 </style>
 <style>
-/* 2026-12-03 21:52 孝瓏：頁首要像首頁一樣「左右與上面緊貼視窗邊緣」→ 抵掉 body 的 16px padding */
-.site-head{position:sticky !important;top:0;margin:-16px -16px 12px !important;width:calc(100% + 32px) !important;
-  padding:0 !important;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(16,24,40,.06)}
-.site-head .wrap.head-row{max-width:none !important;width:100% !important;margin:0 !important;padding:0 10px !important;min-height:64px;
-  display:flex;align-items:center;gap:0}
-@media(max-width:860px){ .site-head{margin:-16px -16px 12px !important;width:calc(100% + 32px) !important} }
+/* ===== 2026-12-03 21:58 孝瓏：頁首逐項對齊主站首頁（實測主站數據）
+   主站：頁首總高 83px（內容 82 + 1px 底線）、知識平台網 x=12.5 20px/700、
+        品牌 15px/400、導覽 gap 22px、登入｜註冊 貼右 24px 邊 */
+body{margin:0;padding:16px}
+.site-head{background:#fff !important;border-bottom:1px solid #e3e8ee !important;
+  margin:-16px -16px 24px !important;width:calc(100% + 32px) !important;
+  padding:0 !important;position:-webkit-sticky;position:sticky;top:0;z-index:60;
+  box-shadow:0 1px 0 rgba(16,24,40,.06) !important}
+.site-head .wrap.head-row{max-width:none !important;width:100% !important;margin:0 !important;
+  padding:0 10px !important;min-height:82px !important;height:82px !important;
+  display:flex !important;align-items:center !important;gap:0 !important;box-sizing:border-box}
+.site-head .head-row{display:flex !important;align-items:center !important;justify-content:flex-start !important;
+  flex-wrap:nowrap !important;gap:0 !important;min-height:82px !important;height:82px !important}
+.site-head .head-row .site-name{display:inline-flex !important;align-items:center !important;
+  height:42px !important;margin:0 30px 0 2px !important;font-size:20px !important;font-weight:700 !important;
+  letter-spacing:.5px !important;color:#1f2733 !important;text-decoration:none !important;white-space:nowrap}
+.site-head .head-row>div{display:flex !important;align-items:center !important;flex:0 0 auto !important;margin:0 !important;height:42px !important}
+.site-head .head-row .brand{display:inline-flex !important;align-items:center !important;height:42px !important;
+  font-size:15px !important;font-weight:400 !important;letter-spacing:normal !important;padding:10px 2px !important;
+  color:#1f2733 !important;text-decoration:none !important;white-space:nowrap !important}
+.site-head .head-row .topnav{display:flex !important;align-items:center !important;gap:22px !important;
+  margin:0 0 0 22px !important;height:42px !important;flex-wrap:nowrap !important}
+.site-head .head-row .topnav.navgrp{margin:0 0 0 auto !important;gap:8px !important}
+.site-head .head-row .navbtn{display:inline-flex !important;align-items:center !important;justify-content:center !important;
+  height:42px !important;box-sizing:border-box !important;padding:10px 2px !important;
+  font-size:15px !important;font-weight:400 !important;color:#1f2733 !important;
+  background:transparent !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;
+  text-decoration:none !important;white-space:nowrap !important;line-height:1.4 !important}
+.site-head .head-row .navbtn.on{font-weight:400 !important;color:#1f2733 !important}
+.site-head .head-row .navsep{display:inline-flex !important;align-items:center !important;align-self:center !important;
+  width:1px !important;height:14px !important;margin:0 10px !important;padding:0 !important;
+  background:#6b7280 !important;color:transparent !important;font-size:0 !important;line-height:0 !important;
+  overflow:hidden !important;border-radius:1px !important;flex:0 0 auto !important}
+.site-head .head-row a:any-link{color:#1f2733 !important;text-decoration:none !important;background:transparent !important;
+  border:0 !important;box-shadow:none !important}
+.site-head .head-row a:hover{color:#1a7f37 !important;background:transparent !important;text-decoration:none !important}
+.site-head .head-row .authchip.user .userbtn{height:42px !important;padding:10px 2px !important;font-size:15px !important}
+@media(max-width:860px){
+  .site-head .wrap.head-row,.site-head .head-row{height:auto !important;min-height:56px !important;flex-wrap:wrap !important}
+  .site-head .head-row .site-name{font-size:16px !important;margin-right:8px !important}
+  .site-head .head-row .brand{font-size:14px !important}
+  .site-head .head-row .topnav{gap:10px !important;margin-left:10px !important}
+  .site-head .head-row .navbtn{font-size:13px !important}
+}
+</style>
+<style>
+/* 微調：與主站逐像素對齊（實測差值） */
+.site-head .head-row .navbtn{padding:10px 8px !important}
+.site-head .head-row .topnav.navgrp{padding-right:0 !important}
 </style>
 <header class="site-head"><div class="wrap head-row">
   <a class="site-name" href="https://greensquare5168-debug.github.io/music-library/index.html">知識平台網</a><a class="brand" href="https://greensquare5168-debug.github.io/music-library/index.html">圖書館音樂研究所</a>
