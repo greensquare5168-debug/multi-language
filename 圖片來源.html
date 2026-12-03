@@ -33,7 +33,13 @@ body{--card2:#f1f5f9;--line:#e3e8ee;--fg:#1f2733;--muted:#5c6675;--link:#1a7f37}
   border:0;border-radius:0;padding:9px 16px;min-height:42px;box-sizing:border-box;
   font-size:14px;color:var(--fg);text-decoration:none;font-weight:400;box-shadow:none;
   white-space:nowrap;line-height:1.4}
-.site-head .head-row .navbtn:hover{background:var(--card2);border-radius:10px;text-decoration:none}
+/* 2026-12-03 19:55 孝瓏：「游標靠過去應該是字變綠，不是出現框影」→ 完全照主站規則：
+   一律黑、hover 只變綠（#1a7f37）、不加底色／框線／底線／陰影 */
+.site-head .head-row a:any-link{color:#1f2733 !important;text-decoration:none !important;background:transparent !important;
+  border:0 !important;box-shadow:none !important}
+.site-head .head-row a:hover,.site-head .head-row a:focus,.site-head .head-row a:focus-visible{
+  color:#1a7f37 !important;background:transparent !important;border:0 !important;box-shadow:none !important;
+  text-decoration:none !important;transition:color .15s ease}
 
 .site-head .head-row .navbtn.userbtn{display:inline-flex;align-items:center;gap:6px;padding:6px 2px;font-weight:600;line-height:1.2}
 .site-head .head-row .navbtn.userbtn .ucaret{font-size:10px;line-height:1;color:#15803d;display:inline-block}
