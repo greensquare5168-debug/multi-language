@@ -51,19 +51,20 @@
     if (row) row.classList.toggle('is-loggedin', !!s);
 
     /* 已存在的「名字 ▾」先移除，避免重複 */
-    var old = nav.querySelector('.authchip.user');
-    if (old && old.parentNode) old.parentNode.removeChild(old);
+    var olds = nav.querySelectorAll('.authchip.user');
+    Array.prototype.forEach.call(olds, function (o) { if (o.parentNode) o.parentNode.removeChild(o); });
 
     if (!s) {
       /* 未登入：把靜態按鈕還原 */
-      loginLinks.forEach(function (a) { a.style.display = ''; });
+      loginLinks.forEach(function (a) { a.style.display = ''; a.style.visibility = ''; a.removeAttribute('data-u4-hidden'); });
       var sep = nav.querySelector('.navsep');
       if (sep) sep.style.display = '';
       return;
     }
 
-    /* 已登入：藏掉登入/註冊與中間直線 */
-    loginLinks.forEach(function (a) { a.style.display = 'none'; });
+    /* 已登入：藏掉登入/註冊與中間直線（visibility 一起關，避免被 inline-flex 規則蓋回來） */
+    loginLinks.forEach(function (a) { a.style.display = 'none'; a.style.visibility = 'hidden'; a.setAttribute('data-u4-hidden','1'); });
+    var allLinks = Array.prototype.slice.call(nav.querySelectorAll('a')).filter(function (a) { return !/member\.html|login\.html/.test(a.getAttribute('href') || ''); });
     var sep2 = nav.querySelector('.navsep');
     if (sep2) sep2.style.display = 'none';
 
