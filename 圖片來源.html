@@ -20,8 +20,9 @@ a{color:#1f6b3a}
 /* ===== 2026-12-03 20:2x 孝瓏：頁首改版（對齊主站新版）=====
    知識平台網（最左）｜ 圖書館音樂研究所・語言學習區・知識補給站（緊接其右）｜ 最右 登入|註冊
    純文字、無框線、滑過變綠 */
-.site-head{background:#fff;border-bottom:1px solid var(--line);padding:0;position:-webkit-sticky;position:sticky;top:0;z-index:60;box-shadow:0 1px 0 rgba(16,24,40,.06)}
-.site-head .wrap.head-row{max-width:1420px;margin:0 auto;padding:0 10px;box-sizing:border-box;min-height:64px;
+.site-head{background:#fff;border-bottom:1px solid var(--line);padding:0;position:-webkit-sticky;position:sticky;top:0;z-index:60;box-shadow:0 1px 0 rgba(16,24,40,.06);margin:0}
+body{margin:0}
+.site-head .wrap.head-row{max-width:none;width:100%;margin:0;padding:0 10px;box-sizing:border-box;min-height:64px;
   display:flex;align-items:center;gap:0}
 .site-head .head-row{display:flex;justify-content:flex-start;align-items:center;gap:0;flex-wrap:nowrap;min-height:64px}
 .site-head .head-row>div:first-child{display:flex;align-items:center;flex:0 0 auto;margin:0}
@@ -65,6 +66,14 @@ a{color:#1f6b3a}
 .site-head .head-row .authchip.user .usermenu a:hover{background:#f2f6fb;color:#1a7f37 !important}
 .site-head .head-row .authchip.user .usermenu a.ulogout{color:#b42318 !important}
 .site-head .head-row .authchip.user .usermenu a.ulogout:hover{background:#fff2f0}
+</style>
+<style>
+/* 2026-12-03 21:52 孝瓏：頁首要像首頁一樣「左右與上面緊貼視窗邊緣」→ 抵掉 body 的 16px padding */
+.site-head{position:sticky !important;top:0;margin:-16px -16px 12px !important;width:calc(100% + 32px) !important;
+  padding:0 !important;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(16,24,40,.06)}
+.site-head .wrap.head-row{max-width:none !important;width:100% !important;margin:0 !important;padding:0 10px !important;min-height:64px;
+  display:flex;align-items:center;gap:0}
+@media(max-width:860px){ .site-head{margin:-16px -16px 12px !important;width:calc(100% + 32px) !important} }
 </style>
 <header class="site-head"><div class="wrap head-row">
   <a class="site-name" href="https://greensquare5168-debug.github.io/music-library/index.html">知識平台網</a><a class="brand" href="https://greensquare5168-debug.github.io/music-library/index.html">圖書館音樂研究所</a>
