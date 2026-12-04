@@ -32,12 +32,17 @@
 
       if(h){
         /* 2026-12-04：sticky 在真實瀏覽器仍不穩 → 改 position:fixed（絕對凍結，不依賴祖先容器） */
-        h.style.position='fixed'; h.style.top='0'; h.style.left='0'; h.style.right='0';
-        h.style.zIndex='9999'; h.style.width='100%'; h.style.boxSizing='border-box';
+        /* 2026-12-04：style.css 有 !important 把 .site-head 壓回 sticky → 一律用 setProperty important */
+        h.style.setProperty('position','fixed','important');
+        h.style.setProperty('top','0','important');
+        h.style.setProperty('left','0','important');
+        h.style.setProperty('right','0','important');
+        h.style.setProperty('z-index','9999','important');
+        h.style.setProperty('box-sizing','border-box','important');
+        h.style.setProperty('margin','0','important');
         h.style.background='#fff';
         /* 2026-12-04 孝瓏「右邊少了一塊」：fixed 時 width:100% 在窄視窗被內容撐開，
            改用 right:0 + width:auto，並讓內層 wrap 吃滿（外面對齊音樂圖書館左右各留白） */
-        h.style.width='auto';
         h.style.setProperty('width','auto','important');
         var wr=h.querySelector('.wrap,.head-row');
         if(wr){ wr.style.setProperty('max-width','none','important'); wr.style.setProperty('padding-left','20px','important'); wr.style.setProperty('padding-right','20px','important'); wr.style.setProperty('margin','0','important'); }
