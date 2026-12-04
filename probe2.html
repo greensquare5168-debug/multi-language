@@ -1,7 +1,0 @@
-<html><body><div id="x">PENDING</div><script>
-fetch('header.html',{cache:'no-cache'}).then(function(r){
-  document.getElementById('x').textContent='RES1 ok='+r.ok+' status='+r.status;
-  return r.text();
-}).then(function(t){ document.getElementById('x').textContent='RES2 len='+t.length; })
-.catch(function(e){ document.getElementById('x').textContent='ERR '+e; });
-</script></body></html>

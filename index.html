@@ -127,18 +127,8 @@ td.zcol2,td.zcol3{box-shadow:2px 0 0 #fff!important}
 tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fcf8!important}
 
 </style></head>
-<div id="u4-header"></div>
-<script>
-/* 2026-12-04 孝瓏：頁眉只維護一份（/header.html），每頁用這段載入 → 到哪頁都一樣
-   ⚠ MUST 放在原本頁眉的位置；載入失敗時頁面照常顯示（只是沒有頁眉） */
-(function(){
-  var box=document.getElementById('u4-header');
-  if(!box) return;
-  fetch('../header.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():'';})
-    .then(function(t){ if(t) box.innerHTML=t; })
-    .catch(function(){});
-})();
-</script>
+<div id="u4h"></div>
+<script src="header.js"></script>
 
 <body><div class="wrap">
 <h1>語言對照表</h1>
