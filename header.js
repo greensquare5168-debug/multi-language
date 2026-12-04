@@ -24,8 +24,12 @@
           document.body.appendChild(sc);
         }
       });
-      /* 保險：sticky 直接寫進 element style（inline 一定生效） */
       var h=box.querySelector('header');
+      /* 2026-12-04 孝瓏「沒有置頂」：頁面若還有別的 CSS 把頁眉往下推（body padding / 上方留白），
+         fixed 只認 top:0 → 這裡再保險寫一次，並把 body 上方留白全部歸零 */
+      document.documentElement.style.setProperty('padding-top','0','important');
+      document.documentElement.style.setProperty('margin-top','0','important');
+
       if(h){
         /* 2026-12-04：sticky 在真實瀏覽器仍不穩 → 改 position:fixed（絕對凍結，不依賴祖先容器） */
         h.style.position='fixed'; h.style.top='0'; h.style.left='0'; h.style.right='0';
