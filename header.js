@@ -31,6 +31,12 @@
         h.style.position='fixed'; h.style.top='0'; h.style.left='0'; h.style.right='0';
         h.style.zIndex='9999'; h.style.width='100%'; h.style.boxSizing='border-box';
         h.style.background='#fff';
+        /* 2026-12-04 孝瓏「右邊少了一塊」：fixed 時 width:100% 在窄視窗被內容撐開，
+           改用 right:0 + width:auto，並讓內層 wrap 吃滿（外面對齊音樂圖書館左右各留白） */
+        h.style.width='auto';
+        h.style.setProperty('width','auto','important');
+        var wr=h.querySelector('.wrap,.head-row');
+        if(wr){ wr.style.setProperty('max-width','none','important'); wr.style.setProperty('padding-left','20px','important'); wr.style.setProperty('padding-right','20px','important'); wr.style.setProperty('margin','0','important'); }
         var hh=(h.getBoundingClientRect().height||84);
         /* 2026-12-04：header 留在 #u4h 內會讓 sticky 失效（實測 top 跟著捲走），
            搬到 body 最前面 → sticky 正常（實測 top=0） */
