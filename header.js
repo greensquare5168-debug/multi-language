@@ -43,3 +43,70 @@
       });
     }).catch(function(){});
 })();
+
+/* ===== 2026-12-04 孝瓏：登入狀態同步 —— 已登入時把「登入｜註冊」換成「名字 ▾」 =====
+   做法與音樂圖書館 app.js 一致：讀 Supabase 存在 localStorage 的 sb-*-auth-token */
+(function(){
+  var SB='https://lgsijyfahyoceicqehwf.supabase.co';
+  var KEY='sb_publishable_O_se8emP48TwCIZ3e79Hrw_0e6Y0s4D';
+  var ROOT='https://greensquare5168-debug.github.io/music-library/';
+  function session(){
+    try{
+      for(var i=0;i<localStorage.length;i++){
+        var k=localStorage.key(i)||'';
+        if(k.indexOf('sb-')===0 && /-auth-token/.test(k)){
+          var o=JSON.parse(localStorage.getItem(k)||'null');
+          var cand=[o]; if(o){['currentSession','session','data'].forEach(function(x){ if(o[x]) cand.push(o[x]); });}
+          for(var j=0;j<cand.length;j++){
+            var t=cand[j];
+            if(t&&t.user&&t.user.email) return t;
+          }
+        }
+      }
+    }catch(e){}
+    return null;
+  }
+  function apply(){
+    var hdr=document.querySelector('header .ml-head, header.site-head, header');
+    if(!hdr) return;
+    var grp=hdr.querySelector('.navgrp')||hdr.querySelector('.topnav');
+    if(!grp) return;
+    var s=session();
+    var haveChip=hdr.querySelector('.authchip.user');
+    if(!s){
+      if(haveChip) haveChip.remove();
+      return;
+    }
+    if(haveChip) return;
+    /* 藏掉原本的 登入｜註冊 */
+    hdr.querySelectorAll('a[href*="login.html"]').forEach(function(x){ x.style.display='none'; });
+    hdr.querySelectorAll('.navsep').forEach(function(x){ x.style.display='none'; });
+    var meta=s.user.user_metadata||{};
+    var name=(meta.name||meta.full_name||meta.display_name||'').trim()||(s.user.email||'').split('@')[0]||'我的帳號';
+    var wrap=document.createElement('div');
+    wrap.className='authchip user';
+    wrap.style.cssText='position:relative;display:inline-flex;align-items:center';
+    wrap.innerHTML='<button type="button" class="navbtn userbtn" style="display:inline-flex;align-items:center;gap:6px">'
+      +'<span class="uname"></span><span class="ucaret">▾</span></button>'
+      +'<div class="usermenu" style="display:none;position:absolute;right:0;top:100%;margin-top:6px;background:#fff;'
+      +'border:1px solid #e3e8ee;border-radius:10px;box-shadow:0 6px 20px rgba(16,24,40,.12);min-width:130px;padding:6px;z-index:10000">'
+      +'<a href="'+ROOT+'member.html" style="display:block;padding:8px 10px;border-radius:8px;color:#1f2733">個人資料</a>'
+      +'<a href="#" class="ulogout" style="display:block;padding:8px 10px;border-radius:8px;color:#1f2733">登出</a></div>';
+    wrap.querySelector('.uname').textContent=name;
+    var menu=wrap.querySelector('.usermenu');
+    wrap.querySelector('.userbtn').addEventListener('click',function(e){
+      e.stopPropagation(); menu.style.display=(menu.style.display==='none'?'block':'none');
+    });
+    document.addEventListener('click',function(e){ if(!wrap.contains(e.target)) menu.style.display='none'; });
+    wrap.querySelector('.ulogout').addEventListener('click',function(e){
+      e.preventDefault();
+      try{ for(var i=localStorage.length-1;i>=0;i--){var k=localStorage.key(i)||''; if(k.indexOf('sb-')===0) localStorage.removeItem(k);} }catch(err){}
+      fetch(SB+'/auth/v1/logout',{method:'POST',headers:{'apikey':KEY,'Authorization':'Bearer '+(s.access_token||'')}})
+        .catch(function(){}).then(function(){ location.href=ROOT+'login.html'; });
+    });
+    grp.appendChild(wrap);
+  }
+  function boot(){ apply(); [300,1200,2500].forEach(function(t){ setTimeout(apply,t); }); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) apply(); });
+})();
