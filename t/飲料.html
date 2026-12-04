@@ -134,7 +134,7 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 (function(){
   var box=document.getElementById('u4-header');
   if(!box) return;
-  fetch('/header.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():'';})
+  fetch('../header.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():'';})
     .then(function(t){ if(t) box.innerHTML=t; })
     .catch(function(){});
 })();
