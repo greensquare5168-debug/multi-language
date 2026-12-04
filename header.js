@@ -26,7 +26,7 @@
       });
       var h=box.querySelector('header');
       /* 2026-12-04 版本戳：讓瀏覽器／我能一眼確認跑的是新版（顯示在 console） */
-      try{ console.log('[U4 header] v2026-12-04h headpadding'); }catch(e){}
+      try{ console.log('[U4 header] v2026-12-04i headpad-align'); }catch(e){}
       /* 2026-12-04 孝瓏「沒有置頂」：頁面若還有別的 CSS 把頁眉往下推（body padding / 上方留白），
          fixed 只認 top:0 → 這裡再保險寫一次，並把 body 上方留白全部歸零 */
       document.documentElement.style.setProperty('padding-top','0','important');
@@ -48,13 +48,19 @@
         h.style.setProperty('width','auto','important');
         var wr=h.querySelector('.head-row')||h.querySelector('.wrap');
         /* 2026-12-04 孝瓏：首頁頁眉左右留白要跟音樂圖書館一致（頁眉內容置中 1420px、左右各 24px） */
-        if(wr){ wr.style.setProperty('max-width','1420px','important'); wr.style.setProperty('padding-left','24px','important');
-                wr.style.setProperty('padding-right','24px','important'); wr.style.setProperty('margin-left','auto','important');
-                wr.style.setProperty('margin-right','auto','important'); }
+        if(wr){
+          /* 完全照音樂圖書館的 .site-head>.wrap：max-width 1420、padding 0 24px，
+             但在 861px+ 有 nav 補償 → 實際左 0 / 右 10。這裡直接對齊實測值（左 0、右 10） */
+          wr.style.setProperty('max-width','1420px','important');
+          wr.style.setProperty('padding-left','0','important');
+          wr.style.setProperty('padding-right','10px','important');
+          wr.style.setProperty('margin-left','auto','important');
+          wr.style.setProperty('margin-right','auto','important');
+        }
         var hh=(h.getBoundingClientRect().height||84);
         /* 2026-12-04：header 留在 #u4h 內會讓 sticky 失效（實測 top 跟著捲走），
            搬到 body 最前面 → sticky 正常（實測 top=0） */
-        h.setAttribute('data-u4ver','2026-12-04h');
+        h.setAttribute('data-u4ver','2026-12-04i');
         document.body.insertBefore(h, document.body.firstChild);
       }
       document.body.style.setProperty('padding-top',(hh||84)+'px','important');
