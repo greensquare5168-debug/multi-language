@@ -255,10 +255,9 @@ function __fetchT(url,ms){
 }
 function __snap(){return __fetchT('../data/sheets/'+encodeURIComponent(TOPIC)+'.json?t='+Date.now(),15000).then(r=>{if(!r.ok)throw new Error('（此表未公開分享，且無備份快照）');return r.text();});}
 function __sheet(){
-  return __fetchT('https://docs.google.com/spreadsheets/d/'+SHEET+'/gviz/tq?tqx=out:json',7000)
-    .then(r=>r.text().then(t=>({ok:r.ok,t:t})))
-    .then(o=>{if(o.ok&&(o.t.indexOf('setResponse')>=0||o.t.trim().charAt(0)==='{'))return o.t;return __snap();})
-    .catch(()=>{__OFFLINE=true;return __snap();});
+  // 2026-12-04 孝瓏：Google 試算表已全部刪除（實測回 410）→ 直接讀站內備份快照，不再打 Google
+  __OFFLINE=true;
+  return __snap();
 }
 Promise.all([
   __sheet(),
