@@ -1160,9 +1160,9 @@
    "src": "wiki"
   },
   "跳棋": {
-   "ko": "체커",
-   "ro": "chekeo",
-   "src": "mymemory"
+   "ko": "체스",
+   "ro": "cheseu",
+   "src": "llm"
   },
   "西洋棋": {
    "ko": "체스",
@@ -1646,9 +1646,9 @@
    "src": "mymemory"
   },
   "棉花糖(絲狀)": {
-   "ko": "마시멜로",
-   "ro": "masimelro",
-   "src": "mymemory"
+   "ko": "스피너",
+   "ro": "seupineo",
+   "src": "llm"
   },
   "冰淇淋": {
    "ko": "아이스크림",
