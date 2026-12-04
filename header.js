@@ -36,7 +36,7 @@
            搬到 body 最前面 → sticky 正常（實測 top=0） */
         document.body.insertBefore(h, document.body.firstChild);
       }
-      document.body.style.paddingTop=(hh||84)+'px';
+      document.body.style.setProperty('padding-top',(hh||84)+'px','important');
       window.addEventListener('resize',function(){
         var el=document.querySelector('.site-head');
         if(el) document.body.style.paddingTop=(el.getBoundingClientRect().height||84)+'px';
