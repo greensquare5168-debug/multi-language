@@ -26,7 +26,7 @@
       });
       var h=box.querySelector('header');
       /* 2026-12-04 版本戳：讓瀏覽器／我能一眼確認跑的是新版（顯示在 console） */
-      try{ console.log('[U4 header] v2026-12-04f fixed+important'); }catch(e){}
+      try{ console.log('[U4 header] v2026-12-04g fixed+wide'); }catch(e){}
       /* 2026-12-04 孝瓏「沒有置頂」：頁面若還有別的 CSS 把頁眉往下推（body padding / 上方留白），
          fixed 只認 top:0 → 這裡再保險寫一次，並把 body 上方留白全部歸零 */
       document.documentElement.style.setProperty('padding-top','0','important');
@@ -46,12 +46,12 @@
         /* 2026-12-04 孝瓏「右邊少了一塊」：fixed 時 width:100% 在窄視窗被內容撐開，
            改用 right:0 + width:auto，並讓內層 wrap 吃滿（外面對齊音樂圖書館左右各留白） */
         h.style.setProperty('width','auto','important');
-        var wr=h.querySelector('.wrap,.head-row');
+        var wr=h.querySelector('.head-row')||h.querySelector('.wrap');
         if(wr){ wr.style.setProperty('max-width','none','important'); wr.style.setProperty('padding-left','20px','important'); wr.style.setProperty('padding-right','20px','important'); wr.style.setProperty('margin','0','important'); }
         var hh=(h.getBoundingClientRect().height||84);
         /* 2026-12-04：header 留在 #u4h 內會讓 sticky 失效（實測 top 跟著捲走），
            搬到 body 最前面 → sticky 正常（實測 top=0） */
-        h.setAttribute('data-u4ver','2026-12-04f');
+        h.setAttribute('data-u4ver','2026-12-04g');
         document.body.insertBefore(h, document.body.firstChild);
       }
       document.body.style.setProperty('padding-top',(hh||84)+'px','important');
