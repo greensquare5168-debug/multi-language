@@ -26,7 +26,7 @@
       });
       var h=box.querySelector('header');
       /* 2026-12-04 版本戳：讓瀏覽器／我能一眼確認跑的是新版（顯示在 console） */
-      try{ console.log('[U4 header] v2026-12-05 v5 site-head'); }catch(e){}
+      try{ console.log('[U4 header] v2026-12-05 v7 headpad20'); }catch(e){}
       /* 2026-12-04 孝瓏「沒有置頂」：頁面若還有別的 CSS 把頁眉往下推（body padding / 上方留白），
          fixed 只認 top:0 → 這裡再保險寫一次，並把 body 上方留白全部歸零 */
       document.documentElement.style.setProperty('padding-top','0','important');
@@ -53,10 +53,11 @@
         h.setAttribute('data-u4ver','2026-12-05-v5');
         document.body.insertBefore(h, document.body.firstChild);
       }
-      document.body.style.setProperty('padding-top',(hh||84)+'px','important');
+      /* 2026-12-05 孝瓏：留白 = 頁眉高度 + 20px，內容不會被壓在頁眉下 */
+      document.body.style.setProperty('padding-top',((hh||84)+20)+'px','important');
       window.addEventListener('resize',function(){
         var el=document.querySelector('.site-head');
-        if(el) document.body.style.paddingTop=(el.getBoundingClientRect().height||84)+'px';
+        if(el) document.body.style.paddingTop=((el.getBoundingClientRect().height||84)+20)+'px';
       });
     }).catch(function(){});
 })();
