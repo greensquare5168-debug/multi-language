@@ -145,6 +145,9 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 .lpToggle{background:#2e7d32;color:#fff;border:0;border-radius:20px;padding:8px 14px;font-size:14px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.15)}
 .lpList{display:none;position:absolute;right:0;top:calc(100% + 6px);background:#fff;border:1px solid #d8e8de;border-radius:12px;box-shadow:0 6px 20px rgba(20,60,40,.15);padding:6px;min-width:190px;max-height:60vh;overflow:auto}
 .lpList.open{display:block}
+/* 2026-12-05 孝瓏：只有目前語言有底，其餘一律白底（音樂圖書館 style.css 會把按鈕染成淺綠，這裡壓掉） */
+.lpList button,.lpList button:hover,.lpList button:focus,.lpList button:not(.on){background:#fff !important;border:0 !important;box-shadow:none !important;border-radius:999px !important;color:#1f3d2b !important;font-weight:400 !important;opacity:1 !important}
+.lpList button.on,.lpList button.on:hover{background:#2e7d32 !important;color:#fff !important;font-weight:700 !important}
 .lpList button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;border-radius:8px;font-size:14px;color:#1f3d2b;cursor:pointer}
 .lpList button:hover{background:#fff}
 .lpList button.on{background:#fff;font-weight:700}
@@ -153,7 +156,7 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 </style></head>
 <body>
 <div id="u4h"></div>
-<script src="/multi-language/header.js?v=20261205i"></script>
+<script src="/multi-language/header.js?v=20261205j"></script>
 <div class="wrap"><a class="back" href="../index.html">← 回語言對照表</a><h1>服飾</h1><div id="catbar"></div><div id="box"><div class="status">載入中…</div></div><div class="note">資料來源：Google 試算表（即時讀取；若讀不到會自動用站內備份快照）</div><div class="note">圖片來源與授權：<a href="../圖片來源.html">圖片來源與授權</a>（Wikimedia Commons 自由授權 Public Domain／CC0／CC BY／CC BY-SA；基本概念圖示為本站自行繪製）</div></div><script>
 // 語言名稱顯示標題（括號內用該語言自己的寫法）— 孝瓏 2026-09-16「頂端請加()」
 const LANG_LABEL={'簡體中文':'簡體中文（简体中文）',
