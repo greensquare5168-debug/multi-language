@@ -129,7 +129,7 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 </style></head>
 <body>
 <div id="u4h"></div>
-<script src="/multi-language/header.js?v=20261205e"></script>
+<script src="/multi-language/header.js?v=20261205f"></script>
 <div class="wrap"><a class="back" href="../index.html">← 回語言對照表</a><h1>星期週</h1><div id="catbar"></div><div id="box"><div class="status">載入中…</div></div><div class="note">資料來源：Google 試算表（即時讀取；若讀不到會自動用站內備份快照）</div><div class="note">圖片來源與授權：<a href="../圖片來源.html">圖片來源與授權</a>（Wikimedia Commons 自由授權 Public Domain／CC0／CC BY／CC BY-SA；基本概念圖示為本站自行繪製）</div></div><script>
 // 語言名稱顯示標題（括號內用該語言自己的寫法）— 孝瓏 2026-09-16「頂端請加()」
 const LANG_LABEL={'簡體中文':'簡體中文（简体中文）',
@@ -139,7 +139,16 @@ function langLabel(n){return LANG_LABEL[n]||n;}
 function setMode(m){
   document.body.setAttribute('data-mode',m);
   document.querySelectorAll('#catbar button[data-m]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-m')===m);});
-  // 2026-12-05 孝瓏：表格第一行語言標題已移除（只留子表頭）→ 這裡不再改寫 colspan/rowspan/文字
+  // 繁體中文標頭：常見語言/其他語言模式下只留「寫法」（注音、語音隱藏）→ colspan 要跟著調；
+  // 且常見語言模式下標題改成「中文」（孝瓏 2026-09-16 指示）
+  var tc=document.querySelector('th.zcolh');
+  if(tc){
+    var other=(m==='cat2'||m==='cat3'||m==='cat4');
+    tc.setAttribute('colspan', other ? 1 : 3);
+    // 常見語言模式：「中文」直接跨兩列表頭（不顯示「寫法」子表頭）
+    tc.setAttribute('rowspan', (m==='cat2') ? 2 : 1);
+    tc.textContent = (m==='cat2') ? '中文' : langLabel('繁體中文');
+  }
   setFrozenOffsets();
   try{localStorage.setItem('langmode',m);}catch(e){}
 }
@@ -325,9 +334,13 @@ Promise.all([
    if(other.length)CAT.push({name:'其他語言',langs:other});
    use=[];CAT.forEach(c=>{c.langs.forEach(g=>{use.push(g);});});
    // 語言分類：只在右上角切換（表格頂端不再放分類列）
-   // 2026-12-05 孝瓏：表格第一行（語言名稱）整個不顯示，只留下面子表頭
-   CAT.forEach((c,ci)=>{c.langs.forEach(g=>{g._cat=ci;});});
-   let h='<thead><tr><th class="imgcol zcolh">圖片</th>';
+   let h='<thead><tr><th class="imgcol" rowspan="2">圖片</th>';
+   CAT.forEach((c,ci)=>{c.langs.forEach(g=>{
+     g._cat=ci;
+     const fz=(g===use[0]);
+     h+='<th class="lang cc cat'+g._cat+' gsep'+(fz?' zcolh':'')+'" colspan="'+(g.cols.length+1)+'">'+langLabel(g.name)+'</th>';
+   });});
+   h+='</tr><tr>';
    use.forEach(g=>{g.cols.forEach((ci,k)=>{h+='<th class="sub cc cat'+g._cat+(k===0?' gsep':'')+(g===use[0]&&k===0?' zcol tchide0':'')+(g===use[0]&&k===1?' zcol2 tchide':'')+'">'+(clean(sub[ci])||'')+'</th>';});h+='<th class="sub cc cat'+g._cat+(g===use[0]?' zcol3 tchide':'')+'">語音</th>';});
    h+='</tr></thead><tbody>';
    data.forEach((r,ri)=>{
