@@ -54,7 +54,8 @@
         document.body.insertBefore(h, document.body.firstChild);
       }
       /* 2026-12-05 孝瓏：留白 = 頁眉高度 + 20px，內容不會被壓在頁眉下 */
-      document.body.style.setProperty('padding-top',((hh||84)+20)+'px','important');
+      var __hhNow=(document.querySelector('.site-head')||h).getBoundingClientRect().height||hh||84;
+      document.body.style.setProperty('padding-top',(__hhNow+20)+'px','important');
       window.addEventListener('resize',function(){
         var el=document.querySelector('.site-head');
         if(el) document.body.style.paddingTop=((el.getBoundingClientRect().height||84)+20)+'px';
