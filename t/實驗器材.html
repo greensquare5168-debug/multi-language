@@ -128,9 +128,10 @@ td.zcol2,td.zcol3{box-shadow:2px 0 0 #fff!important}
 tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fcf8!important}
 
 /* ==== 2026-12-05 孝瓏：改成卡片式自然擺放（左圖右語言，語言下方拼音，右上角選語言只能選一種）==== */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;align-items:start}
-.tcard{background:#fff;border:1px solid #e2f0e6;border-radius:14px;padding:12px;display:flex;gap:12px;box-shadow:0 2px 6px rgba(30,90,50,.08)}
-.tc-img{flex:0 0 84px;width:84px;height:84px;display:flex;align-items:center;justify-content:center;background:#f6fbf7;border-radius:10px;overflow:hidden}
+/* 2026-12-07 孝瓏：不要框整齊排，要像英雜介紹頁一樣自然任意擺放 */
+.cards{position:relative;display:block;margin:6px 0 24px;padding:6px}
+.tcard{position:relative;display:inline-block;vertical-align:top;width:var(--tw,170px);margin:0;padding:6px 8px 8px;background:transparent;border:0;box-shadow:none;text-align:left}
+.tc-img{width:100%;height:var(--th,140px);display:flex;align-items:center;justify-content:center;background:transparent;border-radius:0;overflow:visible}
 .tc-img .thumb{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
 .tc-img img{max-width:100%;max-height:100%;object-fit:contain}
 .tc-lang{flex:1 1 auto;min-width:0;display:flex;align-items:center}
@@ -152,7 +153,7 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 .lpList button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:8px 10px;border-radius:8px;font-size:14px;color:#1f3d2b;cursor:pointer}
 .lpList button:hover{background:#fff}
 .lpList button.on{background:#fff;font-weight:700}
-@media(max-width:520px){#catbar{top:auto;bottom:12px;right:12px}.cards{grid-template-columns:1fr}}
+@media(max-width:520px){#catbar{top:auto;bottom:12px;right:12px}.tcard{--tw:44vw!important;--th:38vw!important;margin-left:0!important;margin-top:0!important}}
 
 </style></head>
 <body>
@@ -326,7 +327,12 @@ Promise.all([
      const zh=use.length?clean(r[use[0].cols[0]]):'';
      if(!zh)return;
      if(HIDE.indexOf(zh)>=0)return;
-     h+='<div class="tcard" data-i="'+ri+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
+     const _r=[];let _x=12345+ri*2654435761%2147483647;
+     const rnd=()=>{_x=(_x*1103515245+12345)%2147483648;return _x/2147483648;};
+     const tw=Math.round(140+rnd()*90),th=Math.round(tw*(0.72+rnd()*0.38));
+     const rot=(rnd()*7-3.5).toFixed(1),dx=Math.round(rnd()*10-5),dy=Math.round(rnd()*14-7);
+     const sty='--tw:'+tw+'px;--th:'+th+'px;transform:rotate('+rot+'deg) translate('+dx+'px,'+dy+'px)';
+     h+='<div class="tcard" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
      use.forEach(g=>{
        const isKana=x=>/[぀-ヿ]/.test(x);
        let speak=clean(r[g.cols[0]]);
