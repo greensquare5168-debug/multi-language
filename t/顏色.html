@@ -132,7 +132,19 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 /* 2026-12-09 孝瓏：零散但要「左圖右文字、不旋轉」→ 用不定寬的自動換行＋大小差＋上下錯落 */
 .cards{position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 22px;margin:10px 0 30px;padding:6px}
 /* 2026-12-09 孝瓏：卡片內「左圖右文字」、不旋轉（要正）；零散只靠項目的間距與大小差 */
-.tcard{position:relative;display:flex;align-items:center;gap:10px;flex:0 0 auto;margin:0;padding:6px 8px;background:transparent;border:0;box-shadow:none;text-align:left}
+/* 2026-12-07 孝瓏：同一項目「圖片↔文字」間距一律相同 → 固定 gap（不再隨機） */
+.tcard{position:relative;display:flex;align-items:center;gap:12px;flex:0 0 auto;margin:0;padding:6px 8px;background:transparent;border:0;box-shadow:none;text-align:left}
+/* 數字：整齊排序（等寬網格，照原本順序） */
+.cards.mode-number_grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px 18px;align-items:center}
+.tcard.lg-grid{margin:0;transform:none;width:100%}
+.cards.mode-number_grid .tc-img{width:150px;height:110px}
+/* 星球：星際場景（深色星空＋星球環繞散佈） */
+.cards.mode-galaxy{position:relative;background:radial-gradient(circle at 20% 15%,#1b2b5e 0%,#0b1330 40%,#04060f 100%);border-radius:18px;padding:34px 26px 40px;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px}
+.cards.mode-galaxy::before,.cards.mode-galaxy::after{content:'';position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.6px 1.6px at 12% 22%,#fff 50%,transparent 51%),radial-gradient(1.3px 1.3px at 32% 68%,#dfe9ff 50%,transparent 51%),radial-gradient(1.8px 1.8px at 47% 18%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 63% 54%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 78% 28%,#cfe0ff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 88% 72%,#fff 50%,transparent 51%),radial-gradient(1.4px 1.4px at 22% 88%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 55% 82%,#e8f0ff 50%,transparent 51%);opacity:.85}
+.cards.mode-galaxy::after{background-size:520px 380px;background-position:0 0;opacity:.35}
+.tcard.lg-galaxy .tc-row .word{color:#eaf2ff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.tcard.lg-galaxy .tc-row .phon{color:#9fb6dd}
+.tcard.lg-galaxy .tc-row .spk{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
 .tc-img{flex:0 0 auto;width:var(--tw,170px);height:var(--th,140px);display:flex;align-items:center;justify-content:center;background:transparent;border-radius:0;overflow:visible}
 .tc-img .thumb{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
 .tc-img img{max-width:100%;max-height:100%;object-fit:contain}
@@ -195,7 +207,7 @@ function spk(btn){
   speechSynthesis.speak(u);
 }
 
-const SHEET='1F_edWW9VDSqHkiJdQr9GWskwUl3uffEK9rROKjEn-og',TOPIC='顏色';
+const SHEET='1F_edWW9VDSqHkiJdQr9GWskwUl3uffEK9rROKjEn-og',TOPIC='顏色',MODE='scatter';
 // 站方補充列（不進孝瓏的試算表；孝瓏之後在試算表加上同名詞時會自動去重）
 const EXTRA=[["", "靛色", "ㄉㄧㄢˋ ㄙㄜˋ", "靛色", "diàn sè", "靛色", "tiān-sik", "", "", "indigo", "/ˈɪn.dɪ.go/", "indigo", "/ˈɪn.dɪ.ɡəʊ/", "インディゴ", "", "indigo"], ["", "米色", "ㄇㄧˇ ㄙㄜˋ", "米色", "mǐ sè", "米色", "bí-sik", "", "", "beige", "/beʒ/", "beige", "/beɪʒ/", "ベージュ", "", "bēju"], ["", "天藍色", "ㄊㄧㄢ ㄌㄢˊ ㄙㄜˋ", "天蓝色", "tiān lán sè", "天藍色", "thian-nâ-sik", "", "", "sky blue", "/ˈskaɪ blu/", "sky blue", "/ˈskaɪ bluː/", "そらいろ", "空色", "sorairo"], ["", "湖水綠", "ㄏㄨˊ ㄕㄨㄟˇ ㄌㄩˋ", "湖水绿", "hú shuǐ lǜ", "湖水綠", "hô͘-chúi-li̍k", "", "", "turquoise", "/ˈtɝ.kwɔɪz/", "turquoise", "/ˈtɜː.kwɑːz/", "ターコイズ", "", "tākoizu"], ["", "卡其色", "ㄎㄚˇ ㄑㄧˊ ㄙㄜˋ", "卡其色", "kǎ qí sè", "卡其色", "khah-kî-sik", "", "", "khaki", "/ˈkæ.ki/", "khaki", "/ˈkɑː.ki/", "カーキ", "", "kāki"], ["", "酒紅色", "ㄐㄧㄡˇ ㄏㄨㄥˊ ㄙㄜˋ", "酒红色", "jiǔ hóng sè", "酒紅色", "chiú-âng-sik", "", "", "burgundy", "/ˈbɝ.ɡən.di/", "burgundy", "/ˈbɜː.ɡən.di/", "ワインレッド", "", "wainreddo"], ["", "藏青色", "ㄘㄤˊ ㄑㄧㄥ ㄙㄜˋ", "藏青色", "cáng qīng sè", "藏青色", "tsông-tshenn-sik", "", "", "navy blue", "/ˈne.vi blu/", "navy blue", "/ˈneɪ.vi bluː/", "ネイビー", "", "neibī"], ["", "寶藍色", "ㄅㄠˇ ㄌㄢˊ ㄙㄜˋ", "宝蓝色", "bǎo lán sè", "寶藍色", "pó-nâ-sik", "", "", "sapphire blue", "/ˈsæ.faɪr blu/", "sapphire blue", "/ˈsæ.faɪə bluː/", "サファイアブルー", "", "safaiaburū"], ["", "青色", "ㄑㄧㄥ ㄙㄜˋ", "青色", "qīng sè", "青色", "tshenn-sik", "", "", "cyan", "/ˈsaɪ.æn/", "cyan", "/ˈsaɪ.ən/", "シアン", "", "shian"], ["", "橄欖綠", "ㄍㄢˇ ㄌㄢˇ ㄌㄩˋ", "橄榄绿", "gǎn lǎn lǜ", "橄欖綠", "kan-ná-li̍k", "", "", "olive green", "/ˈɑ.lɪv grin/", "olive green", "/ˈɒl.ɪv griːn/", "オリーブ", "", "orību"], ["", "薄荷綠", "ㄅㄛˋ ㄏㄜˊ ㄌㄩˋ", "薄荷绿", "bó hé lǜ", "薄荷綠", "po̍h-hô-li̍k", "", "", "mint green", "/mɪnt grin/", "mint green", "/mɪnt griːn/", "ミントグリーン", "", "mintogurīn"], ["", "檸檬黃", "ㄋㄧㄥˊ ㄇㄥˊ ㄏㄨㄤˊ", "柠檬黄", "níng méng huáng", "檸檬黃", "lê-bóng-n̂g", "", "", "lemon yellow", "/ˈlɛ.mən ˈjɛ.lo/", "lemon yellow", "/ˈlem.ən ˈjel.əʊ/", "レモンイエロー", "", "remon'ierō"], ["", "薰衣草紫", "ㄒㄩㄣ ㄧ ㄘㄠˇ ㄗˇ", "薰衣草紫", "xūn yī cǎo zǐ", "薰衣草紫", "hun-i-tsháu-tsí", "", "", "lavender", "/ˈlæ.vən.dɚ/", "lavender", "/ˈlæv.ən.də/", "ラベンダー", "", "rabendā"], ["", "紫羅蘭色", "ㄗˇ ㄌㄨㄛˊ ㄌㄢˊ ㄙㄜˋ", "紫罗兰色", "zǐ luó lán sè", "紫羅蘭色", "tsí-lô-lân-sik", "", "", "violet", "/ˈvaɪə.lət/", "violet", "/ˈvaɪə.lət/", "バイオレット", "菫色", "sumireiro"], ["", "珊瑚色", "ㄕㄢ ㄏㄨˊ ㄙㄜˋ", "珊瑚色", "shān hú sè", "珊瑚色", "san-hô͘-sik", "", "", "coral", "/ˈkɔ.rəl/", "coral", "/ˈkɒr.əl/", "コーラル", "", "kōraru"], ["", "蜜桃色", "ㄇㄧˋ ㄊㄠˊ ㄙㄜˋ", "蜜桃色", "mì táo sè", "蜜桃色", "bi̍t-thô-sik", "", "", "peach", "/pitʃ/", "peach", "/piːtʃ/", "ピーチ", "", "pīchi"], ["", "磚紅色", "ㄓㄨㄢ ㄏㄨㄥˊ ㄙㄜˋ", "砖红色", "zhuān hóng sè", "磚紅色", "tsng-âng-sik", "", "", "brick red", "/brɪk rɛd/", "brick red", "/brɪk red/", "レンガ色", "煉瓦色", "rengairo"], ["", "焦糖色", "ㄐㄧㄠ ㄊㄤˊ ㄙㄜˋ", "焦糖色", "jiāo táng sè", "焦糖色", "tsiau-thn̂g-sik", "", "", "caramel", "/ˈkær.ə.məl/", "caramel", "/ˈkær.ə.mel/", "キャラメル", "", "kyarameru"], ["", "奶茶色", "ㄋㄞˇ ㄔㄚˊ ㄙㄜˋ", "奶茶色", "nǎi chá sè", "奶茶色", "ni-tê-sik", "", "", "milk tea", "/mɪlk ti/", "milk tea", "/mɪlk tiː/", "ミルクティー", "", "mirukutī"], ["", "藕色", "ㄡˇ ㄙㄜˋ", "藕色", "ǒu sè", "藕色", "ngó͘-sik", "", "", "mauve", "/mov/", "mauve", "/məʊv/", "モーヴ", "", "mōvu"], ["", "螢光綠", "ㄧㄥˊ ㄍㄨㄤ ㄌㄩˋ", "萤光绿", "yíng guāng lǜ", "螢光綠", "êng-kng-li̍k", "", "", "neon green", "/ˈni.ɑn grin/", "neon green", "/ˈniː.ɒn griːn/", "蛍光グリーン", "", "keikō gurīn"], ["", "土黃色", "ㄊㄨˇ ㄏㄨㄤˊ ㄙㄜˋ", "土黄色", "tǔ huáng sè", "土黃色", "thô͘-n̂g-sik", "", "", "ochre", "/ˈo.kɚ/", "ochre", "/ˈəʊ.kə/", "オーカー", "", "ōkā"]];
 // 不顯示的列（依主題，由 build.py 注入）
@@ -329,14 +341,28 @@ Promise.all([
      const zh=use.length?clean(r[use[0].cols[0]]):'';
      if(!zh)return;
      if(HIDE.indexOf(zh)>=0)return;
-     const _r=[];let _x=12345+ri*2654435761%2147483647;
+     let _x=12345+ri*2654435761%2147483647;
      const rnd=()=>{_x=(_x*1103515245+12345)%2147483648;return _x/2147483648;};
-     /* 2026-12-09 孝瓏：零散感來自「大小差很大＋上下錯落」（仍不旋轉、左圖右文字） */
-     const tw=Math.round(110+rnd()*150),th=Math.round(tw*(0.72+rnd()*0.38));
-     /* 2026-12-07 孝瓏：不要旋轉（要正）；零散只靠間距，不靠轉角度 */
-     const rot=0,dx=0,dy=Math.round(rnd()*46-10),mx=Math.round(rnd()*30-6);
-     const sty='--tw:'+tw+'px;--th:'+th+'px;transform:rotate('+rot+'deg) translate('+dx+'px,'+dy+'px);margin-left:'+mx+'px';
-     h+='<div class="tcard" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
+     /* 2026-12-07 孝瓏：每個項目「左圖↔文字」間距一律相同（固定 gap），零散只動大小與位置 */
+     let tw,th,sty,cls='tcard';
+     if(MODE==='number_grid'){
+       /* 數字：整齊排序 → 等寬等高、依原順序排成網格（不散落、不縮放） */
+       tw=150;th=110;
+       sty='--tw:'+tw+'px;--th:'+th+'px';
+       cls+=' lg-grid';
+     }else if(MODE==='galaxy'){
+       /* 星球：星際場景 → 大小差很大＋環繞散佈（仍不旋轉、左圖右文字） */
+       tw=Math.round(96+rnd()*130);th=Math.round(tw*(0.86+rnd()*0.2));
+       const dx=Math.round(rnd()*40-20),dy=Math.round(rnd()*70-20);
+       sty='--tw:'+tw+'px;--th:'+th+'px;transform:translate('+dx+'px,'+dy+'px)';
+       cls+=' lg-galaxy';
+     }else{
+       /* 散落（預設）：大小不一＋上下錯落，不旋轉 */
+       tw=Math.round(110+rnd()*150);th=Math.round(tw*(0.72+rnd()*0.38));
+       const dy=Math.round(rnd()*46-10),mx=Math.round(rnd()*30-6);
+       sty='--tw:'+tw+'px;--th:'+th+'px;transform:translate(0,'+dy+'px);margin-left:'+mx+'px';
+     }
+     h+='<div class="'+cls+'" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
      use.forEach(g=>{
        const isKana=x=>/[぀-ヿ]/.test(x);
        let speak=clean(r[g.cols[0]]);
@@ -355,7 +381,7 @@ Promise.all([
      h+='</div>';
    });
    var warn=__OFFLINE?'<div class="status warn">⏳ 目前連不上 Google 試算表，這個頁面顯示的是<b>站內備份版</b>（你在試算表的即時修改暫時看不到）。<a onclick="location.reload()">重新載入</a></div>':'';
-   box.innerHTML=warn+'<div class="cards">'+h+'</div>';
+   box.innerHTML=warn+'<div class="cards mode-'+MODE+'">'+h+'</div>';
 
    // 右上角：語言選擇器（展開 → 選一種 → 只顯示該語言，繁體中文固定保留）
    const bar=document.getElementById('catbar');
