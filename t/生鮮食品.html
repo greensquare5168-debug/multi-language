@@ -129,12 +129,14 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 
 /* ==== 2026-12-05 孝瓏：改成卡片式自然擺放（左圖右語言，語言下方拼音，右上角選語言只能選一種）==== */
 /* 2026-12-07 孝瓏：不要框整齊排，要像英雜介紹頁一樣自然任意擺放 */
-.cards{position:relative;display:block;margin:6px 0 24px;padding:6px}
-.tcard{position:relative;display:inline-block;vertical-align:top;width:var(--tw,170px);margin:0;padding:6px 8px 8px;background:transparent;border:0;box-shadow:none;text-align:left}
-.tc-img{width:100%;height:var(--th,140px);display:flex;align-items:center;justify-content:center;background:transparent;border-radius:0;overflow:visible}
+/* 2026-12-09 孝瓏：零散但要「左圖右文字、不旋轉」→ 用不定寬的自動換行＋大小差＋上下錯落 */
+.cards{position:relative;display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px 22px;margin:10px 0 30px;padding:6px}
+/* 2026-12-09 孝瓏：卡片內「左圖右文字」、不旋轉（要正）；零散只靠項目的間距與大小差 */
+.tcard{position:relative;display:flex;align-items:center;gap:10px;flex:0 0 auto;margin:0;padding:6px 8px;background:transparent;border:0;box-shadow:none;text-align:left}
+.tc-img{flex:0 0 auto;width:var(--tw,170px);height:var(--th,140px);display:flex;align-items:center;justify-content:center;background:transparent;border-radius:0;overflow:visible}
 .tc-img .thumb{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
 .tc-img img{max-width:100%;max-height:100%;object-fit:contain}
-.tc-lang{flex:1 1 auto;min-width:0;display:flex;align-items:center}
+.tc-lang{flex:0 1 auto;min-width:0;display:flex;align-items:center}
 .tc-row{display:flex;align-items:center;gap:8px;width:100%}
 .tc-row .word{font-size:20px;font-weight:700;color:#1f3d2b;line-height:1.3}
 .tc-row .phon{display:block;font-size:13px;font-weight:400;color:#6b8a77;margin-top:2px}
@@ -158,7 +160,7 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 </style></head>
 <body>
 <div id="u4h"></div>
-<script src="https://greensquare5168-debug.github.io/music-library/header-loader.js?v=20261207e"></script>
+<script src="https://greensquare5168-debug.github.io/music-library/header-loader.js?v=20261207f"></script>
 <div class="wrap"><a class="back" href="../index.html">← 回語言對照表</a><h1>生鮮食品</h1><div id="catbar"></div><div id="box"><div class="status">載入中…</div></div><div class="note">資料來源：Google 試算表（即時讀取；若讀不到會自動用站內備份快照）</div><div class="note">圖片來源與授權：<a href="../圖片來源.html">圖片來源與授權</a>（Wikimedia Commons 自由授權 Public Domain／CC0／CC BY／CC BY-SA；基本概念圖示為本站自行繪製）</div></div><script>
 // 語言名稱顯示標題（括號內用該語言自己的寫法）— 孝瓏 2026-09-16「頂端請加()」
 const LANG_LABEL={'簡體中文':'簡體中文（简体中文）',
@@ -329,9 +331,11 @@ Promise.all([
      if(HIDE.indexOf(zh)>=0)return;
      const _r=[];let _x=12345+ri*2654435761%2147483647;
      const rnd=()=>{_x=(_x*1103515245+12345)%2147483648;return _x/2147483648;};
-     const tw=Math.round(140+rnd()*90),th=Math.round(tw*(0.72+rnd()*0.38));
-     const rot=(rnd()*7-3.5).toFixed(1),dx=Math.round(rnd()*10-5),dy=Math.round(rnd()*14-7);
-     const sty='--tw:'+tw+'px;--th:'+th+'px;transform:rotate('+rot+'deg) translate('+dx+'px,'+dy+'px)';
+     /* 2026-12-09 孝瓏：零散感來自「大小差很大＋上下錯落」（仍不旋轉、左圖右文字） */
+     const tw=Math.round(110+rnd()*150),th=Math.round(tw*(0.72+rnd()*0.38));
+     /* 2026-12-07 孝瓏：不要旋轉（要正）；零散只靠間距，不靠轉角度 */
+     const rot=0,dx=0,dy=Math.round(rnd()*46-10),mx=Math.round(rnd()*30-6);
+     const sty='--tw:'+tw+'px;--th:'+th+'px;transform:rotate('+rot+'deg) translate('+dx+'px,'+dy+'px);margin-left:'+mx+'px';
      h+='<div class="tcard" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
      use.forEach(g=>{
        const isKana=x=>/[぀-ヿ]/.test(x);
