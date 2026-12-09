@@ -139,7 +139,7 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 /* 2026-12-09 孝瓏：「數字1-10、11-20各排一行」→ 每列固定 10 個（窄螢幕改 5 個/列） */
 /* 2026-12-09 追加：0 獨立一行 → 每個 numrow 是一列；開頭 .numbreak 強制換行 */
 .cards.mode-number_row10{display:block}
-.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px 14px;align-items:center;margin-bottom:12px}
+.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px 14px;align-items:center;justify-items:start;margin-bottom:12px}
 /* 2026-12-09 修正：卡片寬度曾被 .tcard.lg-grid{width:100%} 撐滿單一格 → 改由 grid 格寬決定 */
 .cards.mode-number_row10 .tcard.lg-grid{width:100%;max-width:none;margin:0;transform:none}
 .cards.mode-number_row10 .numrow.numbreak{margin-top:26px}
@@ -401,14 +401,29 @@ Promise.all([
    /* 2026-12-09 孝瓏：數字 0 要独立一行（零→自己一列；1-10、11-20…各一列）
       → 產出後統一按「每 10 個一列」包成 .numrow，且「零」自己一列 */
    if(MODE==='number_row10'){
+     /* 2026-12-09 孝瓏指定分組：0 / 1-10 / 11-20 / 30,40..100 / 千、萬 … */
      const _parts=h.split('<div class="tcard');
      _parts.shift();
      const _list=_parts.map(x=>'<div class="tcard'+x);
-     const _zero=_list.filter(x=>/data-word="零"/.test(x));
-     const _rest=_list.filter(x=>!/data-word="零"/.test(x));
+     const _w=x=>{const m=x.match(/data-word="([^"]*)"/);return m?m[1]:'';};
+     const _pick=(a)=>_list.filter(x=>a.indexOf(_w(x))>=0);
+     const _used={};
+     const _rows=[
+       {cls:'numrow numbreak', names:['零']},
+       {cls:'numrow', names:['一','二','三','四','五','六','七','八','九','十']},
+       {cls:'numrow', names:['十一','十二','十三','十四','十五','十六','十七','十八','十九','二十']},
+       {cls:'numrow', names:['三十','四十','五十','六十','七十','八十','九十','一百']},
+       {cls:'numrow', names:['一千','一萬','十萬','一百萬','一千萬','一億','十億','一百億','一千億','一兆']}
+     ];
      let _g='';
-     if(_zero.length)_g+='<div class="numrow numbreak">'+_zero.join('')+'</div>';
-     for(let k=0;k<_rest.length;k+=10)_g+='<div class="numrow">'+_rest.slice(k,k+10).join('')+'</div>';
+     _rows.forEach(r=>{
+       const sel=_pick(r.names);
+       sel.forEach(x=>{const w=_w(x);_used[w]=1;});
+       if(sel.length)_g+='<div class="'+r.cls+'">'+sel.join('')+'</div>';
+     });
+     /* 其餘（分數／小數／負數…）照原順序，每 10 個一列 */
+     const _left=_list.filter(x=>!_used[_w(x)]);
+     for(let k=0;k<_left.length;k+=10)_g+='<div class="numrow">'+_left.slice(k,k+10).join('')+'</div>';
      h=_g;
    }
    var warn=__OFFLINE?'<div class="status warn">⏳ 目前連不上 Google 試算表，這個頁面顯示的是<b>站內備份版</b>（你在試算表的即時修改暫時看不到）。<a onclick="location.reload()">重新載入</a></div>':'';
