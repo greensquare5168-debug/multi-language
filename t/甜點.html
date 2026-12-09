@@ -139,7 +139,9 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 /* 2026-12-09 孝瓏：「數字1-10、11-20各排一行」→ 每列固定 10 個（窄螢幕改 5 個/列） */
 /* 2026-12-09 追加：0 獨立一行 → 每個 numrow 是一列；開頭 .numbreak 強制換行 */
 .cards.mode-number_row10{display:block}
-.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,1fr);gap:12px 14px;align-items:center;margin-bottom:12px}
+.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px 14px;align-items:center;margin-bottom:12px}
+/* 2026-12-09 修正：卡片寬度曾被 .tcard.lg-grid{width:100%} 撐滿單一格 → 改由 grid 格寬決定 */
+.cards.mode-number_row10 .tcard.lg-grid{width:100%;max-width:none;margin:0;transform:none}
 .cards.mode-number_row10 .numrow.numbreak{margin-top:26px}
 @media(max-width:1100px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(5,1fr)}}
 @media(max-width:640px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(3,1fr)}}
@@ -378,13 +380,7 @@ Promise.all([
        const dy=Math.round(rnd()*46-10),mx=Math.round(rnd()*30-6);
        sty='--tw:'+tw+'px;--th:'+th+'px;transform:translate(0,'+dy+'px);margin-left:'+mx+'px';
      }
-     /* 2026-12-09 孝瓏：數字 0 要独立一行（零→自己一列；1-10、11-20…各一列） */
-     let wrapStart='',wrapEnd='';
-     if(MODE==='number_row10'){
-       if(zh==='零'){wrapStart='<div class="numrow numbreak">';wrapEnd='</div>';}
-       else if(zh==='一'){wrapStart='<div class="numrow">';wrapEnd='</div>';}
-     }
-     h+=wrapStart+'<div class="'+cls+'" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
+     h+='<div class="'+cls+'" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
      use.forEach(g=>{
        const isKana=x=>/[぀-ヿ]/.test(x);
        let speak=clean(r[g.cols[0]]);
@@ -400,8 +396,21 @@ Promise.all([
          +'<button class="spk" data-name="'+g.name+'" data-text="'+speak.replace(/"/g,'&quot;')+'" data-phon="'+(phon||'').replace(/"/g,'&quot;')+'" onclick="spk(this)">&#128266;</button></div>'
          +'</div>';
      });
-     h+='</div>'+wrapEnd;
+     h+='</div>';
    });
+   /* 2026-12-09 孝瓏：數字 0 要独立一行（零→自己一列；1-10、11-20…各一列）
+      → 產出後統一按「每 10 個一列」包成 .numrow，且「零」自己一列 */
+   if(MODE==='number_row10'){
+     const _parts=h.split('<div class="tcard');
+     _parts.shift();
+     const _list=_parts.map(x=>'<div class="tcard'+x);
+     const _zero=_list.filter(x=>/data-word="零"/.test(x));
+     const _rest=_list.filter(x=>!/data-word="零"/.test(x));
+     let _g='';
+     if(_zero.length)_g+='<div class="numrow numbreak">'+_zero.join('')+'</div>';
+     for(let k=0;k<_rest.length;k+=10)_g+='<div class="numrow">'+_rest.slice(k,k+10).join('')+'</div>';
+     h=_g;
+   }
    var warn=__OFFLINE?'<div class="status warn">⏳ 目前連不上 Google 試算表，這個頁面顯示的是<b>站內備份版</b>（你在試算表的即時修改暫時看不到）。<a onclick="location.reload()">重新載入</a></div>':'';
    box.innerHTML=warn+'<div class="cards mode-'+MODE+'">'+h+'</div>';
 

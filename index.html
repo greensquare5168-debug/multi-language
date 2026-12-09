@@ -139,7 +139,9 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 /* 2026-12-09 孝瓏：「數字1-10、11-20各排一行」→ 每列固定 10 個（窄螢幕改 5 個/列） */
 /* 2026-12-09 追加：0 獨立一行 → 每個 numrow 是一列；開頭 .numbreak 強制換行 */
 .cards.mode-number_row10{display:block}
-.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,1fr);gap:12px 14px;align-items:center;margin-bottom:12px}
+.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px 14px;align-items:center;margin-bottom:12px}
+/* 2026-12-09 修正：卡片寬度曾被 .tcard.lg-grid{width:100%} 撐滿單一格 → 改由 grid 格寬決定 */
+.cards.mode-number_row10 .tcard.lg-grid{width:100%;max-width:none;margin:0;transform:none}
 .cards.mode-number_row10 .numrow.numbreak{margin-top:26px}
 @media(max-width:1100px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(5,1fr)}}
 @media(max-width:640px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(3,1fr)}}
