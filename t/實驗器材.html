@@ -140,16 +140,17 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 /* 2026-12-09 追加：0 獨立一行 → 每個 numrow 是一列；開頭 .numbreak 強制換行 */
 .cards.mode-number_row10{display:block}
 /* 2026-12-09 孝瓏「字都疊在一起」→ 不固定 10 格硬塞，改成自動換行、卡片各自留白（min 寬 + 不壓縮） */
-.cards.mode-number_row10 .numrow{display:flex;flex-wrap:wrap;gap:22px 34px;align-items:center;justify-content:flex-start;margin-bottom:22px;overflow:visible}
+.cards.mode-number_row10 .numrow{display:flex;flex-wrap:wrap;gap:14px 12px;align-items:flex-start;justify-content:flex-start;margin-bottom:16px;overflow:visible}
 /* 2026-12-09 修正：卡片寬度曾被 .tcard.lg-grid{width:100%} 撐滿單一格 → 改由 grid 格寬決定 */
-.cards.mode-number_row10 .tcard.lg-grid{flex:0 0 auto!important;width:auto!important;min-width:0;max-width:none!important;margin:0!important;transform:none!important;padding:6px 10px;overflow:visible}
+.cards.mode-number_row10 .tcard.lg-grid{flex:0 0 auto!important;width:auto!important;min-width:0;max-width:none!important;margin:0!important;transform:none!important;padding:2px 0;overflow:visible;gap:4px}
 .cards.mode-number_row10 .numrow.numbreak{margin-top:26px}
 
 
-.cards.mode-number_row10 .tc-img{width:76px;height:76px}
-.cards.mode-number_row10 .tc-row .word{font-size:16px;white-space:nowrap}
-.cards.mode-number_row10 .tc-row .phon{font-size:11px}
-.cards.mode-number_row10 .tc-row .spk{width:26px;height:26px;font-size:12px}
+.cards.mode-number_row10 .tc-img{width:var(--tw,40px);height:var(--th,40px)}
+.cards.mode-number_row10 .tc-row .word{font-size:13px;white-space:nowrap}
+.cards.mode-number_row10 .tc-row .word .phon{max-width:none}
+.cards.mode-number_row10 .tc-row .phon{font-size:9.5px;white-space:nowrap}
+.cards.mode-number_row10 .tc-row .spk{width:18px;height:18px;font-size:9px}
 .tcard.lg-grid{margin:0;transform:none;width:100%}
 .cards.mode-number_grid .tc-img{width:150px;height:110px}
 /* 星球：星際場景（深色星空＋星球環繞散佈） */
@@ -366,7 +367,7 @@ Promise.all([
        cls+=' lg-grid';
      }else if(MODE==='number_row10'){
        /* 2026-12-09 孝瓏：數字 1-10、11-20 各排一行 → 每列固定 10 個，等寬 */
-       tw=76;th=76;
+       tw=40;th=40;
        sty='--tw:'+tw+'px;--th:'+th+'px';
        cls+=' lg-grid';
      }else if(MODE==='galaxy'){
@@ -414,7 +415,8 @@ Promise.all([
        {cls:'numrow', names:['一','二','三','四','五','六','七','八','九','十']},
        {cls:'numrow', names:['十一','十二','十三','十四','十五','十六','十七','十八','十九','二十']},
        {cls:'numrow', names:['三十','四十','五十','六十','七十','八十','九十','一百']},
-       {cls:'numrow', names:['一千','一萬','十萬','一百萬','一千萬','一億','十億','一百億','一千億','一兆']}
+       {cls:'numrow', names:['一千','一萬','十萬','一百萬','一千萬']},
+       {cls:'numrow', names:['一億','十億','一百億','一千億','一兆']}
      ];
      let _g='';
      _rows.forEach(r=>{
