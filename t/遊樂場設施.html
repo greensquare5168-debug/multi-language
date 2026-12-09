@@ -137,9 +137,12 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 /* 數字：整齊排序（等寬網格，照原本順序） */
 .cards.mode-number_grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px 18px;align-items:center}
 /* 2026-12-09 孝瓏：「數字1-10、11-20各排一行」→ 每列固定 10 個（窄螢幕改 5 個/列） */
-.cards.mode-number_row10{display:grid;grid-template-columns:repeat(10,1fr);gap:12px 14px;align-items:center}
-@media(max-width:1100px){.cards.mode-number_row10{grid-template-columns:repeat(5,1fr)}}
-@media(max-width:640px){.cards.mode-number_row10{grid-template-columns:repeat(3,1fr)}}
+/* 2026-12-09 追加：0 獨立一行 → 每個 numrow 是一列；開頭 .numbreak 強制換行 */
+.cards.mode-number_row10{display:block}
+.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,1fr);gap:12px 14px;align-items:center;margin-bottom:12px}
+.cards.mode-number_row10 .numrow.numbreak{margin-top:26px}
+@media(max-width:1100px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:640px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(3,1fr)}}
 .cards.mode-number_row10 .tc-img{width:76px;height:76px}
 .cards.mode-number_row10 .tc-row .word{font-size:16px}
 .cards.mode-number_row10 .tc-row .phon{font-size:11px}
@@ -375,7 +378,13 @@ Promise.all([
        const dy=Math.round(rnd()*46-10),mx=Math.round(rnd()*30-6);
        sty='--tw:'+tw+'px;--th:'+th+'px;transform:translate(0,'+dy+'px);margin-left:'+mx+'px';
      }
-     h+='<div class="'+cls+'" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
+     /* 2026-12-09 孝瓏：數字 0 要独立一行（零→自己一列；1-10、11-20…各一列） */
+     let wrapStart='',wrapEnd='';
+     if(MODE==='number_row10'){
+       if(zh==='零'){wrapStart='<div class="numrow numbreak">';wrapEnd='</div>';}
+       else if(zh==='一'){wrapStart='<div class="numrow">';wrapEnd='</div>';}
+     }
+     h+=wrapStart+'<div class="'+cls+'" data-i="'+ri+'" style="'+sty+'"><div class="tc-img"><span class="thumb" data-topic="'+TOPIC+'" data-word="'+zh.replace(/"/g,'&quot;')+'" data-i="'+ri+'"></span></div>';
      use.forEach(g=>{
        const isKana=x=>/[぀-ヿ]/.test(x);
        let speak=clean(r[g.cols[0]]);
@@ -391,7 +400,7 @@ Promise.all([
          +'<button class="spk" data-name="'+g.name+'" data-text="'+speak.replace(/"/g,'&quot;')+'" data-phon="'+(phon||'').replace(/"/g,'&quot;')+'" onclick="spk(this)">&#128266;</button></div>'
          +'</div>';
      });
-     h+='</div>';
+     h+='</div>'+wrapEnd;
    });
    var warn=__OFFLINE?'<div class="status warn">⏳ 目前連不上 Google 試算表，這個頁面顯示的是<b>站內備份版</b>（你在試算表的即時修改暫時看不到）。<a onclick="location.reload()">重新載入</a></div>':'';
    box.innerHTML=warn+'<div class="cards mode-'+MODE+'">'+h+'</div>';
