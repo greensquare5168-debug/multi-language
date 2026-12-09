@@ -139,14 +139,15 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 /* 2026-12-09 孝瓏：「數字1-10、11-20各排一行」→ 每列固定 10 個（窄螢幕改 5 個/列） */
 /* 2026-12-09 追加：0 獨立一行 → 每個 numrow 是一列；開頭 .numbreak 強制換行 */
 .cards.mode-number_row10{display:block}
-.cards.mode-number_row10 .numrow{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:14px 28px;align-items:center;justify-items:center;margin-bottom:14px}
+/* 2026-12-09 孝瓏「字都疊在一起」→ 不固定 10 格硬塞，改成自動換行、卡片各自留白（min 寬 + 不壓縮） */
+.cards.mode-number_row10 .numrow{display:flex;flex-wrap:wrap;gap:22px 34px;align-items:center;justify-content:flex-start;margin-bottom:22px;overflow:visible}
 /* 2026-12-09 修正：卡片寬度曾被 .tcard.lg-grid{width:100%} 撐滿單一格 → 改由 grid 格寬決定 */
-.cards.mode-number_row10 .tcard.lg-grid{width:auto;max-width:none;margin:0;transform:none;padding:4px 6px}
+.cards.mode-number_row10 .tcard.lg-grid{flex:0 0 auto!important;width:auto!important;min-width:0;max-width:none!important;margin:0!important;transform:none!important;padding:6px 10px;overflow:visible}
 .cards.mode-number_row10 .numrow.numbreak{margin-top:26px}
-@media(max-width:1100px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(5,1fr)}}
-@media(max-width:640px){.cards.mode-number_row10 .numrow{grid-template-columns:repeat(3,1fr)}}
+
+
 .cards.mode-number_row10 .tc-img{width:76px;height:76px}
-.cards.mode-number_row10 .tc-row .word{font-size:16px}
+.cards.mode-number_row10 .tc-row .word{font-size:16px;white-space:nowrap}
 .cards.mode-number_row10 .tc-row .phon{font-size:11px}
 .cards.mode-number_row10 .tc-row .spk{width:26px;height:26px;font-size:12px}
 .tcard.lg-grid{margin:0;transform:none;width:100%}
