@@ -136,6 +136,14 @@ tr:nth-child(even) td.zcol2,tr:nth-child(even) td.zcol3{box-shadow:2px 0 0 #f7fc
 .tcard{position:relative;display:flex;align-items:center;gap:12px;flex:0 0 auto;margin:0;padding:6px 8px;background:transparent;border:0;box-shadow:none;text-align:left}
 /* 數字：整齊排序（等寬網格，照原本順序） */
 .cards.mode-number_grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px 18px;align-items:center}
+/* 2026-12-09 孝瓏：「數字1-10、11-20各排一行」→ 每列固定 10 個（窄螢幕改 5 個/列） */
+.cards.mode-number_row10{display:grid;grid-template-columns:repeat(10,1fr);gap:12px 14px;align-items:center}
+@media(max-width:1100px){.cards.mode-number_row10{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:640px){.cards.mode-number_row10{grid-template-columns:repeat(3,1fr)}}
+.cards.mode-number_row10 .tc-img{width:76px;height:76px}
+.cards.mode-number_row10 .tc-row .word{font-size:16px}
+.cards.mode-number_row10 .tc-row .phon{font-size:11px}
+.cards.mode-number_row10 .tc-row .spk{width:26px;height:26px;font-size:12px}
 .tcard.lg-grid{margin:0;transform:none;width:100%}
 .cards.mode-number_grid .tc-img{width:150px;height:110px}
 /* 星球：星際場景（深色星空＋星球環繞散佈） */
@@ -348,6 +356,11 @@ Promise.all([
      if(MODE==='number_grid'){
        /* 數字：整齊排序 → 等寬等高、依原順序排成網格（不散落、不縮放） */
        tw=150;th=110;
+       sty='--tw:'+tw+'px;--th:'+th+'px';
+       cls+=' lg-grid';
+     }else if(MODE==='number_row10'){
+       /* 2026-12-09 孝瓏：數字 1-10、11-20 各排一行 → 每列固定 10 個，等寬 */
+       tw=76;th=76;
        sty='--tw:'+tw+'px;--th:'+th+'px';
        cls+=' lg-grid';
      }else if(MODE==='galaxy'){
