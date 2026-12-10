@@ -584,16 +584,16 @@
   "鍬形蟲": "img/words/昆蟲/010.jpg",
   "飛蛾": "img/words/昆蟲/019.jpg"
  },
- "星期週": {
-  "星期": "img/words/星期週/000.jpg",
-  "星期一": "img/words/星期週/001.jpg",
-  "星期三": "img/words/星期週/003.jpg",
-  "星期二": "img/words/星期週/002.jpg",
-  "星期五": "img/words/星期週/005.jpg",
-  "星期六": "img/words/星期週/006.jpg",
-  "星期四": "img/words/星期週/004.jpg",
-  "星期日": "img/words/星期週/007.jpg",
-  "星期週": "img/topics/星期週.png"
+ "星期／週": {
+  "星期": "img/words/星期／週/000.jpg",
+  "星期一": "img/words/星期／週/001.jpg",
+  "星期三": "img/words/星期／週/003.jpg",
+  "星期二": "img/words/星期／週/002.jpg",
+  "星期五": "img/words/星期／週/005.jpg",
+  "星期六": "img/words/星期／週/006.jpg",
+  "星期四": "img/words/星期／週/004.jpg",
+  "星期日": "img/words/星期／週/007.jpg",
+  "星期／週": "img/topics/星期／週.png"
  },
  "星球": {
   "冥王星": "img/words/星球/011.jpg",
