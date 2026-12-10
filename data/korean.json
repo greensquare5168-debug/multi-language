@@ -1,1 +1,4908 @@
-{"數字": {"數字": {"ko": "숫자", "ro": "sutja", "src": "wiki"}, "零": {"ko": "영", "ro": "yeong", "src": "rule"}, "一": {"ko": "일", "ro": "il", "src": "rule"}, "二": {"ko": "이", "ro": "i", "src": "rule"}, "三": {"ko": "삼", "ro": "sam", "src": "rule"}, "四": {"ko": "사", "ro": "sa", "src": "rule"}, "五": {"ko": "오", "ro": "o", "src": "rule"}, "六": {"ko": "육", "ro": "yuk", "src": "rule"}, "七": {"ko": "칠", "ro": "chil", "src": "rule"}, "八": {"ko": "팔", "ro": "pal", "src": "rule"}, "九": {"ko": "구", "ro": "gu", "src": "rule"}, "十": {"ko": "십", "ro": "sip", "src": "rule"}, "十一": {"ko": "십일", "ro": "sibil", "src": "rule"}, "十二": {"ko": "십이", "ro": "sibi", "src": "rule"}, "十三": {"ko": "십삼", "ro": "sipsam", "src": "rule"}, "十四": {"ko": "십사", "ro": "sipsa", "src": "rule"}, "十五": {"ko": "십오", "ro": "sibo", "src": "rule"}, "十六": {"ko": "십육", "ro": "sibyuk", "src": "rule"}, "十七": {"ko": "십칠", "ro": "sipchil", "src": "rule"}, "十八": {"ko": "십팔", "ro": "sippal", "src": "rule"}, "十九": {"ko": "십구", "ro": "sipgu", "src": "rule"}, "二十": {"ko": "이십", "ro": "isip", "src": "rule"}, "三十": {"ko": "삼십", "ro": "samsip", "src": "rule"}, "四十": {"ko": "사십", "ro": "sasip", "src": "rule"}, "五十": {"ko": "오십", "ro": "osip", "src": "rule"}, "六十": {"ko": "육십", "ro": "yuksip", "src": "rule"}, "七十": {"ko": "칠십", "ro": "chilsip", "src": "rule"}, "八十": {"ko": "팔십", "ro": "palsip", "src": "rule"}, "九十": {"ko": "구십", "ro": "gusip", "src": "rule"}, "一百": {"ko": "백", "ro": "baek", "src": "rule"}, "一千": {"ko": "천", "ro": "cheon", "src": "rule"}, "一萬": {"ko": "만", "ro": "man", "src": "rule"}, "十萬": {"ko": "십만", "ro": "sipman", "src": "rule"}, "一百萬": {"ko": "백만", "ro": "baekman", "src": "rule"}, "一千萬": {"ko": "천만", "ro": "cheonman", "src": "rule"}, "一億": {"ko": "억", "ro": "eok", "src": "rule"}, "十億": {"ko": "십억", "ro": "sibeok", "src": "rule"}, "一百億": {"ko": "백억", "ro": "baegeok", "src": "rule"}, "一千億": {"ko": "천억", "ro": "cheoneok", "src": "rule"}, "一兆": {"ko": "일조", "ro": "iljo", "src": "rule"}, "二分之一": {"ko": "이분의 일", "ro": "ibunui il", "src": "human"}, "四分之一": {"ko": "사분의일", "ro": "sabunuiil", "src": "llm"}, "零點一": {"ko": "십분의일", "ro": "sipbunuiil", "src": "llm"}, "負一": {"ko": "마이너스 일", "ro": "maineoseu il", "src": "human"}}, "形狀": {"形狀": {"ko": "모양", "ro": "moyang", "src": "wiki"}, "圓形": {"ko": "원", "ro": "won", "src": "wiki"}, "三角形": {"ko": "삼각형", "ro": "samgakhyeong", "src": "wiki"}, "正方形": {"ko": "정사각형", "ro": "jeongsagakhyeong", "src": "wiki"}, "長方形": {"ko": "직사각형", "ro": "jiksagakhyeong", "src": "mymemory"}, "平行四邊形": {"ko": "평행사변형", "ro": "pyeonghaengsabyeonhyeong", "src": "wiki"}, "菱形": {"ko": "마름모", "ro": "mareummo", "src": "wiki"}, "梯形": {"ko": "사다리꼴", "ro": "sadarikkol", "src": "wiki"}, "五角形": {"ko": "오각형", "ro": "ogakhyeong", "src": "llm"}, "六角形": {"ko": "육각형", "ro": "yukgakhyeong", "src": "mymemory"}, "正方體": {"ko": "정육면체", "ro": "jeongyukmyeonche", "src": "wiki"}, "長方體": {"ko": "직육면체", "ro": "jigyukmyeonche", "src": "wiki"}, "球體": {"ko": "공", "ro": "gong", "src": "wiki"}, "圓柱體": {"ko": "원통체", "ro": "wontongche", "src": "llm"}, "三角柱體": {"ko": "삼각기둥", "ro": "samgakgidung", "src": "llm"}, "圓錐體": {"ko": "원뿔체", "ro": "wonppulche", "src": "llm"}}, "顏色": {"顏色": {"ko": "색", "ro": "saek", "src": "wiki"}, "紅色": {"ko": "빨강", "ro": "ppalgang", "src": "wiki"}, "藍色": {"ko": "파랑", "ro": "parang", "src": "wiki"}, "黃色": {"ko": "노랑", "ro": "norang", "src": "wiki"}, "綠色": {"ko": "녹색", "ro": "noksaek", "src": "wiki"}, "橘色": {"ko": "오렌지", "ro": "orenji", "src": "mymemory"}, "紫色": {"ko": "자주", "ro": "jaju", "src": "wiki"}, "粉紅色": {"ko": "분홍", "ro": "bunhong", "src": "wiki"}, "黑色": {"ko": "검정", "ro": "geomjeong", "src": "wiki"}, "白色": {"ko": "하양", "ro": "hayang", "src": "wiki"}, "咖啡色": {"ko": "갈색", "ro": "galsaek", "src": "mymemory"}, "金色": {"ko": "금색", "ro": "geumsaek", "src": "wiki"}, "銀色": {"ko": "은색", "ro": "eunsaek", "src": "wiki"}, "灰色": {"ko": "회색", "ro": "hoesaek", "src": "wiki"}}, "方位": {"方位": {"ko": "방위", "ro": "bangwi", "src": "wiki"}, "上": {"ko": "상하좌우", "ro": "sanghajwau", "src": "wiki"}, "下": {"ko": "상대적방향", "ro": "sangdaejeokbanghyang", "src": "wiki"}, "左": {"ko": "상하좌우", "ro": "sanghajwau", "src": "wiki"}, "右": {"ko": "상하좌우", "ro": "sanghajwau", "src": "wiki"}, "東": {"ko": "동쪽", "ro": "dongjjok", "src": "wiki"}, "西": {"ko": "서쪽", "ro": "seojjok", "src": "wiki"}, "南": {"ko": "남쪽", "ro": "namjjok", "src": "wiki"}, "北": {"ko": "북쪽", "ro": "bukjjok", "src": "wiki"}}, "科目": {"科目": {"ko": "학문분야목록", "ro": "hakmunbunyamokrok", "src": "wiki"}, "國語": {"ko": "국어", "ro": "gugeo", "src": "llm"}, "數學": {"ko": "수학", "ro": "suhak", "src": "wiki"}, "英語": {"ko": "영어", "ro": "yeongeo", "src": "wiki"}, "歷史": {"ko": "역사", "ro": "yeoksa", "src": "wiki"}, "地理": {"ko": "지리학", "ro": "jirihak", "src": "wiki"}, "生物": {"ko": "생물", "ro": "saengmul", "src": "wiki"}, "科學": {"ko": "과학", "ro": "gwahak", "src": "wiki"}, "物理": {"ko": "물리학", "ro": "mulrihak", "src": "wiki"}, "化學": {"ko": "화학", "ro": "hwahak", "src": "wiki"}, "美術": {"ko": "미술", "ro": "misul", "src": "wiki"}, "音樂": {"ko": "음악", "ro": "eumak", "src": "wiki"}, "社會": {"ko": "사회", "ro": "sahoe", "src": "wiki"}, "體育": {"ko": "스포츠", "ro": "seupocheu", "src": "mymemory"}}, "月份": {"月份": {"ko": "달", "ro": "dal", "src": "wiki"}, "一月": {"ko": "월", "ro": "wol", "src": "llm"}, "二月": {"ko": "월", "ro": "wol", "src": "llm"}, "三月": {"ko": "월", "ro": "wol", "src": "llm"}, "四月": {"ko": "4월", "ro": "4wol", "src": "wiki"}, "五月": {"ko": "월", "ro": "wol", "src": "llm"}, "六月": {"ko": "월", "ro": "wol", "src": "llm"}, "七月": {"ko": "월", "ro": "wol", "src": "llm"}, "八月": {"ko": "어거스트", "ro": "eogeoseuteu", "src": "wiki"}, "九月": {"ko": "9월", "ro": "9wol", "src": "wiki"}, "十月": {"ko": "10월", "ro": "10wol", "src": "wiki"}, "十一月": {"ko": "월", "ro": "wol", "src": "llm"}, "十二月": {"ko": "월", "ro": "wol", "src": "llm"}}, "季節": {"季節": {"ko": "계절", "ro": "gyejeol", "src": "wiki"}, "春": {"ko": "봄", "ro": "bom", "src": "wiki"}, "夏": {"ko": "여름", "ro": "yeoreum", "src": "wiki"}, "秋": {"ko": "가을", "ro": "gaeul", "src": "wiki"}, "冬": {"ko": "겨울", "ro": "gyeoul", "src": "wiki"}}, "星期／週": {"星期": {"ko": "요일", "ro": "yoil", "src": "llm"}, "星期一": {"ko": "월요일", "ro": "woryoil", "src": "wiki"}, "星期二": {"ko": "화요일", "ro": "hwayoil", "src": "wiki"}, "星期三": {"ko": "수요일", "ro": "suyoil", "src": "wiki"}, "星期四": {"ko": "목요일", "ro": "mogyoil", "src": "wiki"}, "星期五": {"ko": "금요일", "ro": "geumyoil", "src": "wiki"}, "星期六": {"ko": "토요일", "ro": "toyoil", "src": "wiki"}, "星期日": {"ko": "일요일", "ro": "iryoil", "src": "wiki"}}, "時段": {"時段": {"ko": "시간", "ro": "sigan", "src": "wiki"}, "早上": {"ko": "아침", "ro": "achim", "src": "llm"}, "中午": {"ko": "한낮", "ro": "hannat", "src": "wiki"}, "傍晚": {"ko": "저녁", "ro": "jeonyeok", "src": "mymemory"}, "晚上": {"ko": "밤", "ro": "bam", "src": "llm"}}, "時間": {"時間": {"ko": "시간", "ro": "sigan", "src": "wiki"}, "一點鐘": {"ko": "한 시", "ro": "han si", "src": "rule"}, "一點半": {"ko": "한 시 반", "ro": "han si ban", "src": "rule"}, "二點鐘": {"ko": "두 시", "ro": "du si", "src": "rule"}, "二點半": {"ko": "두 시 반", "ro": "du si ban", "src": "rule"}, "三點鐘": {"ko": "세 시", "ro": "se si", "src": "rule"}, "三點半": {"ko": "세 시 반", "ro": "se si ban", "src": "rule"}, "四點鐘": {"ko": "네 시", "ro": "ne si", "src": "rule"}, "四點半": {"ko": "네 시 반", "ro": "ne si ban", "src": "rule"}, "五點鐘": {"ko": "다섯 시", "ro": "daseot si", "src": "rule"}, "五點半": {"ko": "다섯 시 반", "ro": "daseot si ban", "src": "rule"}, "六點鐘": {"ko": "여섯 시", "ro": "yeoseot si", "src": "rule"}, "六點半": {"ko": "여섯 시 반", "ro": "yeoseot si ban", "src": "rule"}, "七點鐘": {"ko": "일곱 시", "ro": "ilgop si", "src": "rule"}, "七點半": {"ko": "일곱 시 반", "ro": "ilgop si ban", "src": "rule"}, "八點鐘": {"ko": "여덟 시", "ro": "yeodeol si", "src": "rule"}, "八點半": {"ko": "여덟 시 반", "ro": "yeodeol si ban", "src": "rule"}, "九點鐘": {"ko": "아홉 시", "ro": "ahop si", "src": "rule"}, "九點半": {"ko": "아홉 시 반", "ro": "ahop si ban", "src": "rule"}, "十點鐘": {"ko": "열 시", "ro": "yeol si", "src": "rule"}, "十點半": {"ko": "열 시 반", "ro": "yeol si ban", "src": "rule"}, "十一點鐘": {"ko": "열한 시", "ro": "yeolhan si", "src": "rule"}, "十一點半": {"ko": "열한 시 반", "ro": "yeolhan si ban", "src": "rule"}, "十二點鐘": {"ko": "열두 시", "ro": "yeoldu si", "src": "rule"}, "十二點半": {"ko": "열두 시 반", "ro": "yeoldu si ban", "src": "rule"}}, "場所": {"場所": {"ko": "장소", "ro": "jangso", "src": "mymemory"}, "學校": {"ko": "학교", "ro": "hakgyo", "src": "wiki"}, "幼稚園": {"ko": "유치원", "ro": "yuchiwon", "src": "wiki"}, "圖書館": {"ko": "도서관", "ro": "doseogwan", "src": "wiki"}, "銀行": {"ko": "은행", "ro": "eunhaeng", "src": "wiki"}, "郵局": {"ko": "우체국", "ro": "ucheguk", "src": "wiki"}, "醫院": {"ko": "병원", "ro": "byeongwon", "src": "wiki"}, "餐廳": {"ko": "레스토랑", "ro": "reseutorang", "src": "mymemory"}, "車站": {"ko": "대중교통정류장", "ro": "daejunggyotongjeongryujang", "src": "wiki"}, "機場": {"ko": "공항", "ro": "gonghang", "src": "wiki"}, "動物園": {"ko": "동물원", "ro": "dongmurwon", "src": "wiki"}, "公司": {"ko": "회사", "ro": "hoesa", "src": "wiki"}, "工廠": {"ko": "공장", "ro": "gongjang", "src": "wiki"}, "電影院": {"ko": "영화관", "ro": "yeonghwagwan", "src": "wiki"}, "劇院": {"ko": "극장", "ro": "geukjang", "src": "llm"}, "加油站": {"ko": "주유소", "ro": "juyuso", "src": "wiki"}, "停車場": {"ko": "주차", "ro": "jucha", "src": "wiki"}, "博物館": {"ko": "박물관", "ro": "bakmulgwan", "src": "wiki"}, "旅館": {"ko": "호텔", "ro": "hotel", "src": "wiki"}, "商店": {"ko": "가게", "ro": "gage", "src": "wiki"}, "超市": {"ko": "슈퍼마켓", "ro": "syupeomaket", "src": "wiki"}, "百貨公司": {"ko": "백화점", "ro": "baekhwajeom", "src": "wiki"}, "酒吧": {"ko": "바", "ro": "ba", "src": "wiki"}, "法院": {"ko": "법원", "ro": "beobwon", "src": "wiki"}, "公園": {"ko": "공원", "ro": "gongwon", "src": "wiki"}, "遊樂園": {"ko": "놀이공원", "ro": "norigongwon", "src": "wiki"}}, "運動": {"運動": {"ko": "스포츠", "ro": "seupocheu", "src": "wiki"}, "足球": {"ko": "축구", "ro": "chukgu", "src": "wiki"}, "籃球": {"ko": "농구", "ro": "nonggu", "src": "wiki"}, "排球": {"ko": "배구", "ro": "baegu", "src": "wiki"}, "網球": {"ko": "테니스", "ro": "teniseu", "src": "wiki"}, "橄欖球": {"ko": "럭비유니언", "ro": "reokbiyunieon", "src": "wiki"}, "躲避球": {"ko": "피구볼", "ro": "pigubol", "src": "llm"}, "桌球": {"ko": "당구", "ro": "danggu", "src": "mymemory"}, "撞球": {"ko": "당구", "ro": "danggu", "src": "wiki"}, "保齡球": {"ko": "텐핀볼링", "ro": "tenpinbolring", "src": "wiki"}, "高爾夫球": {"ko": "골프", "ro": "golpeu", "src": "wiki"}, "直排輪": {"ko": "인라인", "ro": "inrain", "src": "llm"}, "溜冰": {"ko": "스케이팅", "ro": "seukeiting", "src": "llm"}, "曲棍球": {"ko": "하키", "ro": "haki", "src": "wiki"}, "游泳": {"ko": "수영", "ro": "suyeong", "src": "wiki"}, "浮淺": {"ko": "얅음", "ro": "yalgeum", "src": "llm"}, "潛水": {"ko": "잠수", "ro": "jamsu", "src": "wiki"}, "衝浪": {"ko": "파도타기", "ro": "padotagi", "src": "wiki"}, "風浪板": {"ko": "윈드서핑", "ro": "windeuseoping", "src": "wiki"}, "拔河": {"ko": "줄다리기", "ro": "juldarigi", "src": "wiki"}, "跳繩": {"ko": "줄넘기", "ro": "julneomgi", "src": "wiki"}, "槓鈴": {"ko": "역기", "ro": "yeokgi", "src": "wiki"}, "啞鈴": {"ko": "아령", "ro": "aryeong", "src": "wiki"}, "瑜珈": {"ko": "요가", "ro": "yoga", "src": "wiki"}, "標槍": {"ko": "재블린", "ro": "jaebeulrin", "src": "wiki"}, "鏈球": {"ko": "해머던지기", "ro": "haemeodeonjigi", "src": "wiki"}, "鐵餅": {"ko": "원반던지기", "ro": "wonbandeonjigi", "src": "wiki"}, "鉛球": {"ko": "포환던지기", "ro": "pohwandeonjigi", "src": "wiki"}, "射擊": {"ko": "사격", "ro": "sagyeok", "src": "wiki"}, "射箭": {"ko": "궁술", "ro": "gungsul", "src": "wiki"}, "空手道": {"ko": "공수도", "ro": "gongsudo", "src": "wiki"}, "跆拳道": {"ko": "태권도", "ro": "taegwondo", "src": "wiki"}, "柔道": {"ko": "유도", "ro": "yudo", "src": "wiki"}, "劍道": {"ko": "검도", "ro": "geomdo", "src": "wiki"}, "擊劍": {"ko": "펜싱", "ro": "pensing", "src": "wiki"}, "拳擊": {"ko": "권투", "ro": "gwontu", "src": "wiki"}, "摔角": {"ko": "레슬링", "ro": "reseulring", "src": "mymemory"}, "相撲": {"ko": "스모", "ro": "seumo", "src": "wiki"}, "攀岩": {"ko": "암벽등반", "ro": "ambyeokdeungban", "src": "wiki"}, "降落傘": {"ko": "낙하산", "ro": "nakhasan", "src": "wiki"}, "飛行傘": {"ko": "플라이트슈트", "ro": "peulraiteusyuteu", "src": "llm"}, "滑翔翼": {"ko": "행글라이딩", "ro": "haenggeulraiding", "src": "wiki"}}, "娛樂": {"娛樂": {"ko": "엔터테인먼트", "ro": "enteoteinmeonteu", "src": "wiki"}, "卡拉OK": {"ko": "가라오케", "ro": "garaoke", "src": "wiki"}, "象棋": {"ko": "샹치", "ro": "syangchi", "src": "wiki"}, "暗棋": {"ko": "암호체스", "ro": "amhocheseu", "src": "llm"}, "圍棋": {"ko": "바둑", "ro": "baduk", "src": "wiki"}, "五子棋": {"ko": "오목", "ro": "omok", "src": "wiki"}, "跳棋": {"ko": "체스", "ro": "cheseu", "src": "llm"}, "西洋棋": {"ko": "체스", "ro": "cheseu", "src": "wiki"}, "撲克牌": {"ko": "포커", "ro": "pokeo", "src": "llm"}, "魔術方塊": {"ko": "루빅스큐브", "ro": "rubikseukyubeu", "src": "wiki"}, "骰子": {"ko": "주사위", "ro": "jusawi", "src": "wiki"}, "轉盤": {"ko": "턴테이블", "ro": "teonteibeul", "src": "mymemory"}, "籌碼": {"ko": "카지노토큰", "ro": "kajinotokeun", "src": "wiki"}, "麻將": {"ko": "마작", "ro": "majak", "src": "wiki"}, "骨牌": {"ko": "골패", "ro": "golpae", "src": "wiki"}, "數獨": {"ko": "스도쿠", "ro": "seudoku", "src": "wiki"}, "填字遊戲": {"ko": "십자말풀이", "ro": "sipjamalpuri", "src": "llm"}, "彈珠檯": {"ko": "핀볼머신", "ro": "pinbolmeosin", "src": "llm"}, "小鋼珠": {"ko": "파친코", "ro": "pachinko", "src": "wiki"}, "街機": {"ko": "아케이드비디오게임", "ro": "akeideubidiogeim", "src": "wiki"}, "扭蛋機": {"ko": "기계", "ro": "gigye", "src": "llm"}, "角子機": {"ko": "슬롯머신", "ro": "seulrotmeosin", "src": "mymemory"}}, "水果": {"水果": {"ko": "과일", "ro": "gwail", "src": "wiki"}, "蘋果": {"ko": "사과", "ro": "sagwa", "src": "wiki"}, "梨子": {"ko": "배", "ro": "bae", "src": "human"}, "李子": {"ko": "자두", "ro": "jadu", "src": "human"}, "杏子": {"ko": "살구", "ro": "salgu", "src": "human"}, "香蕉": {"ko": "바나나", "ro": "banana", "src": "wiki"}, "桃子": {"ko": "복숭아", "ro": "boksunga", "src": "human"}, "芭樂": {"ko": "구아바", "ro": "guaba", "src": "human"}, "葡萄": {"ko": "포도", "ro": "podo", "src": "wiki"}, "櫻桃": {"ko": "체리", "ro": "cheri", "src": "human"}, "奇異果": {"ko": "키위", "ro": "kiwi", "src": "human"}, "西瓜": {"ko": "수박", "ro": "subak", "src": "wiki"}, "草莓": {"ko": "딸기", "ro": "ttalgi", "src": "wiki"}, "藍莓": {"ko": "블루베리", "ro": "beulruberi", "src": "human"}, "黑莓": {"ko": "블랙베리", "ro": "beulraekberi", "src": "human"}, "蔓越莓": {"ko": "크랜베리", "ro": "keuraenberi", "src": "human"}, "覆盆子": {"ko": "라즈베리", "ro": "rajeuberi", "src": "human"}, "醋栗": {"ko": "구스베리", "ro": "guseuberi", "src": "human"}, "桑葚": {"ko": "오디", "ro": "odi", "src": "human"}, "柳橙": {"ko": "오렌지", "ro": "orenji", "src": "human"}, "橘子": {"ko": "귤", "ro": "gyul", "src": "human"}, "柚子": {"ko": "유자", "ro": "yuja", "src": "human"}, "檸檬": {"ko": "레몬", "ro": "remon", "src": "human"}, "萊姆": {"ko": "라임", "ro": "raim", "src": "human"}, "葡萄柚": {"ko": "자몽", "ro": "jamong", "src": "human"}, "芒果": {"ko": "망고", "ro": "manggo", "src": "human"}, "鳳梨": {"ko": "파인애플", "ro": "painaepeul", "src": "human"}, "酪梨": {"ko": "아보카도", "ro": "abokado", "src": "human"}, "釋迦": {"ko": "슈가애플", "ro": "syugaaepeul", "src": "human"}, "荔枝": {"ko": "리치", "ro": "richi", "src": "human"}, "龍眼": {"ko": "용안", "ro": "yongan", "src": "human"}, "蓮霧": {"ko": "왁스애플", "ro": "wakseuaepeul", "src": "human"}, "哈密瓜": {"ko": "멜론", "ro": "melron", "src": "human"}, "椰子": {"ko": "코코넛", "ro": "kokoneot", "src": "human"}, "甘蔗": {"ko": "사탕수수", "ro": "satangsusu", "src": "human"}, "楊桃": {"ko": "스타프루트", "ro": "seutapeuruteu", "src": "human"}, "無花果": {"ko": "무화과", "ro": "muhwagwa", "src": "human"}, "火龍果": {"ko": "용과", "ro": "yonggwa", "src": "human"}, "柿子": {"ko": "감", "ro": "gam", "src": "human"}, "橄欖": {"ko": "올리브", "ro": "olribeu", "src": "human"}, "棗子": {"ko": "대추", "ro": "daechu", "src": "human"}, "枇杷": {"ko": "비파", "ro": "bipa", "src": "human"}, "石榴": {"ko": "석류", "ro": "seokryu", "src": "human"}, "榴槤": {"ko": "두리안", "ro": "durian", "src": "human"}, "山竹": {"ko": "망고스틴", "ro": "manggoseutin", "src": "human"}, "紅毛丹": {"ko": "람부탄", "ro": "rambutan", "src": "human"}, "蛇皮果": {"ko": "살라크", "ro": "salrakeu", "src": "human"}, "愛玉": {"ko": "아이위", "ro": "aiwi", "src": "human"}, "可可果": {"ko": "카카오", "ro": "kakao", "src": "human"}, "咖啡果": {"ko": "커피", "ro": "keopi", "src": "human"}}, "飲料": {"飲料": {"ko": "음료", "ro": "eumryo", "src": "wiki"}, "水": {"ko": "물", "ro": "mul", "src": "wiki"}, "牛奶": {"ko": "우유", "ro": "uyu", "src": "wiki"}, "優酪乳": {"ko": "요구르트", "ro": "yogureuteu", "src": "wiki"}, "優格": {"ko": "요구르트", "ro": "yogureuteu", "src": "wiki"}, "豆漿": {"ko": "더우장", "ro": "deoujang", "src": "wiki"}, "果汁": {"ko": "주스", "ro": "juseu", "src": "wiki"}, "汽水": {"ko": "청량음료", "ro": "cheongryangeumryo", "src": "wiki"}, "彈珠汽水": {"ko": "라무네", "ro": "ramune", "src": "wiki"}, "可樂": {"ko": "콜라", "ro": "kolra", "src": "wiki"}, "沙士": {"ko": "사사", "ro": "sasa", "src": "llm"}, "奶昔": {"ko": "밀크셰이크", "ro": "milkeusyeikeu", "src": "wiki"}, "珍珠奶茶": {"ko": "버블티", "ro": "beobeulti", "src": "wiki"}, "咖啡": {"ko": "커피", "ro": "keopi", "src": "wiki"}, "茶": {"ko": "차", "ro": "cha", "src": "wiki"}, "酒": {"ko": "술", "ro": "sul", "src": "wiki"}}, "甜點": {"甜點": {"ko": "후식", "ro": "husik", "src": "wiki"}, "餅乾": {"ko": "비스킷", "ro": "biseukit", "src": "wiki"}, "糖果": {"ko": "사탕", "ro": "satang", "src": "wiki"}, "甜甜圈": {"ko": "도넛", "ro": "doneot", "src": "wiki"}, "貝果": {"ko": "베이글", "ro": "beigeul", "src": "wiki"}, "棒棒糖": {"ko": "막대사탕", "ro": "makdaesatang", "src": "wiki"}, "拐杖糖": {"ko": "캔디케인", "ro": "kaendikein", "src": "wiki"}, "口香糖": {"ko": "껌", "ro": "kkeom", "src": "wiki"}, "泡芙": {"ko": "프로피트롤", "ro": "peuropiteurol", "src": "wiki"}, "閃電泡芙": {"ko": "에클레르", "ro": "ekeulrereu", "src": "wiki"}, "布丁": {"ko": "푸딩", "ro": "puding", "src": "wiki"}, "果凍": {"ko": "젤리", "ro": "jelri", "src": "wiki"}, "巧克力": {"ko": "초콜릿", "ro": "chokolrit", "src": "wiki"}, "棉花糖(顆狀)": {"ko": "마시멜로", "ro": "masimelro", "src": "mymemory"}, "棉花糖(絲狀)": {"ko": "스피너", "ro": "seupineo", "src": "llm"}, "冰淇淋": {"ko": "아이스크림", "ro": "aiseukeurim", "src": "wiki"}, "冰棒": {"ko": "막대아이스크림", "ro": "makdaeaiseukeurim", "src": "wiki"}, "聖代": {"ko": "선디", "ro": "seondi", "src": "wiki"}, "挫冰": {"ko": "빙수", "ro": "bingsu", "src": "llm"}, "蛋糕": {"ko": "케이크", "ro": "keikeu", "src": "wiki"}, "馬芬": {"ko": "머핀", "ro": "meopin", "src": "mymemory"}, "派": {"ko": "파이", "ro": "pai", "src": "mymemory"}, "塔": {"ko": "탑파", "ro": "tappa", "src": "wiki"}, "鬆餅": {"ko": "팬케이크", "ro": "paenkeikeu", "src": "llm"}, "華夫餅": {"ko": "와플", "ro": "wapeul", "src": "mymemory"}, "可麗餅": {"ko": "크레프", "ro": "keurepeu", "src": "wiki"}, "爆米花": {"ko": "팝콘", "ro": "papkon", "src": "wiki"}, "提拉米蘇": {"ko": "티라미수", "ro": "tiramisu", "src": "wiki"}, "鳳梨酥": {"ko": "펑리수", "ro": "peongrisu", "src": "wiki"}, "麻糬": {"ko": "모찌", "ro": "mojji", "src": "wiki"}, "和菓子": {"ko": "화과자", "ro": "hwagwaja", "src": "wiki"}, "椪糖": {"ko": "벌집사탕", "ro": "beoljipsatang", "src": "wiki"}}, "生鮮食品": {"生鮮食品": {"ko": "신선식품", "ro": "sinseonsikpum", "src": "llm"}, "米": {"ko": "쌀", "ro": "ssal", "src": "wiki"}, "蛋": {"ko": "알", "ro": "al", "src": "wiki"}, "皮蛋": {"ko": "피단", "ro": "pidan", "src": "wiki"}, "黃油": {"ko": "버터", "ro": "beoteo", "src": "mymemory"}, "起司": {"ko": "치즈", "ro": "chijeu", "src": "mymemory"}, "肉": {"ko": "고기", "ro": "gogi", "src": "llm"}, "雞肉": {"ko": "닭고기", "ro": "dakgogi", "src": "wiki"}, "牛肉": {"ko": "쇠고기", "ro": "soegogi", "src": "wiki"}, "豬肉": {"ko": "돼지고기", "ro": "dwaejigogi", "src": "wiki"}, "羊肉": {"ko": "양고기", "ro": "yanggogi", "src": "mymemory"}, "火腿": {"ko": "햄", "ro": "haem", "src": "wiki"}, "香腸": {"ko": "소시지", "ro": "sosiji", "src": "wiki"}, "培根": {"ko": "베이컨", "ro": "beikeon", "src": "wiki"}, "豆腐": {"ko": "두부", "ro": "dubu", "src": "wiki"}}, "夜市小吃": {"夜市小吃": {"ko": "야시장", "ro": "yasijang", "src": "llm"}, "蚵仔煎": {"ko": "어아찌안", "ro": "eoajjian", "src": "wiki"}, "臭豆腐": {"ko": "취두부", "ro": "chwidubu", "src": "wiki"}, "肉圓": {"ko": "미트볼", "ro": "miteubol", "src": "wiki"}, "麵線糊": {"ko": "어아미수앙", "ro": "eoamisuang", "src": "wiki"}, "鹽酥雞": {"ko": "소금치킨", "ro": "sogeumchikin", "src": "llm"}, "豬血糕": {"ko": "띠후에꾸에", "ro": "ttihuekkue", "src": "wiki"}, "棺材板": {"ko": "꾸앙차빵", "ro": "kkuangchappang", "src": "wiki"}, "韭菜盒子": {"ko": "부추", "ro": "buchu", "src": "llm"}, "蔥油餅": {"ko": "충유빙", "ro": "chungyubing", "src": "wiki"}, "大腸包小腸": {"ko": "다창바오샤오창", "ro": "dachangbaosyaochang", "src": "wiki"}, "胡椒餅": {"ko": "후추빵", "ro": "huchuppang", "src": "llm"}, "刈包": {"ko": "꾸아빠우", "ro": "kkuappau", "src": "wiki"}, "豆花": {"ko": "두부푸딩", "ro": "dubupuding", "src": "wiki"}, "車輪餅": {"ko": "이마가와야키", "ro": "imagawayaki", "src": "wiki"}, "雞蛋糕": {"ko": "치킨케이크", "ro": "chikinkeikeu", "src": "mymemory"}, "潤餅": {"ko": "룬삐앙", "ro": "runppiang", "src": "wiki"}, "粽子": {"ko": "쭝쯔", "ro": "jjungjjeu", "src": "wiki"}}, "交通工具": {"交通工具": {"ko": "탈것", "ro": "talgeot", "src": "wiki"}, "腳踏車": {"ko": "자전거", "ro": "jajeongeo", "src": "mymemory"}, "三輪車": {"ko": "삼륜차", "ro": "samryuncha", "src": "wiki"}, "獨輪車": {"ko": "외발자전거", "ro": "oebaljajeongeo", "src": "mymemory"}, "摩托車": {"ko": "모터사이클", "ro": "moteosaikeul", "src": "wiki"}, "汽車": {"ko": "자동차", "ro": "jadongcha", "src": "wiki"}, "跑車": {"ko": "스포츠카", "ro": "seupocheuka", "src": "wiki"}, "敞篷車": {"ko": "컨버터블", "ro": "keonbeoteobeul", "src": "mymemory"}, "箱型車": {"ko": "박스트럭", "ro": "bakseuteureok", "src": "llm"}, "露營車": {"ko": "레크리에이션용탈것", "ro": "rekeurieisyeonyongtalgeot", "src": "wiki"}, "計程車": {"ko": "택시", "ro": "taeksi", "src": "wiki"}, "公車": {"ko": "버스", "ro": "beoseu", "src": "mymemory"}, "校車": {"ko": "통학버스", "ro": "tonghakbeoseu", "src": "wiki"}, "郵務車": {"ko": "우체차량", "ro": "uchecharyang", "src": "llm"}, "垃圾車": {"ko": "쓰레기차", "ro": "sseuregicha", "src": "mymemory"}, "拖吊車": {"ko": "견인차", "ro": "gyeonincha", "src": "wiki"}, "施救車": {"ko": "구조차", "ro": "gujocha", "src": "llm"}, "吊卡車": {"ko": "호이스트트럭", "ro": "hoiseuteuteureok", "src": "mymemory"}, "警車": {"ko": "경찰차", "ro": "gyeongchalcha", "src": "wiki"}, "消防車": {"ko": "소방차", "ro": "sobangcha", "src": "wiki"}, "雲梯車": {"ko": "소방차", "ro": "sobangcha", "src": "llm"}, "救護車": {"ko": "구급차", "ro": "gugeupcha", "src": "wiki"}, "挖土機": {"ko": "굴삭기", "ro": "gulsakgi", "src": "mymemory"}, "推土機": {"ko": "불도저", "ro": "buldojeo", "src": "wiki"}, "水泥車": {"ko": "콘크리트믹서", "ro": "konkeuriteumikseo", "src": "wiki"}, "壓路機": {"ko": "로드롤러", "ro": "rodeurolreo", "src": "wiki"}, "砂石車": {"ko": "트럭", "ro": "teureok", "src": "wiki"}, "吊車": {"ko": "크레인", "ro": "keurein", "src": "mymemory"}, "水泥泵浦車": {"ko": "시멘트펌프트럭", "ro": "simenteupeompeuteureok", "src": "mymemory"}, "高空作業車": {"ko": "공중작업트럭", "ro": "gongjungjageopteureok", "src": "mymemory"}, "貨車": {"ko": "트럭", "ro": "teureok", "src": "wiki"}, "連結車": {"ko": "연결차", "ro": "yeongyeolcha", "src": "llm"}, "油罐車": {"ko": "유조차", "ro": "yujocha", "src": "llm"}, "灑水車": {"ko": "살수차", "ro": "salsucha", "src": "wiki"}, "汽車運載車": {"ko": "운송차", "ro": "unsongcha", "src": "llm"}, "堆高機": {"ko": "지게차", "ro": "jigecha", "src": "wiki"}, "越野車": {"ko": "오프로드차량", "ro": "opeurodeucharyang", "src": "wiki"}, "吉普車": {"ko": "지프", "ro": "jipeu", "src": "mymemory"}, "戰車": {"ko": "탱크", "ro": "taengkeu", "src": "mymemory"}, "拖拉機": {"ko": "트랙터", "ro": "teuraekteo", "src": "mymemory"}, "捷運": {"ko": "지하철", "ro": "jihacheol", "src": "human"}, "火車": {"ko": "열차", "ro": "yeolcha", "src": "wiki"}, "高鐵": {"ko": "고속철도", "ro": "gosokcheoldo", "src": "wiki"}, "輕軌": {"ko": "라이트레일", "ro": "raiteureil", "src": "wiki"}, "飛機": {"ko": "비행기", "ro": "bihaenggi", "src": "wiki"}, "噴射機": {"ko": "제트기", "ro": "jeteugi", "src": "wiki"}, "戰鬥機": {"ko": "전투기", "ro": "jeontugi", "src": "mymemory"}, "水上飛機": {"ko": "수상기", "ro": "susanggi", "src": "wiki"}, "雙翼機": {"ko": "이익기", "ro": "iikgi", "src": "llm"}, "直升機": {"ko": "헬리콥터", "ro": "helrikopteo", "src": "wiki"}, "航機拖車": {"ko": "항공기", "ro": "hanggonggi", "src": "llm"}, "登機梯車": {"ko": "탑승", "ro": "tapseung", "src": "llm"}, "熱氣球": {"ko": "열기구", "ro": "yeolgigu", "src": "mymemory"}, "飛行船": {"ko": "비행선", "ro": "bihaengseon", "src": "mymemory"}, "火箭": {"ko": "로켓", "ro": "roket", "src": "wiki"}, "太空梭": {"ko": "우주왕복선", "ro": "ujuwangbokseon", "src": "mymemory"}, "無人機": {"ko": "드론", "ro": "deuron", "src": "mymemory"}, "纜車": {"ko": "케이블카", "ro": "keibeulka", "src": "mymemory"}, "船": {"ko": "선", "ro": "seon", "src": "llm"}, "筏": {"ko": "뗏목", "ro": "ttetmok", "src": "human"}, "獨木舟": {"ko": "카누", "ro": "kanu", "src": "llm"}, "水上摩托車": {"ko": "제트스키", "ro": "jeteuseuki", "src": "mymemory"}, "快艇": {"ko": "스피드보트", "ro": "seupideuboteu", "src": "mymemory"}, "帆船": {"ko": "범선", "ro": "beomseon", "src": "wiki"}, "輪船": {"ko": "선박", "ro": "seonbak", "src": "llm"}, "水翼船": {"ko": "하이드로포일", "ro": "haideuropoil", "src": "wiki"}, "漁船": {"ko": "어선", "ro": "eoseon", "src": "mymemory"}, "貨櫃船": {"ko": "컨테이너선", "ro": "keonteineoseon", "src": "wiki"}, "破冰船": {"ko": "아이스브레이커", "ro": "aiseubeureikeo", "src": "mymemory"}, "遊輪": {"ko": "크루즈", "ro": "keurujeu", "src": "mymemory"}, "油輪": {"ko": "유조선", "ro": "yujoseon", "src": "mymemory"}, "潛水艇": {"ko": "잠수함", "ro": "jamsuham", "src": "wiki"}, "雪橇": {"ko": "썰매", "ro": "sseolmae", "src": "llm"}, "雪地摩托車": {"ko": "스노모빌", "ro": "seunomobil", "src": "mymemory"}, "鏟雪車": {"ko": "눈제거차", "ro": "nunjegeocha", "src": "llm"}, "轎子": {"ko": "전차", "ro": "jeoncha", "src": "llm"}, "人力車": {"ko": "인력거", "ro": "inryeokgeo", "src": "mymemory"}, "馬車": {"ko": "마차", "ro": "macha", "src": "llm"}, "古董車": {"ko": "앤티크", "ro": "aentikeu", "src": "llm"}, "雙層巴士": {"ko": "층버스", "ro": "cheungbeoseu", "src": "llm"}, "叮叮車": {"ko": "딩딩차", "ro": "dingdingcha", "src": "llm"}, "鴨子車": {"ko": "오리차", "ro": "oricha", "src": "llm"}, "嘟嘟車": {"ko": "투크", "ro": "tukeu", "src": "llm"}, "貢多拉": {"ko": "곤돌라", "ro": "gondolra", "src": "mymemory"}}, "遊樂場設施": {"遊樂場設施": {"ko": "놀이터", "ro": "noriteo", "src": "llm"}, "滑梯": {"ko": "미끄럼틀", "ro": "mikkeureomteul", "src": "wiki"}, "鞦韆": {"ko": "그네", "ro": "geune", "src": "wiki"}, "翹翹板": {"ko": "스윙", "ro": "seuwing", "src": "llm"}, "攀爬架": {"ko": "정글짐", "ro": "jeonggeuljim", "src": "wiki"}, "搖搖馬": {"ko": "흔들마", "ro": "heundeulma", "src": "mymemory"}}, "遊樂園設施": {"遊樂園設施": {"ko": "놀이시설", "ro": "norisiseol", "src": "llm"}, "雲霄飛車": {"ko": "롤러코스터", "ro": "rolreokoseuteo", "src": "wiki"}, "摩天輪": {"ko": "대관람차", "ro": "daegwanramcha", "src": "wiki"}, "旋轉木馬": {"ko": "회전목마", "ro": "hoejeonmokma", "src": "wiki"}, "海盜船": {"ko": "해적선", "ro": "haejeokseon", "src": "mymemory"}, "咖啡杯": {"ko": "커피잔", "ro": "keopijan", "src": "wiki"}, "碰碰車": {"ko": "범퍼카", "ro": "beompeoka", "src": "wiki"}, "輻射椅": {"ko": "방사선의자", "ro": "bangsaseonuija", "src": "llm"}, "大怒神": {"ko": "분노의", "ro": "bunnoui", "src": "llm"}}, "居家空間": {"居家空間": {"ko": "거주공간", "ro": "geojugonggan", "src": "llm"}, "客廳": {"ko": "응접실", "ro": "eungjeopsil", "src": "wiki"}, "廚房": {"ko": "주방", "ro": "jubang", "src": "wiki"}, "飯廳": {"ko": "식당", "ro": "sikdang", "src": "wiki"}, "浴室": {"ko": "욕실", "ro": "yoksil", "src": "wiki"}, "廁所": {"ko": "화장실", "ro": "hwajangsil", "src": "wiki"}, "臥室": {"ko": "침실", "ro": "chimsil", "src": "wiki"}, "書房": {"ko": "서재", "ro": "seojae", "src": "wiki"}, "花園": {"ko": "정원", "ro": "jeongwon", "src": "wiki"}, "院子": {"ko": "마당", "ro": "madang", "src": "mymemory"}, "陽台": {"ko": "발코니", "ro": "balkoni", "src": "wiki"}, "閣樓": {"ko": "다락방", "ro": "darakbang", "src": "wiki"}, "車庫": {"ko": "차고", "ro": "chago", "src": "mymemory"}, "玄關": {"ko": "겐칸", "ro": "genkan", "src": "wiki"}}, "家具": {"家具": {"ko": "가구", "ro": "gagu", "src": "mymemory"}, "門": {"ko": "문", "ro": "mun", "src": "mymemory"}, "窗戶": {"ko": "창문", "ro": "changmun", "src": "mymemory"}, "桌子": {"ko": "탁자", "ro": "takja", "src": "mymemory"}, "椅子": {"ko": "의자", "ro": "uija", "src": "mymemory"}, "書桌": {"ko": "책상", "ro": "chaeksang", "src": "mymemory"}, "抽屜": {"ko": "서랍", "ro": "seorap", "src": "mymemory"}, "床": {"ko": "침대", "ro": "chimdae", "src": "mymemory"}, "沙發": {"ko": "소파", "ro": "sopa", "src": "mymemory"}, "梳妝台": {"ko": "화장대", "ro": "hwajangdae", "src": "llm"}, "櫃子": {"ko": "장", "ro": "jang", "src": "llm"}, "衣櫃": {"ko": "옷장", "ro": "otjang", "src": "mymemory"}, "書櫃": {"ko": "책장", "ro": "chaekjang", "src": "mymemory"}}, "電器": {"電器": {"ko": "가전", "ro": "gajeon", "src": "llm"}, "電視機": {"ko": "텔레비전", "ro": "telrebijeon", "src": "human"}, "收音機": {"ko": "라디오", "ro": "radio", "src": "mymemory"}, "冰箱": {"ko": "냉장고", "ro": "naengjanggo", "src": "mymemory"}, "吹風機": {"ko": "헤어드라이어", "ro": "heeodeuraieo", "src": "mymemory"}, "電風扇": {"ko": "선풍기", "ro": "seonpunggi", "src": "mymemory"}, "洗衣機": {"ko": "세탁기", "ro": "setakgi", "src": "mymemory"}, "烘衣機": {"ko": "건조기", "ro": "geonjogi", "src": "mymemory"}, "冷氣機": {"ko": "에어컨", "ro": "eeokeon", "src": "mymemory"}, "暖氣機": {"ko": "히터", "ro": "hiteo", "src": "mymemory"}, "烤箱": {"ko": "오븐", "ro": "obeun", "src": "mymemory"}, "微波爐": {"ko": "전자레인지", "ro": "jeonjareinji", "src": "mymemory"}, "果汁機": {"ko": "주스기", "ro": "juseugi", "src": "llm"}, "手持攪拌機": {"ko": "핸드블렌더", "ro": "haendeubeulrendeo", "src": "mymemory"}, "電動打蛋器": {"ko": "전기비터", "ro": "jeongibiteo", "src": "llm"}, "烤麵包機": {"ko": "토스터", "ro": "toseuteo", "src": "mymemory"}, "電水壺": {"ko": "전기주전자", "ro": "jeongijujeonja", "src": "mymemory"}, "熱水瓶": {"ko": "보온병", "ro": "boonbyeong", "src": "mymemory"}, "調理機": {"ko": "조리기", "ro": "jorigi", "src": "llm"}, "電飯鍋": {"ko": "밥솥", "ro": "bapsot", "src": "mymemory"}, "咖啡機": {"ko": "커피메이커", "ro": "keopimeikeo", "src": "mymemory"}, "摩卡壺": {"ko": "모카포트", "ro": "mokapoteu", "src": "llm"}, "氣泡水機": {"ko": "스파클링머신", "ro": "seupakeulringmeosin", "src": "llm"}, "洗碗機": {"ko": "식기세척기", "ro": "sikgisecheokgi", "src": "mymemory"}, "氣炸鍋": {"ko": "에어프라이어", "ro": "eeopeuraieo", "src": "mymemory"}, "電動牙刷": {"ko": "전동칫솔", "ro": "jeondongchitsol", "src": "mymemory"}, "電動刮鬍刀": {"ko": "전동면도기", "ro": "jeondongmyeondogi", "src": "llm"}, "吸塵器": {"ko": "진공청소기", "ro": "jingongcheongsogi", "src": "mymemory"}, "熨斗": {"ko": "다리미", "ro": "darimi", "src": "mymemory"}, "加濕器": {"ko": "가습기", "ro": "gaseupgi", "src": "mymemory"}, "電腦": {"ko": "컴푸터", "ro": "keomputeo", "src": "llm"}, "碎紙機": {"ko": "분쇄기", "ro": "bunswaegi", "src": "mymemory"}, "掃地機器人": {"ko": "로봇청소기", "ro": "robotcheongsogi", "src": "llm"}}, "電腦硬體": {"電腦硬體": {"ko": "하드웨어", "ro": "hadeuweeo", "src": "llm"}, "螢幕": {"ko": "디스플레이장치", "ro": "diseupeulreijangchi", "src": "wiki"}, "主機": {"ko": "컴퓨터", "ro": "keompyuteo", "src": "llm"}, "鍵盤": {"ko": "컴퓨터자판", "ro": "keompyuteojapan", "src": "wiki"}, "滑鼠": {"ko": "마우스", "ro": "mauseu", "src": "wiki"}, "喇叭": {"ko": "음향혼", "ro": "eumhyanghon", "src": "wiki"}, "掃描器": {"ko": "이미지스캐너", "ro": "imijiseukaeneo", "src": "wiki"}, "照相機": {"ko": "사진기", "ro": "sajingi", "src": "wiki"}, "攝影機": {"ko": "비디오카메라", "ro": "bidiokamera", "src": "wiki"}, "麥克風": {"ko": "마이크로폰", "ro": "maikeuropon", "src": "wiki"}, "數位板": {"ko": "디지털패드", "ro": "dijiteolpaedeu", "src": "llm"}, "印表機": {"ko": "프린터", "ro": "peurinteo", "src": "wiki"}, "投影機": {"ko": "프로젝터", "ro": "peurojekteo", "src": "wiki"}, "耳機": {"ko": "헤드폰", "ro": "hedeupon", "src": "wiki"}, "硬碟": {"ko": "하드디스크드라이브", "ro": "hadeudiseukeudeuraibeu", "src": "wiki"}, "外接硬碟": {"ko": "디스크인클로저", "ro": "diseukeuinkeulrojeo", "src": "wiki"}, "光碟片": {"ko": "광디스크", "ro": "gwangdiseukeu", "src": "wiki"}, "隨身碟": {"ko": "USB플래시드라이브", "ro": "usbpeulraesideuraibeu", "src": "wiki"}, "記憶卡": {"ko": "메모리카드", "ro": "memorikadeu", "src": "wiki"}}, "餐具": {"餐具": {"ko": "식기", "ro": "sikgi", "src": "wiki"}, "湯匙": {"ko": "탕츠", "ro": "tangcheu", "src": "wiki"}, "叉子": {"ko": "포크", "ro": "pokeu", "src": "mymemory"}, "餐刀": {"ko": "테이블나이프", "ro": "teibeulnaipeu", "src": "wiki"}, "叉匙": {"ko": "스포크", "ro": "seupokeu", "src": "wiki"}, "筷子": {"ko": "젓가락", "ro": "jeotgarak", "src": "wiki"}, "碗": {"ko": "볼", "ro": "bol", "src": "wiki"}, "碗公": {"ko": "볼", "ro": "bol", "src": "wiki"}, "盤子": {"ko": "접시", "ro": "jeopsi", "src": "wiki"}, "杯子": {"ko": "잔", "ro": "jan", "src": "wiki"}, "玻璃杯": {"ko": "유리잔", "ro": "yurijan", "src": "wiki"}, "馬克杯": {"ko": "머그잔", "ro": "meogeujan", "src": "wiki"}}, "文具": {"文具": {"ko": "문방구", "ro": "munbanggu", "src": "wiki"}, "鉛筆": {"ko": "연필", "ro": "yeonpil", "src": "wiki"}, "橡皮擦": {"ko": "지우개", "ro": "jiugae", "src": "wiki"}, "尺": {"ko": "자", "ro": "ja", "src": "wiki"}, "鉛筆盒": {"ko": "필통", "ro": "piltong", "src": "wiki"}, "原子筆": {"ko": "볼펜", "ro": "bolpen", "src": "wiki"}, "鋼筆": {"ko": "만년필", "ro": "mannyeonpil", "src": "wiki"}, "彩色筆": {"ko": "마커펜", "ro": "makeopen", "src": "wiki"}, "蠟筆": {"ko": "크레용", "ro": "keureyong", "src": "wiki"}, "毛筆": {"ko": "붓", "ro": "but", "src": "wiki"}, "水彩筆": {"ko": "수채화", "ro": "suchaehwa", "src": "llm"}, "剪刀": {"ko": "가위", "ro": "gawi", "src": "wiki"}, "膠水": {"ko": "접착제", "ro": "jeopchakje", "src": "wiki"}, "口紅膠": {"ko": "고체풀", "ro": "gochepul", "src": "wiki"}, "膠帶": {"ko": "접착테이프", "ro": "jeopchakteipeu", "src": "wiki"}, "立可白": {"ko": "리코백", "ro": "rikobaek", "src": "llm"}, "修正帶": {"ko": "수정테이프", "ro": "sujeongteipeu", "src": "llm"}, "書": {"ko": "책", "ro": "chaek", "src": "wiki"}, "筆記本": {"ko": "공책", "ro": "gongchaek", "src": "wiki"}, "字典": {"ko": "한자사전", "ro": "hanjasajeon", "src": "wiki"}, "墊板": {"ko": "패드", "ro": "paedeu", "src": "llm"}, "紙": {"ko": "종이", "ro": "jongi", "src": "wiki"}, "圓規": {"ko": "컴퍼스", "ro": "keompeoseu", "src": "wiki"}, "三角板": {"ko": "삼각자", "ro": "samgakja", "src": "wiki"}, "量角器": {"ko": "각도기", "ro": "gakdogi", "src": "wiki"}, "削鉛筆機": {"ko": "연필깎이", "ro": "yeonpilkkakki", "src": "mymemory"}, "計算機": {"ko": "컴퓨터", "ro": "keompyuteo", "src": "wiki"}}, "工具": {"工具": {"ko": "도구", "ro": "dogu", "src": "wiki"}, "鐵鎚": {"ko": "망치", "ro": "mangchi", "src": "mymemory"}, "木槌": {"ko": "나무망치", "ro": "namumangchi", "src": "mymemory"}, "螺絲起子": {"ko": "스크루드라이버", "ro": "seukeurudeuraibeo", "src": "wiki"}, "扳手": {"ko": "스패너", "ro": "seupaeneo", "src": "wiki"}, "活動扳手": {"ko": "어저스터블스패너", "ro": "eojeoseuteobeulseupaeneo", "src": "wiki"}, "鋸子": {"ko": "톱", "ro": "top", "src": "wiki"}, "鉗子": {"ko": "플라이어", "ro": "peulraieo", "src": "wiki"}, "水平儀": {"ko": "수준기", "ro": "sujungi", "src": "wiki"}, "鐵撬": {"ko": "쇠지렛대", "ro": "soejiretdae", "src": "wiki"}, "電鑽": {"ko": "전동드릴", "ro": "jeondongdeuril", "src": "mymemory"}, "電鋸": {"ko": "사슬톱", "ro": "saseultop", "src": "wiki"}}, "零件": {"零件": {"ko": "부품", "ro": "bupum", "src": "mymemory"}, "釘子": {"ko": "못", "ro": "mot", "src": "llm"}, "螺絲": {"ko": "나사", "ro": "nasa", "src": "mymemory"}, "螺栓": {"ko": "볼트", "ro": "bolteu", "src": "mymemory"}, "墊圈": {"ko": "링", "ro": "ring", "src": "llm"}, "螺帽": {"ko": "머리", "ro": "meori", "src": "llm"}, "彈簧": {"ko": "스프링", "ro": "seupeuring", "src": "llm"}, "輪": {"ko": "바퀴", "ro": "bakwi", "src": "llm"}, "軸": {"ko": "축", "ro": "chuk", "src": "mymemory"}, "滑輪": {"ko": "풀리", "ro": "pulri", "src": "mymemory"}, "齒輪": {"ko": "기어", "ro": "gieo", "src": "mymemory"}, "培林": {"ko": "베어링", "ro": "beeoring", "src": "llm"}, "門把": {"ko": "문손잡이", "ro": "munsonjabi", "src": "mymemory"}, "方向盤": {"ko": "스티어링", "ro": "seutieoring", "src": "llm"}, "插頭": {"ko": "플러그", "ro": "peulreogeu", "src": "mymemory"}, "插座": {"ko": "소켓", "ro": "soket", "src": "mymemory"}, "按鈕": {"ko": "버튼", "ro": "beoteun", "src": "mymemory"}, "開關": {"ko": "스위치", "ro": "seuwichi", "src": "llm"}, "電線": {"ko": "전선", "ro": "jeonseon", "src": "llm"}, "電阻": {"ko": "저항", "ro": "jeohang", "src": "mymemory"}}, "實驗器材": {"實驗器材": {"ko": "실험장비", "ro": "silheomjangbi", "src": "mymemory"}, "試管": {"ko": "시험관", "ro": "siheomgwan", "src": "wiki"}, "燒杯": {"ko": "비커", "ro": "bikeo", "src": "llm"}, "燒瓶": {"ko": "플라스크", "ro": "peulraseukeu", "src": "mymemory"}, "錐形瓶": {"ko": "삼각플라스크", "ro": "samgakpeulraseukeu", "src": "wiki"}, "量筒": {"ko": "눈금실린더", "ro": "nungeumsilrindeo", "src": "wiki"}, "漏斗": {"ko": "깔때기", "ro": "kkalttaegi", "src": "wiki"}, "滴管": {"ko": "점안기", "ro": "jeomangi", "src": "wiki"}, "酒精燈": {"ko": "알코올램프", "ro": "alkoolraempeu", "src": "wiki"}, "磁鐵": {"ko": "자석", "ro": "jaseok", "src": "wiki"}}, "服飾": {"服飾": {"ko": "의류", "ro": "uiryu", "src": "mymemory"}, "T恤": {"ko": "티셔츠", "ro": "tisyeocheu", "src": "wiki"}, "襯衫": {"ko": "셔츠", "ro": "syeocheu", "src": "wiki"}, "外套": {"ko": "겉옷", "ro": "geotot", "src": "wiki"}, "雨衣": {"ko": "비옷", "ro": "biot", "src": "wiki"}, "背心": {"ko": "민소매셔츠", "ro": "minsomaesyeocheu", "src": "wiki"}, "長褲": {"ko": "장바지", "ro": "jangbaji", "src": "llm"}, "短褲": {"ko": "반바지", "ro": "banbaji", "src": "wiki"}, "洋裝": {"ko": "드레스", "ro": "deureseu", "src": "wiki"}, "裙子": {"ko": "치마", "ro": "chima", "src": "wiki"}, "手套": {"ko": "장갑", "ro": "janggap", "src": "wiki"}, "襪子": {"ko": "양말", "ro": "yangmal", "src": "mymemory"}, "鞋子": {"ko": "신발", "ro": "sinbal", "src": "wiki"}, "球鞋": {"ko": "스니커즈", "ro": "seunikeojeu", "src": "wiki"}, "靴子": {"ko": "부츠", "ro": "bucheu", "src": "wiki"}, "夾腳拖": {"ko": "플립플롭스", "ro": "peulrippeulropseu", "src": "wiki"}, "拖鞋": {"ko": "슬리퍼", "ro": "seulripeo", "src": "wiki"}, "高跟鞋": {"ko": "하이힐", "ro": "haihil", "src": "wiki"}, "眼鏡": {"ko": "안경", "ro": "angyeong", "src": "wiki"}, "墨鏡": {"ko": "선글라스", "ro": "seongeulraseu", "src": "mymemory"}, "帽子": {"ko": "모자", "ro": "moja", "src": "wiki"}, "棒球帽": {"ko": "야구모자", "ro": "yagumoja", "src": "mymemory"}, "領帶": {"ko": "넥타이", "ro": "nektai", "src": "wiki"}, "領結": {"ko": "나비넥타이", "ro": "nabinektai", "src": "wiki"}, "圍巾": {"ko": "스카프", "ro": "seukapeu", "src": "wiki"}, "內褲": {"ko": "속옷", "ro": "sogot", "src": "wiki"}, "胸罩": {"ko": "브래지어", "ro": "beuraejieo", "src": "wiki"}, "泳衣": {"ko": "수영복", "ro": "suyeongbok", "src": "wiki"}, "比基尼": {"ko": "비키니", "ro": "bikini", "src": "wiki"}}, "包裝": {"包裝": {"ko": "포장", "ro": "pojang", "src": "wiki"}, "袋子": {"ko": "가방", "ro": "gabang", "src": "wiki"}, "盒子": {"ko": "상자", "ro": "sangja", "src": "wiki"}, "寶特瓶": {"ko": "페트병", "ro": "peteubyeong", "src": "wiki"}, "新鮮屋": {"ko": "신선한", "ro": "sinseonhan", "src": "llm"}, "鋁箔包": {"ko": "호일백", "ro": "hoilbaek", "src": "mymemory"}, "捲": {"ko": "롤", "ro": "rol", "src": "mymemory"}, "廣口瓶": {"ko": "넓은", "ro": "neolbeun", "src": "llm"}, "易開罐": {"ko": "원터치캔", "ro": "wonteochikaen", "src": "wiki"}, "罐頭": {"ko": "깡통", "ro": "kkangtong", "src": "wiki"}, "噴霧罐": {"ko": "스프레이캔", "ro": "seupeureikaen", "src": "mymemory"}, "軟管": {"ko": "호스", "ro": "hoseu", "src": "wiki"}}, "植物": {"植物": {"ko": "식물", "ro": "sikmul", "src": "wiki"}, "仙人掌": {"ko": "선인장", "ro": "seoninjang", "src": "wiki"}, "向日葵": {"ko": "해바라기", "ro": "haebaragi", "src": "wiki"}, "含羞草": {"ko": "미모사", "ro": "mimosa", "src": "wiki"}, "捕蠅草": {"ko": "파리지옥", "ro": "parijiok", "src": "wiki"}, "櫻": {"ko": "사쿠라", "ro": "sakura", "src": "mymemory"}, "竹子": {"ko": "대나무", "ro": "daenamu", "src": "human"}, "玫瑰": {"ko": "해당화", "ro": "haedanghwa", "src": "wiki"}, "蓮": {"ko": "연꽃", "ro": "yeonkkot", "src": "wiki"}}, "動物": {"動物": {"ko": "동물", "ro": "dongmul", "src": "mymemory"}, "狗": {"ko": "개", "ro": "gae", "src": "mymemory"}, "貓咪": {"ko": "고양이", "ro": "goyangi", "src": "mymemory"}, "老鼠": {"ko": "생쥐", "ro": "saengjwi", "src": "mymemory"}, "猴子": {"ko": "원숭이", "ro": "wonsungi", "src": "mymemory"}, "兔子": {"ko": "토끼", "ro": "tokki", "src": "mymemory"}, "松鼠": {"ko": "다람쥐", "ro": "daramjwi", "src": "mymemory"}, "刺蝟": {"ko": "가시고양이", "ro": "gasigoyangi", "src": "llm"}, "豪豬": {"ko": "고슴도치", "ro": "goseumdochi", "src": "mymemory"}, "樹懶": {"ko": "나무늘보", "ro": "namuneulbo", "src": "mymemory"}, "蝙蝠": {"ko": "박쥐", "ro": "bakjwi", "src": "mymemory"}, "豬": {"ko": "돼지", "ro": "dwaeji", "src": "human"}, "乳牛": {"ko": "젖소", "ro": "jeotso", "src": "mymemory"}, "綿羊": {"ko": "양", "ro": "yang", "src": "mymemory"}, "山羊": {"ko": "양", "ro": "yang", "src": "llm"}, "馬": {"ko": "말", "ro": "mal", "src": "mymemory"}, "驢子": {"ko": "당나귀", "ro": "dangnagwi", "src": "mymemory"}, "騾子": {"ko": "노새", "ro": "nosae", "src": "mymemory"}, "貓熊": {"ko": "판다", "ro": "panda", "src": "mymemory"}, "無尾熊": {"ko": "코알라", "ro": "koalra", "src": "mymemory"}, "袋鼠": {"ko": "캥거루", "ro": "kaenggeoru", "src": "mymemory"}, "大象": {"ko": "코끼리", "ro": "kokkiri", "src": "mymemory"}, "長頸鹿": {"ko": "기린", "ro": "girin", "src": "mymemory"}, "河馬": {"ko": "하마", "ro": "hama", "src": "mymemory"}, "犀牛": {"ko": "코끼리", "ro": "kokkiri", "src": "llm"}, "獅子": {"ko": "사자", "ro": "saja", "src": "mymemory"}, "老虎": {"ko": "호랑이", "ro": "horangi", "src": "mymemory"}, "豹": {"ko": "표범", "ro": "pyobeom", "src": "mymemory"}, "狐獴": {"ko": "여우치", "ro": "yeouchi", "src": "mymemory"}, "水豚": {"ko": "수", "ro": "su", "src": "llm"}, "駱駝": {"ko": "낙타", "ro": "nakta", "src": "mymemory"}, "海豹": {"ko": "시", "ro": "si", "src": "llm"}, "海獅": {"ko": "해사자", "ro": "haesaja", "src": "llm"}, "海象": {"ko": "해바라기", "ro": "haebaragi", "src": "llm"}, "海豚": {"ko": "돌고래", "ro": "dolgorae", "src": "mymemory"}, "鯨魚": {"ko": "고래", "ro": "gorae", "src": "mymemory"}, "虎鯨": {"ko": "오르카", "ro": "oreuka", "src": "llm"}, "白鯨": {"ko": "벨루가", "ro": "belruga", "src": "mymemory"}}, "鳥類": {"鳥類": {"ko": "새", "ro": "sae", "src": "mymemory"}, "雞": {"ko": "닭", "ro": "dak", "src": "mymemory"}, "鴨子": {"ko": "오리", "ro": "ori", "src": "mymemory"}, "鵝": {"ko": "거위", "ro": "geowi", "src": "mymemory"}, "天鵝": {"ko": "백조", "ro": "baekjo", "src": "mymemory"}, "鴛鴦": {"ko": "원앙", "ro": "wonang", "src": "human"}, "鴿子": {"ko": "비둘기", "ro": "bidulgi", "src": "mymemory"}, "麻雀": {"ko": "마귀", "ro": "magwi", "src": "llm"}, "燕子": {"ko": "제비", "ro": "jebi", "src": "mymemory"}, "烏鴉": {"ko": "까마귀", "ro": "kkamagwi", "src": "mymemory"}, "海鷗": {"ko": "갈매기", "ro": "galmaegi", "src": "mymemory"}, "信天翁": {"ko": "알바트로스", "ro": "albateuroseu", "src": "mymemory"}, "翠鳥": {"ko": "청개구리", "ro": "cheonggaeguri", "src": "llm"}, "白鷺鷥": {"ko": "백로", "ro": "baekro", "src": "human"}, "夜鷺": {"ko": "야행용", "ro": "yahaengyong", "src": "llm"}, "蒼鷺": {"ko": "헤론", "ro": "heron", "src": "mymemory"}, "綠繡眼": {"ko": "자수눈", "ro": "jasunun", "src": "llm"}, "蜂鳥": {"ko": "벌새", "ro": "beolsae", "src": "mymemory"}, "孔雀": {"ko": "공작새", "ro": "gongjaksae", "src": "mymemory"}, "企鵝": {"ko": "펭귄", "ro": "penggwin", "src": "mymemory"}, "巨嘴鳥": {"ko": "대머리새", "ro": "daemeorisae", "src": "llm"}, "貓頭鷹": {"ko": "올빼미", "ro": "olppaemi", "src": "mymemory"}, "鸚鵡": {"ko": "앵무새", "ro": "aengmusae", "src": "mymemory"}, "啄木鳥": {"ko": "딱따구리", "ro": "ttakttaguri", "src": "mymemory"}, "紅鶴": {"ko": "레드크레인", "ro": "redeukeurein", "src": "mymemory"}, "知更鳥": {"ko": "지빠귀", "ro": "jippagwi", "src": "llm"}, "老鷹": {"ko": "독수리", "ro": "doksuri", "src": "mymemory"}, "奇異鳥": {"ko": "키위", "ro": "kiwi", "src": "mymemory"}, "走鵑": {"ko": "시작", "ro": "sijak", "src": "llm"}, "火雞": {"ko": "터키", "ro": "teoki", "src": "mymemory"}, "鴕鳥": {"ko": "타조", "ro": "tajo", "src": "mymemory"}, "鴯鶓": {"ko": "에뮤", "ro": "emyu", "src": "human"}}, "爬蟲類": {"爬蟲類": {"ko": "파충류", "ro": "pachungryu", "src": "wiki"}, "蜥蜴": {"ko": "도마뱀아목", "ro": "domabaemamok", "src": "wiki"}, "壁虎": {"ko": "도마뱀붙이과", "ro": "domabaembutigwa", "src": "wiki"}, "變色龍": {"ko": "카멜레온", "ro": "kamelreon", "src": "wiki"}, "蛇": {"ko": "뱀", "ro": "baem", "src": "wiki"}, "鱷魚": {"ko": "악어", "ro": "ageo", "src": "wiki"}, "烏龜": {"ko": "거북", "ro": "geobuk", "src": "wiki"}}, "魚類": {"魚類": {"ko": "물고기", "ro": "mulgogi", "src": "wiki"}, "金魚": {"ko": "금붕어", "ro": "geumbungeo", "src": "mymemory"}, "小丑魚": {"ko": "흰동가리", "ro": "huindonggari", "src": "human"}, "燈籠魚": {"ko": "등등어", "ro": "deungdeungeo", "src": "llm"}, "海馬": {"ko": "해마", "ro": "haema", "src": "wiki"}, "鯊魚": {"ko": "상어", "ro": "sangeo", "src": "wiki"}, "魟魚": {"ko": "색가오리과", "ro": "saekgaorigwa", "src": "wiki"}, "河魨": {"ko": "복어", "ro": "bogeo", "src": "wiki"}, "食人魚": {"ko": "피라냐", "ro": "piranya", "src": "mymemory"}, "鮭魚": {"ko": "연어", "ro": "yeoneo", "src": "mymemory"}, "鮪魚": {"ko": "다랑어", "ro": "darangeo", "src": "wiki"}, "鰻魚": {"ko": "장어", "ro": "jangeo", "src": "wiki"}, "沙丁魚": {"ko": "정어리", "ro": "jeongeori", "src": "wiki"}, "鱈魚": {"ko": "대구류", "ro": "daeguryu", "src": "wiki"}, "鯉魚": {"ko": "잉어", "ro": "ingeo", "src": "wiki"}, "鯛魚": {"ko": "참돔", "ro": "chamdom", "src": "wiki"}, "飛魚": {"ko": "날치과", "ro": "nalchigwa", "src": "wiki"}, "鬼頭刀": {"ko": "만새기", "ro": "mansaegi", "src": "human"}, "石狗公": {"ko": "쏨뱅이", "ro": "ssombaengi", "src": "wiki"}, "獅子魚": {"ko": "사자고기", "ro": "sajagogi", "src": "llm"}}, "昆蟲": {"昆蟲": {"ko": "곤충", "ro": "gonchung", "src": "wiki"}, "螞蟻": {"ko": "개미", "ro": "gaemi", "src": "wiki"}, "毛毛蟲": {"ko": "애벌레", "ro": "aebeolre", "src": "wiki"}, "蝴蝶": {"ko": "나비", "ro": "nabi", "src": "wiki"}, "蜜蜂": {"ko": "꿀벌", "ro": "kkulbeol", "src": "wiki"}, "蜻蜓": {"ko": "잠자리하목", "ro": "jamjarihamok", "src": "wiki"}, "螢火蟲": {"ko": "반딧불이과", "ro": "banditburigwa", "src": "wiki"}, "瓢蟲": {"ko": "무당벌레과", "ro": "mudangbeolregwa", "src": "wiki"}, "螳螂": {"ko": "사마귀목", "ro": "samagwimok", "src": "wiki"}, "獨角仙": {"ko": "장수풍뎅이", "ro": "jangsupungdengi", "src": "wiki"}, "鍬形蟲": {"ko": "사슴벌레과", "ro": "saseumbeolregwa", "src": "wiki"}, "金龜子": {"ko": "황금거북이", "ro": "hwanggeumgeobugi", "src": "llm"}, "孑孓": {"ko": "장구벌레", "ro": "janggubeolre", "src": "wiki"}, "蚊子": {"ko": "모기", "ro": "mogi", "src": "wiki"}, "蒼蠅": {"ko": "파리", "ro": "pari", "src": "wiki"}, "蟑螂": {"ko": "바퀴벌레", "ro": "bakwibeolre", "src": "wiki"}, "葉脩": {"ko": "예수", "ro": "yesu", "src": "llm"}, "竹節蟲": {"ko": "대벌레목", "ro": "daebeolremok", "src": "wiki"}, "蠶寶寶": {"ko": "누에아기", "ro": "nueagi", "src": "mymemory"}, "飛蛾": {"ko": "나방", "ro": "nabang", "src": "mymemory"}, "糞金龜": {"ko": "황금거북이", "ro": "hwanggeumgeobugi", "src": "llm"}, "天牛": {"ko": "하늘소", "ro": "haneulso", "src": "wiki"}, "椿象": {"ko": "노린재아목", "ro": "norinjaeamok", "src": "wiki"}, "蟻獅": {"ko": "명주잠자리과", "ro": "myeongjujamjarigwa", "src": "wiki"}, "蟬": {"ko": "까르르거림", "ro": "kkareureugeorim", "src": "llm"}}, "五官": {"五官": {"ko": "오장", "ro": "ojang", "src": "llm"}, "眼睛": {"ko": "눈", "ro": "nun", "src": "wiki"}, "鼻子": {"ko": "코", "ro": "ko", "src": "wiki"}, "嘴巴": {"ko": "입", "ro": "ip", "src": "wiki"}, "耳朵": {"ko": "귀", "ro": "gwi", "src": "wiki"}}, "體內器官": {"體內器官": {"ko": "내부기관", "ro": "naebugigwan", "src": "mymemory"}, "大腦": {"ko": "뇌", "ro": "noe", "src": "mymemory"}, "胃": {"ko": "위", "ro": "wi", "src": "mymemory"}, "小腸": {"ko": "소장", "ro": "sojang", "src": "mymemory"}, "大腸": {"ko": "대장", "ro": "daejang", "src": "mymemory"}, "胰臟": {"ko": "쑤장", "ro": "ssujang", "src": "llm"}, "肝臟": {"ko": "간", "ro": "gan", "src": "mymemory"}, "心臟": {"ko": "심장", "ro": "simjang", "src": "mymemory"}, "肺臟": {"ko": "폐", "ro": "pye", "src": "mymemory"}, "腎臟": {"ko": "신장", "ro": "sinjang", "src": "mymemory"}, "膀胱": {"ko": "방광", "ro": "banggwang", "src": "mymemory"}}, "恐龍": {"恐龍": {"ko": "공룡", "ro": "gongryong", "src": "mymemory"}, "迷惑龍": {"ko": "혼란룡", "ro": "honranryong", "src": "llm"}, "腕龍": {"ko": "브라키오사우루스", "ro": "beurakiosauruseu", "src": "mymemory"}, "三角龍": {"ko": "트리케라톱스", "ro": "teurikeratopseu", "src": "mymemory"}, "劍龍": {"ko": "스테고사우루스", "ro": "seutegosauruseu", "src": "llm"}, "副龍節龍": {"ko": "파라사우로플라스", "ro": "parasauropeulraseu", "src": "llm"}, "腫頭龍": {"ko": "코리토사우루스", "ro": "koritosauruseu", "src": "llm"}, "甲龍": {"ko": "카프라이오사우루스", "ro": "kapeuraiosauruseu", "src": "llm"}, "竊蛋龍": {"ko": "오비랍토로사우루스", "ro": "obiraptorosauruseu", "src": "mymemory"}, "似鳥龍": {"ko": "트리케라톱스", "ro": "teurikeratopseu", "src": "llm"}, "似雞龍": {"ko": "알로사우루스", "ro": "alrosauruseu", "src": "llm"}, "迅猛龍": {"ko": "벨로키랍토르", "ro": "belrokiraptoreu", "src": "mymemory"}, "恐爪龍": {"ko": "드레드클로스", "ro": "deuredeukeulroseu", "src": "llm"}, "細顎龍": {"ko": "케노사우루스", "ro": "kenosauruseu", "src": "llm"}, "腔骨龍": {"ko": "코리아코사우루스", "ro": "koriakosauruseu", "src": "llm"}, "異特龍": {"ko": "알로사우루스", "ro": "alrosauruseu", "src": "mymemory"}, "暴龍": {"ko": "레코드", "ro": "rekodeu", "src": "llm"}}, "星球": {"星球": {"ko": "천체", "ro": "cheonche", "src": "wiki"}, "太陽": {"ko": "태양", "ro": "taeyang", "src": "wiki"}, "月亮": {"ko": "플레이어", "ro": "peulreieo", "src": "llm"}, "水星": {"ko": "수성", "ro": "suseong", "src": "wiki"}, "金星": {"ko": "금성", "ro": "geumseong", "src": "wiki"}, "地球": {"ko": "지구", "ro": "jigu", "src": "wiki"}, "火星": {"ko": "화성", "ro": "hwaseong", "src": "wiki"}, "木星": {"ko": "목성", "ro": "mokseong", "src": "wiki"}, "土星": {"ko": "토성", "ro": "toseong", "src": "wiki"}, "天王星": {"ko": "천왕성", "ro": "cheonwangseong", "src": "wiki"}, "海王星": {"ko": "해왕성", "ro": "haewangseong", "src": "wiki"}, "冥王星": {"ko": "명왕성", "ro": "myeongwangseong", "src": "wiki"}}, "古董": {"古董": {"ko": "골동품", "ro": "goldongpum", "src": "wiki"}, "打字機": {"ko": "타자기", "ro": "tajagi", "src": "wiki"}, "唱片": {"ko": "레코드", "ro": "rekodeu", "src": "llm"}, "唱片機": {"ko": "레코드", "ro": "rekodeu", "src": "llm"}, "留聲機": {"ko": "축음기", "ro": "chugeumgi", "src": "wiki"}, "點唱機": {"ko": "주크박스", "ro": "jukeubakseu", "src": "wiki"}, "磁帶": {"ko": "자기테이프", "ro": "jagiteipeu", "src": "wiki"}, "錄影帶": {"ko": "비디오테이프", "ro": "bidioteipeu", "src": "mymemory"}, "錄音帶": {"ko": "카세트테이프", "ro": "kaseteuteipeu", "src": "wiki"}, "磁帶機": {"ko": "테이프드라이브", "ro": "teipeudeuraibeu", "src": "wiki"}, "底片": {"ko": "필름", "ro": "pilreum", "src": "llm"}, "傳呼機": {"ko": "무선호출기", "ro": "museonhochulgi", "src": "wiki"}}, "蔬菜": {"蔬菜": {"ko": "채소", "ro": "chaeso", "src": "wiki"}, "白蘿蔔": {"ko": "무", "ro": "mu", "src": "wiki"}, "甜菜": {"ko": "비트", "ro": "biteu", "src": "wiki"}, "高麗菜": {"ko": "양배추", "ro": "yangbaechu", "src": "wiki"}, "生菜": {"ko": "상추", "ro": "sangchu", "src": "wiki"}, "芹菜": {"ko": "셀러리", "ro": "selreori", "src": "wiki"}, "香菜": {"ko": "고수", "ro": "gosu", "src": "wiki"}, "韭菜": {"ko": "부추", "ro": "buchu", "src": "wiki"}, "黃瓜": {"ko": "오이", "ro": "oi", "src": "wiki"}, "冬瓜": {"ko": "동아", "ro": "donga", "src": "wiki"}, "南瓜": {"ko": "호박", "ro": "hobak", "src": "wiki"}, "馬鈴薯": {"ko": "감자", "ro": "gamja", "src": "wiki"}, "芋頭": {"ko": "토란", "ro": "toran", "src": "wiki"}, "玉米": {"ko": "옥수수", "ro": "oksusu", "src": "wiki"}, "茄子": {"ko": "가지", "ro": "gaji", "src": "wiki"}, "苦瓜": {"ko": "여주", "ro": "yeoju", "src": "wiki"}, "辣椒": {"ko": "고추", "ro": "gochu", "src": "wiki"}, "紅蘿蔔": {"ko": "당근", "ro": "danggeun", "src": "wiki"}}, "調味料": {"調味料": {"ko": "조미료", "ro": "jomiryo", "src": "wiki"}, "鹽": {"ko": "소금", "ro": "sogeum", "src": "wiki"}, "糖": {"ko": "설탕", "ro": "seoltang", "src": "wiki"}, "味精": {"ko": "글루탐산나트륨", "ro": "geulrutamsannateuryum", "src": "wiki"}, "辣椒粉": {"ko": "고춧가루", "ro": "gochutgaru", "src": "wiki"}, "醬油": {"ko": "간장", "ro": "ganjang", "src": "wiki"}, "醋": {"ko": "식초", "ro": "sikcho", "src": "wiki"}, "番茄醬": {"ko": "케첩", "ro": "kecheop", "src": "wiki"}, "芥末醬": {"ko": "머스터드", "ro": "meoseuteodeu", "src": "wiki"}, "美乃滋": {"ko": "마요네즈", "ro": "mayonejeu", "src": "wiki"}, "塔塔醬": {"ko": "타르타르소스", "ro": "tareutareusoseu", "src": "wiki"}, "咖哩": {"ko": "커리", "ro": "keori", "src": "wiki"}, "味噌": {"ko": "미소", "ro": "miso", "src": "wiki"}, "塔巴斯科辣醬": {"ko": "타바스코소스", "ro": "tabaseukososeu", "src": "wiki"}, "果醬": {"ko": "잼", "ro": "jaem", "src": "wiki"}, "花生醬": {"ko": "땅콩버터", "ro": "ttangkongbeoteo", "src": "wiki"}, "蜂蜜": {"ko": "벌꿀", "ro": "beolkkul", "src": "wiki"}, "楓糖漿": {"ko": "단풍당밀", "ro": "danpungdangmil", "src": "wiki"}, "酪梨醬": {"ko": "과카몰레", "ro": "gwakamolre", "src": "wiki"}, "山葵": {"ko": "고추냉이", "ro": "gochunaengi", "src": "wiki"}, "胡椒粉": {"ko": "후추", "ro": "huchu", "src": "wiki"}}, "速食": {"速食": {"ko": "패스트푸드", "ro": "paeseuteupudeu", "src": "wiki"}, "漢堡": {"ko": "함부르크", "ro": "hambureukeu", "src": "wiki"}, "三明治": {"ko": "샌드위치", "ro": "saendeuwichi", "src": "wiki"}, "熱狗": {"ko": "핫도그", "ro": "hatdogeu", "src": "wiki"}, "披薩": {"ko": "피자", "ro": "pija", "src": "wiki"}, "薯條": {"ko": "감자튀김", "ro": "gamjatwigim", "src": "wiki"}, "洋芋片": {"ko": "감자칩", "ro": "gamjachip", "src": "wiki"}, "炸雞": {"ko": "닭튀김", "ro": "daktwigim", "src": "wiki"}, "雞塊": {"ko": "치킨너겟", "ro": "chikinneoget", "src": "wiki"}}, "日本料理": {"日本料理": {"ko": "일본요리", "ro": "ilbonyori", "src": "wiki"}, "壽司": {"ko": "스시", "ro": "seusi", "src": "wiki"}, "生魚片": {"ko": "회", "ro": "hoe", "src": "wiki"}, "章魚燒": {"ko": "타코야끼", "ro": "takoyakki", "src": "wiki"}, "壽喜燒": {"ko": "스키야키", "ro": "seukiyaki", "src": "wiki"}, "大阪燒": {"ko": "오코노미야키", "ro": "okonomiyaki", "src": "wiki"}, "鐵板燒": {"ko": "뎃판야키", "ro": "detpanyaki", "src": "wiki"}, "茶碗蒸": {"ko": "자완무시", "ro": "jawanmusi", "src": "wiki"}, "關東煮": {"ko": "오뎅", "ro": "odeng", "src": "wiki"}, "拉麵": {"ko": "납면", "ro": "napmyeon", "src": "wiki"}, "烏龍麵": {"ko": "우동", "ro": "udong", "src": "wiki"}, "蕎麥麵": {"ko": "소바", "ro": "soba", "src": "wiki"}, "味噌湯": {"ko": "미소시루", "ro": "misosiru", "src": "wiki"}, "甜不辣": {"ko": "사쓰마아게", "ro": "sasseumaage", "src": "wiki"}, "蓋飯": {"ko": "가이판", "ro": "gaipan", "src": "wiki"}, "玉子燒": {"ko": "다마고야키", "ro": "damagoyaki", "src": "wiki"}, "便當": {"ko": "도시락", "ro": "dosirak", "src": "wiki"}}, "樂器": {"樂器": {"ko": "악기", "ro": "akgi", "src": "wiki"}, "鋼琴": {"ko": "피아노", "ro": "piano", "src": "wiki"}, "小提琴": {"ko": "바이올린", "ro": "baiolrin", "src": "wiki"}, "中提琴": {"ko": "비올라", "ro": "biolra", "src": "wiki"}, "羽管鍵琴": {"ko": "하프시코드", "ro": "hapeusikodeu", "src": "wiki"}, "吉他": {"ko": "기타", "ro": "gita", "src": "wiki"}, "小號": {"ko": "트럼펫", "ro": "teureompet", "src": "wiki"}, "長號": {"ko": "트롬본", "ro": "teurombon", "src": "wiki"}, "手風琴": {"ko": "아코디언", "ro": "akodieon", "src": "wiki"}, "管風琴": {"ko": "파이프오르간", "ro": "paipeuoreugan", "src": "wiki"}, "大提琴": {"ko": "첼로", "ro": "chelro", "src": "wiki"}, "貝斯": {"ko": "베이스", "ro": "beiseu", "src": "wiki"}, "直笛": {"ko": "리코더", "ro": "rikodeo", "src": "wiki"}, "單簧管": {"ko": "클라리넷", "ro": "keulrarinet", "src": "wiki"}, "雙簧管": {"ko": "오보에", "ro": "oboe", "src": "wiki"}, "法國號": {"ko": "호른", "ro": "horeun", "src": "wiki"}, "口琴": {"ko": "하모니카", "ro": "hamonika", "src": "wiki"}, "鼓": {"ko": "북", "ro": "buk", "src": "wiki"}, "木琴": {"ko": "실로폰", "ro": "silropon", "src": "wiki"}, "爵士鼓": {"ko": "드럼세트", "ro": "deureomseteu", "src": "wiki"}, "低音提琴": {"ko": "콘트라베이스", "ro": "konteurabeiseu", "src": "wiki"}, "豎琴": {"ko": "하프", "ro": "hapeu", "src": "wiki"}, "烏克麗麗": {"ko": "우쿨렐레", "ro": "ukulrelre", "src": "wiki"}, "班卓琴": {"ko": "밴조", "ro": "baenjo", "src": "wiki"}, "曼陀林": {"ko": "만돌린", "ro": "mandolrin", "src": "wiki"}, "橫笛": {"ko": "플루트", "ro": "peulruteu", "src": "wiki"}, "大號": {"ko": "튜바", "ro": "tyuba", "src": "wiki"}, "薩克斯風": {"ko": "색소폰", "ro": "saeksopon", "src": "wiki"}, "卡祖笛": {"ko": "카주", "ro": "kaju", "src": "wiki"}, "口風琴": {"ko": "멜로디언", "ro": "melrodieon", "src": "wiki"}, "迪吉里杜管": {"ko": "디저리두", "ro": "dijeoridu", "src": "wiki"}, "鈴鼓": {"ko": "탬버린", "ro": "taembeorin", "src": "wiki"}, "三角鐵": {"ko": "트라이앵글", "ro": "teuraiaenggeul", "src": "wiki"}, "沙鈴": {"ko": "마라카스", "ro": "marakaseu", "src": "wiki"}, "鈸": {"ko": "심벌즈", "ro": "simbeoljeu", "src": "wiki"}}}
+{
+ "數字": {
+  "數字": {
+   "ko": "숫자",
+   "ro": "sutja",
+   "src": "wiki"
+  },
+  "零": {
+   "ko": "영",
+   "ro": "yeong",
+   "src": "rule"
+  },
+  "一": {
+   "ko": "일",
+   "ro": "il",
+   "src": "rule"
+  },
+  "二": {
+   "ko": "이",
+   "ro": "i",
+   "src": "rule"
+  },
+  "三": {
+   "ko": "삼",
+   "ro": "sam",
+   "src": "rule"
+  },
+  "四": {
+   "ko": "사",
+   "ro": "sa",
+   "src": "rule"
+  },
+  "五": {
+   "ko": "오",
+   "ro": "o",
+   "src": "rule"
+  },
+  "六": {
+   "ko": "육",
+   "ro": "yuk",
+   "src": "rule"
+  },
+  "七": {
+   "ko": "칠",
+   "ro": "chil",
+   "src": "rule"
+  },
+  "八": {
+   "ko": "팔",
+   "ro": "pal",
+   "src": "rule"
+  },
+  "九": {
+   "ko": "구",
+   "ro": "gu",
+   "src": "rule"
+  },
+  "十": {
+   "ko": "십",
+   "ro": "sip",
+   "src": "rule"
+  },
+  "十一": {
+   "ko": "십일",
+   "ro": "sibil",
+   "src": "rule"
+  },
+  "十二": {
+   "ko": "십이",
+   "ro": "sibi",
+   "src": "rule"
+  },
+  "十三": {
+   "ko": "십삼",
+   "ro": "sipsam",
+   "src": "rule"
+  },
+  "十四": {
+   "ko": "십사",
+   "ro": "sipsa",
+   "src": "rule"
+  },
+  "十五": {
+   "ko": "십오",
+   "ro": "sibo",
+   "src": "rule"
+  },
+  "十六": {
+   "ko": "십육",
+   "ro": "sibyuk",
+   "src": "rule"
+  },
+  "十七": {
+   "ko": "십칠",
+   "ro": "sipchil",
+   "src": "rule"
+  },
+  "十八": {
+   "ko": "십팔",
+   "ro": "sippal",
+   "src": "rule"
+  },
+  "十九": {
+   "ko": "십구",
+   "ro": "sipgu",
+   "src": "rule"
+  },
+  "二十": {
+   "ko": "이십",
+   "ro": "isip",
+   "src": "rule"
+  },
+  "三十": {
+   "ko": "삼십",
+   "ro": "samsip",
+   "src": "rule"
+  },
+  "四十": {
+   "ko": "사십",
+   "ro": "sasip",
+   "src": "rule"
+  },
+  "五十": {
+   "ko": "오십",
+   "ro": "osip",
+   "src": "rule"
+  },
+  "六十": {
+   "ko": "육십",
+   "ro": "yuksip",
+   "src": "rule"
+  },
+  "七十": {
+   "ko": "칠십",
+   "ro": "chilsip",
+   "src": "rule"
+  },
+  "八十": {
+   "ko": "팔십",
+   "ro": "palsip",
+   "src": "rule"
+  },
+  "九十": {
+   "ko": "구십",
+   "ro": "gusip",
+   "src": "rule"
+  },
+  "一百": {
+   "ko": "백",
+   "ro": "baek",
+   "src": "rule"
+  },
+  "一千": {
+   "ko": "천",
+   "ro": "cheon",
+   "src": "rule"
+  },
+  "一萬": {
+   "ko": "만",
+   "ro": "man",
+   "src": "rule"
+  },
+  "十萬": {
+   "ko": "십만",
+   "ro": "sipman",
+   "src": "rule"
+  },
+  "一百萬": {
+   "ko": "백만",
+   "ro": "baekman",
+   "src": "rule"
+  },
+  "一千萬": {
+   "ko": "천만",
+   "ro": "cheonman",
+   "src": "rule"
+  },
+  "一億": {
+   "ko": "억",
+   "ro": "eok",
+   "src": "rule"
+  },
+  "十億": {
+   "ko": "십억",
+   "ro": "sibeok",
+   "src": "rule"
+  },
+  "一百億": {
+   "ko": "백억",
+   "ro": "baegeok",
+   "src": "rule"
+  },
+  "一千億": {
+   "ko": "천억",
+   "ro": "cheoneok",
+   "src": "rule"
+  },
+  "一兆": {
+   "ko": "일조",
+   "ro": "iljo",
+   "src": "rule"
+  },
+  "二分之一": {
+   "ko": "이분의 일",
+   "ro": "ibunui il",
+   "src": "human"
+  },
+  "四分之一": {
+   "ko": "사분의일",
+   "ro": "sabunuiil",
+   "src": "llm"
+  },
+  "零點一": {
+   "ko": "십분의일",
+   "ro": "sipbunuiil",
+   "src": "llm"
+  },
+  "負一": {
+   "ko": "마이너스 일",
+   "ro": "maineoseu il",
+   "src": "human"
+  }
+ },
+ "形狀": {
+  "形狀": {
+   "ko": "모양",
+   "ro": "moyang",
+   "src": "wiki"
+  },
+  "圓形": {
+   "ko": "원",
+   "ro": "won",
+   "src": "wiki"
+  },
+  "三角形": {
+   "ko": "삼각형",
+   "ro": "samgakhyeong",
+   "src": "wiki"
+  },
+  "正方形": {
+   "ko": "정사각형",
+   "ro": "jeongsagakhyeong",
+   "src": "wiki"
+  },
+  "長方形": {
+   "ko": "직사각형",
+   "ro": "jiksagakhyeong",
+   "src": "mymemory"
+  },
+  "平行四邊形": {
+   "ko": "평행사변형",
+   "ro": "pyeonghaengsabyeonhyeong",
+   "src": "wiki"
+  },
+  "菱形": {
+   "ko": "마름모",
+   "ro": "mareummo",
+   "src": "wiki"
+  },
+  "梯形": {
+   "ko": "사다리꼴",
+   "ro": "sadarikkol",
+   "src": "wiki"
+  },
+  "五角形": {
+   "ko": "오각형",
+   "ro": "ogakhyeong",
+   "src": "llm"
+  },
+  "六角形": {
+   "ko": "육각형",
+   "ro": "yukgakhyeong",
+   "src": "mymemory"
+  },
+  "正方體": {
+   "ko": "정육면체",
+   "ro": "jeongyukmyeonche",
+   "src": "wiki"
+  },
+  "長方體": {
+   "ko": "직육면체",
+   "ro": "jigyukmyeonche",
+   "src": "wiki"
+  },
+  "球體": {
+   "ko": "공",
+   "ro": "gong",
+   "src": "wiki"
+  },
+  "圓柱體": {
+   "ko": "원통체",
+   "ro": "wontongche",
+   "src": "llm"
+  },
+  "三角柱體": {
+   "ko": "삼각기둥",
+   "ro": "samgakgidung",
+   "src": "llm"
+  },
+  "圓錐體": {
+   "ko": "원뿔체",
+   "ro": "wonppulche",
+   "src": "llm"
+  }
+ },
+ "顏色": {
+  "顏色": {
+   "ko": "색",
+   "ro": "saek",
+   "src": "wiki"
+  },
+  "紅色": {
+   "ko": "빨강",
+   "ro": "ppalgang",
+   "src": "wiki"
+  },
+  "藍色": {
+   "ko": "파랑",
+   "ro": "parang",
+   "src": "wiki"
+  },
+  "黃色": {
+   "ko": "노랑",
+   "ro": "norang",
+   "src": "wiki"
+  },
+  "綠色": {
+   "ko": "녹색",
+   "ro": "noksaek",
+   "src": "wiki"
+  },
+  "橘色": {
+   "ko": "오렌지",
+   "ro": "orenji",
+   "src": "mymemory"
+  },
+  "紫色": {
+   "ko": "자주",
+   "ro": "jaju",
+   "src": "wiki"
+  },
+  "粉紅色": {
+   "ko": "분홍",
+   "ro": "bunhong",
+   "src": "wiki"
+  },
+  "黑色": {
+   "ko": "검정",
+   "ro": "geomjeong",
+   "src": "wiki"
+  },
+  "白色": {
+   "ko": "하양",
+   "ro": "hayang",
+   "src": "wiki"
+  },
+  "咖啡色": {
+   "ko": "갈색",
+   "ro": "galsaek",
+   "src": "mymemory"
+  },
+  "金色": {
+   "ko": "금색",
+   "ro": "geumsaek",
+   "src": "wiki"
+  },
+  "銀色": {
+   "ko": "은색",
+   "ro": "eunsaek",
+   "src": "wiki"
+  },
+  "灰色": {
+   "ko": "회색",
+   "ro": "hoesaek",
+   "src": "wiki"
+  }
+ },
+ "方位": {
+  "方位": {
+   "ko": "방위",
+   "ro": "bangwi",
+   "src": "wiki"
+  },
+  "上": {
+   "ko": "상하좌우",
+   "ro": "sanghajwau",
+   "src": "wiki"
+  },
+  "下": {
+   "ko": "상대적방향",
+   "ro": "sangdaejeokbanghyang",
+   "src": "wiki"
+  },
+  "左": {
+   "ko": "상하좌우",
+   "ro": "sanghajwau",
+   "src": "wiki"
+  },
+  "右": {
+   "ko": "상하좌우",
+   "ro": "sanghajwau",
+   "src": "wiki"
+  },
+  "東": {
+   "ko": "동쪽",
+   "ro": "dongjjok",
+   "src": "wiki"
+  },
+  "西": {
+   "ko": "서쪽",
+   "ro": "seojjok",
+   "src": "wiki"
+  },
+  "南": {
+   "ko": "남쪽",
+   "ro": "namjjok",
+   "src": "wiki"
+  },
+  "北": {
+   "ko": "북쪽",
+   "ro": "bukjjok",
+   "src": "wiki"
+  }
+ },
+ "科目": {
+  "科目": {
+   "ko": "학문분야목록",
+   "ro": "hakmunbunyamokrok",
+   "src": "wiki"
+  },
+  "國語": {
+   "ko": "국어",
+   "ro": "gugeo",
+   "src": "llm"
+  },
+  "數學": {
+   "ko": "수학",
+   "ro": "suhak",
+   "src": "wiki"
+  },
+  "英語": {
+   "ko": "영어",
+   "ro": "yeongeo",
+   "src": "wiki"
+  },
+  "歷史": {
+   "ko": "역사",
+   "ro": "yeoksa",
+   "src": "wiki"
+  },
+  "地理": {
+   "ko": "지리학",
+   "ro": "jirihak",
+   "src": "wiki"
+  },
+  "生物": {
+   "ko": "생물",
+   "ro": "saengmul",
+   "src": "wiki"
+  },
+  "科學": {
+   "ko": "과학",
+   "ro": "gwahak",
+   "src": "wiki"
+  },
+  "物理": {
+   "ko": "물리학",
+   "ro": "mulrihak",
+   "src": "wiki"
+  },
+  "化學": {
+   "ko": "화학",
+   "ro": "hwahak",
+   "src": "wiki"
+  },
+  "美術": {
+   "ko": "미술",
+   "ro": "misul",
+   "src": "wiki"
+  },
+  "音樂": {
+   "ko": "음악",
+   "ro": "eumak",
+   "src": "wiki"
+  },
+  "社會": {
+   "ko": "사회",
+   "ro": "sahoe",
+   "src": "wiki"
+  },
+  "體育": {
+   "ko": "스포츠",
+   "ro": "seupocheu",
+   "src": "mymemory"
+  }
+ },
+ "月份": {
+  "月份": {
+   "ko": "달",
+   "ro": "dal",
+   "src": "wiki"
+  },
+  "一月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  },
+  "二月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  },
+  "三月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  },
+  "四月": {
+   "ko": "4월",
+   "ro": "4wol",
+   "src": "wiki"
+  },
+  "五月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  },
+  "六月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  },
+  "七月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  },
+  "八月": {
+   "ko": "어거스트",
+   "ro": "eogeoseuteu",
+   "src": "wiki"
+  },
+  "九月": {
+   "ko": "9월",
+   "ro": "9wol",
+   "src": "wiki"
+  },
+  "十月": {
+   "ko": "10월",
+   "ro": "10wol",
+   "src": "wiki"
+  },
+  "十一月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  },
+  "十二月": {
+   "ko": "월",
+   "ro": "wol",
+   "src": "llm"
+  }
+ },
+ "季節": {
+  "季節": {
+   "ko": "계절",
+   "ro": "gyejeol",
+   "src": "wiki"
+  },
+  "春": {
+   "ko": "봄",
+   "ro": "bom",
+   "src": "wiki"
+  },
+  "夏": {
+   "ko": "여름",
+   "ro": "yeoreum",
+   "src": "wiki"
+  },
+  "秋": {
+   "ko": "가을",
+   "ro": "gaeul",
+   "src": "wiki"
+  },
+  "冬": {
+   "ko": "겨울",
+   "ro": "gyeoul",
+   "src": "wiki"
+  }
+ },
+ "星期／週": {
+  "星期": {
+   "ko": "요일",
+   "ro": "yoil",
+   "src": "llm"
+  },
+  "星期一": {
+   "ko": "월요일",
+   "ro": "woryoil",
+   "src": "wiki"
+  },
+  "星期二": {
+   "ko": "화요일",
+   "ro": "hwayoil",
+   "src": "wiki"
+  },
+  "星期三": {
+   "ko": "수요일",
+   "ro": "suyoil",
+   "src": "wiki"
+  },
+  "星期四": {
+   "ko": "목요일",
+   "ro": "mogyoil",
+   "src": "wiki"
+  },
+  "星期五": {
+   "ko": "금요일",
+   "ro": "geumyoil",
+   "src": "wiki"
+  },
+  "星期六": {
+   "ko": "토요일",
+   "ro": "toyoil",
+   "src": "wiki"
+  },
+  "星期日": {
+   "ko": "일요일",
+   "ro": "iryoil",
+   "src": "wiki"
+  }
+ },
+ "時段": {
+  "時段": {
+   "ko": "시간",
+   "ro": "sigan",
+   "src": "wiki"
+  },
+  "早上": {
+   "ko": "아침",
+   "ro": "achim",
+   "src": "llm"
+  },
+  "中午": {
+   "ko": "한낮",
+   "ro": "hannat",
+   "src": "wiki"
+  },
+  "傍晚": {
+   "ko": "저녁",
+   "ro": "jeonyeok",
+   "src": "mymemory"
+  },
+  "晚上": {
+   "ko": "밤",
+   "ro": "bam",
+   "src": "llm"
+  }
+ },
+ "時間": {
+  "時間": {
+   "ko": "시간",
+   "ro": "sigan",
+   "src": "wiki"
+  },
+  "一點鐘": {
+   "ko": "한 시",
+   "ro": "han si",
+   "src": "rule"
+  },
+  "一點半": {
+   "ko": "한 시 반",
+   "ro": "han si ban",
+   "src": "rule"
+  },
+  "二點鐘": {
+   "ko": "두 시",
+   "ro": "du si",
+   "src": "rule"
+  },
+  "二點半": {
+   "ko": "두 시 반",
+   "ro": "du si ban",
+   "src": "rule"
+  },
+  "三點鐘": {
+   "ko": "세 시",
+   "ro": "se si",
+   "src": "rule"
+  },
+  "三點半": {
+   "ko": "세 시 반",
+   "ro": "se si ban",
+   "src": "rule"
+  },
+  "四點鐘": {
+   "ko": "네 시",
+   "ro": "ne si",
+   "src": "rule"
+  },
+  "四點半": {
+   "ko": "네 시 반",
+   "ro": "ne si ban",
+   "src": "rule"
+  },
+  "五點鐘": {
+   "ko": "다섯 시",
+   "ro": "daseot si",
+   "src": "rule"
+  },
+  "五點半": {
+   "ko": "다섯 시 반",
+   "ro": "daseot si ban",
+   "src": "rule"
+  },
+  "六點鐘": {
+   "ko": "여섯 시",
+   "ro": "yeoseot si",
+   "src": "rule"
+  },
+  "六點半": {
+   "ko": "여섯 시 반",
+   "ro": "yeoseot si ban",
+   "src": "rule"
+  },
+  "七點鐘": {
+   "ko": "일곱 시",
+   "ro": "ilgop si",
+   "src": "rule"
+  },
+  "七點半": {
+   "ko": "일곱 시 반",
+   "ro": "ilgop si ban",
+   "src": "rule"
+  },
+  "八點鐘": {
+   "ko": "여덟 시",
+   "ro": "yeodeol si",
+   "src": "rule"
+  },
+  "八點半": {
+   "ko": "여덟 시 반",
+   "ro": "yeodeol si ban",
+   "src": "rule"
+  },
+  "九點鐘": {
+   "ko": "아홉 시",
+   "ro": "ahop si",
+   "src": "rule"
+  },
+  "九點半": {
+   "ko": "아홉 시 반",
+   "ro": "ahop si ban",
+   "src": "rule"
+  },
+  "十點鐘": {
+   "ko": "열 시",
+   "ro": "yeol si",
+   "src": "rule"
+  },
+  "十點半": {
+   "ko": "열 시 반",
+   "ro": "yeol si ban",
+   "src": "rule"
+  },
+  "十一點鐘": {
+   "ko": "열한 시",
+   "ro": "yeolhan si",
+   "src": "rule"
+  },
+  "十一點半": {
+   "ko": "열한 시 반",
+   "ro": "yeolhan si ban",
+   "src": "rule"
+  },
+  "十二點鐘": {
+   "ko": "열두 시",
+   "ro": "yeoldu si",
+   "src": "rule"
+  },
+  "十二點半": {
+   "ko": "열두 시 반",
+   "ro": "yeoldu si ban",
+   "src": "rule"
+  }
+ },
+ "場所": {
+  "場所": {
+   "ko": "장소",
+   "ro": "jangso",
+   "src": "mymemory"
+  },
+  "學校": {
+   "ko": "학교",
+   "ro": "hakgyo",
+   "src": "wiki"
+  },
+  "幼稚園": {
+   "ko": "유치원",
+   "ro": "yuchiwon",
+   "src": "wiki"
+  },
+  "圖書館": {
+   "ko": "도서관",
+   "ro": "doseogwan",
+   "src": "wiki"
+  },
+  "銀行": {
+   "ko": "은행",
+   "ro": "eunhaeng",
+   "src": "wiki"
+  },
+  "郵局": {
+   "ko": "우체국",
+   "ro": "ucheguk",
+   "src": "wiki"
+  },
+  "醫院": {
+   "ko": "병원",
+   "ro": "byeongwon",
+   "src": "wiki"
+  },
+  "餐廳": {
+   "ko": "레스토랑",
+   "ro": "reseutorang",
+   "src": "mymemory"
+  },
+  "車站": {
+   "ko": "대중교통정류장",
+   "ro": "daejunggyotongjeongryujang",
+   "src": "wiki"
+  },
+  "機場": {
+   "ko": "공항",
+   "ro": "gonghang",
+   "src": "wiki"
+  },
+  "動物園": {
+   "ko": "동물원",
+   "ro": "dongmurwon",
+   "src": "wiki"
+  },
+  "公司": {
+   "ko": "회사",
+   "ro": "hoesa",
+   "src": "wiki"
+  },
+  "工廠": {
+   "ko": "공장",
+   "ro": "gongjang",
+   "src": "wiki"
+  },
+  "電影院": {
+   "ko": "영화관",
+   "ro": "yeonghwagwan",
+   "src": "wiki"
+  },
+  "劇院": {
+   "ko": "극장",
+   "ro": "geukjang",
+   "src": "llm"
+  },
+  "加油站": {
+   "ko": "주유소",
+   "ro": "juyuso",
+   "src": "wiki"
+  },
+  "停車場": {
+   "ko": "주차",
+   "ro": "jucha",
+   "src": "wiki"
+  },
+  "博物館": {
+   "ko": "박물관",
+   "ro": "bakmulgwan",
+   "src": "wiki"
+  },
+  "旅館": {
+   "ko": "호텔",
+   "ro": "hotel",
+   "src": "wiki"
+  },
+  "商店": {
+   "ko": "가게",
+   "ro": "gage",
+   "src": "wiki"
+  },
+  "超市": {
+   "ko": "슈퍼마켓",
+   "ro": "syupeomaket",
+   "src": "wiki"
+  },
+  "百貨公司": {
+   "ko": "백화점",
+   "ro": "baekhwajeom",
+   "src": "wiki"
+  },
+  "酒吧": {
+   "ko": "바",
+   "ro": "ba",
+   "src": "wiki"
+  },
+  "法院": {
+   "ko": "법원",
+   "ro": "beobwon",
+   "src": "wiki"
+  },
+  "公園": {
+   "ko": "공원",
+   "ro": "gongwon",
+   "src": "wiki"
+  },
+  "遊樂園": {
+   "ko": "놀이공원",
+   "ro": "norigongwon",
+   "src": "wiki"
+  }
+ },
+ "運動": {
+  "運動": {
+   "ko": "스포츠",
+   "ro": "seupocheu",
+   "src": "wiki"
+  },
+  "足球": {
+   "ko": "축구",
+   "ro": "chukgu",
+   "src": "wiki"
+  },
+  "籃球": {
+   "ko": "농구",
+   "ro": "nonggu",
+   "src": "wiki"
+  },
+  "排球": {
+   "ko": "배구",
+   "ro": "baegu",
+   "src": "wiki"
+  },
+  "網球": {
+   "ko": "테니스",
+   "ro": "teniseu",
+   "src": "wiki"
+  },
+  "橄欖球": {
+   "ko": "럭비유니언",
+   "ro": "reokbiyunieon",
+   "src": "wiki"
+  },
+  "躲避球": {
+   "ko": "피구볼",
+   "ro": "pigubol",
+   "src": "llm"
+  },
+  "桌球": {
+   "ko": "당구",
+   "ro": "danggu",
+   "src": "mymemory"
+  },
+  "撞球": {
+   "ko": "당구",
+   "ro": "danggu",
+   "src": "wiki"
+  },
+  "保齡球": {
+   "ko": "텐핀볼링",
+   "ro": "tenpinbolring",
+   "src": "wiki"
+  },
+  "高爾夫球": {
+   "ko": "골프",
+   "ro": "golpeu",
+   "src": "wiki"
+  },
+  "直排輪": {
+   "ko": "인라인",
+   "ro": "inrain",
+   "src": "llm"
+  },
+  "溜冰": {
+   "ko": "스케이팅",
+   "ro": "seukeiting",
+   "src": "llm"
+  },
+  "曲棍球": {
+   "ko": "하키",
+   "ro": "haki",
+   "src": "wiki"
+  },
+  "游泳": {
+   "ko": "수영",
+   "ro": "suyeong",
+   "src": "wiki"
+  },
+  "浮淺": {
+   "ko": "얅음",
+   "ro": "yalgeum",
+   "src": "llm"
+  },
+  "潛水": {
+   "ko": "잠수",
+   "ro": "jamsu",
+   "src": "wiki"
+  },
+  "衝浪": {
+   "ko": "파도타기",
+   "ro": "padotagi",
+   "src": "wiki"
+  },
+  "風浪板": {
+   "ko": "윈드서핑",
+   "ro": "windeuseoping",
+   "src": "wiki"
+  },
+  "拔河": {
+   "ko": "줄다리기",
+   "ro": "juldarigi",
+   "src": "wiki"
+  },
+  "跳繩": {
+   "ko": "줄넘기",
+   "ro": "julneomgi",
+   "src": "wiki"
+  },
+  "槓鈴": {
+   "ko": "역기",
+   "ro": "yeokgi",
+   "src": "wiki"
+  },
+  "啞鈴": {
+   "ko": "아령",
+   "ro": "aryeong",
+   "src": "wiki"
+  },
+  "瑜珈": {
+   "ko": "요가",
+   "ro": "yoga",
+   "src": "wiki"
+  },
+  "標槍": {
+   "ko": "재블린",
+   "ro": "jaebeulrin",
+   "src": "wiki"
+  },
+  "鏈球": {
+   "ko": "해머던지기",
+   "ro": "haemeodeonjigi",
+   "src": "wiki"
+  },
+  "鐵餅": {
+   "ko": "원반던지기",
+   "ro": "wonbandeonjigi",
+   "src": "wiki"
+  },
+  "鉛球": {
+   "ko": "포환던지기",
+   "ro": "pohwandeonjigi",
+   "src": "wiki"
+  },
+  "射擊": {
+   "ko": "사격",
+   "ro": "sagyeok",
+   "src": "wiki"
+  },
+  "射箭": {
+   "ko": "궁술",
+   "ro": "gungsul",
+   "src": "wiki"
+  },
+  "空手道": {
+   "ko": "공수도",
+   "ro": "gongsudo",
+   "src": "wiki"
+  },
+  "跆拳道": {
+   "ko": "태권도",
+   "ro": "taegwondo",
+   "src": "wiki"
+  },
+  "柔道": {
+   "ko": "유도",
+   "ro": "yudo",
+   "src": "wiki"
+  },
+  "劍道": {
+   "ko": "검도",
+   "ro": "geomdo",
+   "src": "wiki"
+  },
+  "擊劍": {
+   "ko": "펜싱",
+   "ro": "pensing",
+   "src": "wiki"
+  },
+  "拳擊": {
+   "ko": "권투",
+   "ro": "gwontu",
+   "src": "wiki"
+  },
+  "摔角": {
+   "ko": "레슬링",
+   "ro": "reseulring",
+   "src": "mymemory"
+  },
+  "相撲": {
+   "ko": "스모",
+   "ro": "seumo",
+   "src": "wiki"
+  },
+  "攀岩": {
+   "ko": "암벽등반",
+   "ro": "ambyeokdeungban",
+   "src": "wiki"
+  },
+  "降落傘": {
+   "ko": "낙하산",
+   "ro": "nakhasan",
+   "src": "wiki"
+  },
+  "飛行傘": {
+   "ko": "플라이트슈트",
+   "ro": "peulraiteusyuteu",
+   "src": "llm"
+  },
+  "滑翔翼": {
+   "ko": "행글라이딩",
+   "ro": "haenggeulraiding",
+   "src": "wiki"
+  }
+ },
+ "娛樂": {
+  "娛樂": {
+   "ko": "엔터테인먼트",
+   "ro": "enteoteinmeonteu",
+   "src": "wiki"
+  },
+  "卡拉OK": {
+   "ko": "가라오케",
+   "ro": "garaoke",
+   "src": "wiki"
+  },
+  "象棋": {
+   "ko": "샹치",
+   "ro": "syangchi",
+   "src": "wiki"
+  },
+  "暗棋": {
+   "ko": "암호체스",
+   "ro": "amhocheseu",
+   "src": "llm"
+  },
+  "圍棋": {
+   "ko": "바둑",
+   "ro": "baduk",
+   "src": "wiki"
+  },
+  "五子棋": {
+   "ko": "오목",
+   "ro": "omok",
+   "src": "wiki"
+  },
+  "跳棋": {
+   "ko": "체스",
+   "ro": "cheseu",
+   "src": "llm"
+  },
+  "西洋棋": {
+   "ko": "체스",
+   "ro": "cheseu",
+   "src": "wiki"
+  },
+  "撲克牌": {
+   "ko": "포커",
+   "ro": "pokeo",
+   "src": "llm"
+  },
+  "魔術方塊": {
+   "ko": "루빅스큐브",
+   "ro": "rubikseukyubeu",
+   "src": "wiki"
+  },
+  "骰子": {
+   "ko": "주사위",
+   "ro": "jusawi",
+   "src": "wiki"
+  },
+  "轉盤": {
+   "ko": "턴테이블",
+   "ro": "teonteibeul",
+   "src": "mymemory"
+  },
+  "籌碼": {
+   "ko": "카지노토큰",
+   "ro": "kajinotokeun",
+   "src": "wiki"
+  },
+  "麻將": {
+   "ko": "마작",
+   "ro": "majak",
+   "src": "wiki"
+  },
+  "骨牌": {
+   "ko": "골패",
+   "ro": "golpae",
+   "src": "wiki"
+  },
+  "數獨": {
+   "ko": "스도쿠",
+   "ro": "seudoku",
+   "src": "wiki"
+  },
+  "填字遊戲": {
+   "ko": "십자말풀이",
+   "ro": "sipjamalpuri",
+   "src": "llm"
+  },
+  "彈珠檯": {
+   "ko": "핀볼머신",
+   "ro": "pinbolmeosin",
+   "src": "llm"
+  },
+  "小鋼珠": {
+   "ko": "파친코",
+   "ro": "pachinko",
+   "src": "wiki"
+  },
+  "街機": {
+   "ko": "아케이드비디오게임",
+   "ro": "akeideubidiogeim",
+   "src": "wiki"
+  },
+  "扭蛋機": {
+   "ko": "기계",
+   "ro": "gigye",
+   "src": "llm"
+  },
+  "角子機": {
+   "ko": "슬롯머신",
+   "ro": "seulrotmeosin",
+   "src": "mymemory"
+  }
+ },
+ "水果": {
+  "水果": {
+   "ko": "과일",
+   "ro": "gwail",
+   "src": "wiki"
+  },
+  "蘋果": {
+   "ko": "사과",
+   "ro": "sagwa",
+   "src": "wiki"
+  },
+  "梨子": {
+   "ko": "배",
+   "ro": "bae",
+   "src": "human"
+  },
+  "李子": {
+   "ko": "자두",
+   "ro": "jadu",
+   "src": "human"
+  },
+  "杏子": {
+   "ko": "살구",
+   "ro": "salgu",
+   "src": "human"
+  },
+  "香蕉": {
+   "ko": "바나나",
+   "ro": "banana",
+   "src": "wiki"
+  },
+  "桃子": {
+   "ko": "복숭아",
+   "ro": "boksunga",
+   "src": "human"
+  },
+  "芭樂": {
+   "ko": "구아바",
+   "ro": "guaba",
+   "src": "human"
+  },
+  "葡萄": {
+   "ko": "포도",
+   "ro": "podo",
+   "src": "wiki"
+  },
+  "櫻桃": {
+   "ko": "체리",
+   "ro": "cheri",
+   "src": "human"
+  },
+  "奇異果": {
+   "ko": "키위",
+   "ro": "kiwi",
+   "src": "human"
+  },
+  "西瓜": {
+   "ko": "수박",
+   "ro": "subak",
+   "src": "wiki"
+  },
+  "草莓": {
+   "ko": "딸기",
+   "ro": "ttalgi",
+   "src": "wiki"
+  },
+  "藍莓": {
+   "ko": "블루베리",
+   "ro": "beulruberi",
+   "src": "human"
+  },
+  "黑莓": {
+   "ko": "블랙베리",
+   "ro": "beulraekberi",
+   "src": "human"
+  },
+  "蔓越莓": {
+   "ko": "크랜베리",
+   "ro": "keuraenberi",
+   "src": "human"
+  },
+  "覆盆子": {
+   "ko": "라즈베리",
+   "ro": "rajeuberi",
+   "src": "human"
+  },
+  "醋栗": {
+   "ko": "구스베리",
+   "ro": "guseuberi",
+   "src": "human"
+  },
+  "桑葚": {
+   "ko": "오디",
+   "ro": "odi",
+   "src": "human"
+  },
+  "柳橙": {
+   "ko": "오렌지",
+   "ro": "orenji",
+   "src": "human"
+  },
+  "橘子": {
+   "ko": "귤",
+   "ro": "gyul",
+   "src": "human"
+  },
+  "柚子": {
+   "ko": "유자",
+   "ro": "yuja",
+   "src": "human"
+  },
+  "檸檬": {
+   "ko": "레몬",
+   "ro": "remon",
+   "src": "human"
+  },
+  "萊姆": {
+   "ko": "라임",
+   "ro": "raim",
+   "src": "human"
+  },
+  "葡萄柚": {
+   "ko": "자몽",
+   "ro": "jamong",
+   "src": "human"
+  },
+  "芒果": {
+   "ko": "망고",
+   "ro": "manggo",
+   "src": "human"
+  },
+  "鳳梨": {
+   "ko": "파인애플",
+   "ro": "painaepeul",
+   "src": "human"
+  },
+  "酪梨": {
+   "ko": "아보카도",
+   "ro": "abokado",
+   "src": "human"
+  },
+  "釋迦": {
+   "ko": "슈가애플",
+   "ro": "syugaaepeul",
+   "src": "human"
+  },
+  "荔枝": {
+   "ko": "리치",
+   "ro": "richi",
+   "src": "human"
+  },
+  "龍眼": {
+   "ko": "용안",
+   "ro": "yongan",
+   "src": "human"
+  },
+  "蓮霧": {
+   "ko": "왁스애플",
+   "ro": "wakseuaepeul",
+   "src": "human"
+  },
+  "哈密瓜": {
+   "ko": "멜론",
+   "ro": "melron",
+   "src": "human"
+  },
+  "椰子": {
+   "ko": "코코넛",
+   "ro": "kokoneot",
+   "src": "human"
+  },
+  "甘蔗": {
+   "ko": "사탕수수",
+   "ro": "satangsusu",
+   "src": "human"
+  },
+  "楊桃": {
+   "ko": "스타프루트",
+   "ro": "seutapeuruteu",
+   "src": "human"
+  },
+  "無花果": {
+   "ko": "무화과",
+   "ro": "muhwagwa",
+   "src": "human"
+  },
+  "火龍果": {
+   "ko": "용과",
+   "ro": "yonggwa",
+   "src": "human"
+  },
+  "柿子": {
+   "ko": "감",
+   "ro": "gam",
+   "src": "human"
+  },
+  "橄欖": {
+   "ko": "올리브",
+   "ro": "olribeu",
+   "src": "human"
+  },
+  "棗子": {
+   "ko": "대추",
+   "ro": "daechu",
+   "src": "human"
+  },
+  "枇杷": {
+   "ko": "비파",
+   "ro": "bipa",
+   "src": "human"
+  },
+  "石榴": {
+   "ko": "석류",
+   "ro": "seokryu",
+   "src": "human"
+  },
+  "榴槤": {
+   "ko": "두리안",
+   "ro": "durian",
+   "src": "human"
+  },
+  "山竹": {
+   "ko": "망고스틴",
+   "ro": "manggoseutin",
+   "src": "human"
+  },
+  "紅毛丹": {
+   "ko": "람부탄",
+   "ro": "rambutan",
+   "src": "human"
+  },
+  "蛇皮果": {
+   "ko": "살라크",
+   "ro": "salrakeu",
+   "src": "human"
+  },
+  "愛玉": {
+   "ko": "아이위",
+   "ro": "aiwi",
+   "src": "human"
+  },
+  "可可果": {
+   "ko": "카카오",
+   "ro": "kakao",
+   "src": "human"
+  },
+  "咖啡果": {
+   "ko": "커피",
+   "ro": "keopi",
+   "src": "human"
+  }
+ },
+ "飲料": {
+  "飲料": {
+   "ko": "음료",
+   "ro": "eumryo",
+   "src": "wiki"
+  },
+  "水": {
+   "ko": "물",
+   "ro": "mul",
+   "src": "wiki"
+  },
+  "牛奶": {
+   "ko": "우유",
+   "ro": "uyu",
+   "src": "wiki"
+  },
+  "優酪乳": {
+   "ko": "요구르트",
+   "ro": "yogureuteu",
+   "src": "wiki"
+  },
+  "優格": {
+   "ko": "요구르트",
+   "ro": "yogureuteu",
+   "src": "wiki"
+  },
+  "豆漿": {
+   "ko": "더우장",
+   "ro": "deoujang",
+   "src": "wiki"
+  },
+  "果汁": {
+   "ko": "주스",
+   "ro": "juseu",
+   "src": "wiki"
+  },
+  "汽水": {
+   "ko": "청량음료",
+   "ro": "cheongryangeumryo",
+   "src": "wiki"
+  },
+  "彈珠汽水": {
+   "ko": "라무네",
+   "ro": "ramune",
+   "src": "wiki"
+  },
+  "可樂": {
+   "ko": "콜라",
+   "ro": "kolra",
+   "src": "wiki"
+  },
+  "沙士": {
+   "ko": "사사",
+   "ro": "sasa",
+   "src": "llm"
+  },
+  "奶昔": {
+   "ko": "밀크셰이크",
+   "ro": "milkeusyeikeu",
+   "src": "wiki"
+  },
+  "珍珠奶茶": {
+   "ko": "버블티",
+   "ro": "beobeulti",
+   "src": "wiki"
+  },
+  "咖啡": {
+   "ko": "커피",
+   "ro": "keopi",
+   "src": "wiki"
+  },
+  "茶": {
+   "ko": "차",
+   "ro": "cha",
+   "src": "wiki"
+  },
+  "酒": {
+   "ko": "술",
+   "ro": "sul",
+   "src": "wiki"
+  }
+ },
+ "甜點": {
+  "甜點": {
+   "ko": "후식",
+   "ro": "husik",
+   "src": "wiki"
+  },
+  "餅乾": {
+   "ko": "비스킷",
+   "ro": "biseukit",
+   "src": "wiki"
+  },
+  "糖果": {
+   "ko": "사탕",
+   "ro": "satang",
+   "src": "wiki"
+  },
+  "甜甜圈": {
+   "ko": "도넛",
+   "ro": "doneot",
+   "src": "wiki"
+  },
+  "貝果": {
+   "ko": "베이글",
+   "ro": "beigeul",
+   "src": "wiki"
+  },
+  "棒棒糖": {
+   "ko": "막대사탕",
+   "ro": "makdaesatang",
+   "src": "wiki"
+  },
+  "拐杖糖": {
+   "ko": "캔디케인",
+   "ro": "kaendikein",
+   "src": "wiki"
+  },
+  "口香糖": {
+   "ko": "껌",
+   "ro": "kkeom",
+   "src": "wiki"
+  },
+  "泡芙": {
+   "ko": "프로피트롤",
+   "ro": "peuropiteurol",
+   "src": "wiki"
+  },
+  "閃電泡芙": {
+   "ko": "에클레르",
+   "ro": "ekeulrereu",
+   "src": "wiki"
+  },
+  "布丁": {
+   "ko": "푸딩",
+   "ro": "puding",
+   "src": "wiki"
+  },
+  "果凍": {
+   "ko": "젤리",
+   "ro": "jelri",
+   "src": "wiki"
+  },
+  "巧克力": {
+   "ko": "초콜릿",
+   "ro": "chokolrit",
+   "src": "wiki"
+  },
+  "棉花糖(顆狀)": {
+   "ko": "마시멜로",
+   "ro": "masimelro",
+   "src": "mymemory"
+  },
+  "棉花糖(絲狀)": {
+   "ko": "스피너",
+   "ro": "seupineo",
+   "src": "llm"
+  },
+  "冰淇淋": {
+   "ko": "아이스크림",
+   "ro": "aiseukeurim",
+   "src": "wiki"
+  },
+  "冰棒": {
+   "ko": "막대아이스크림",
+   "ro": "makdaeaiseukeurim",
+   "src": "wiki"
+  },
+  "聖代": {
+   "ko": "선디",
+   "ro": "seondi",
+   "src": "wiki"
+  },
+  "挫冰": {
+   "ko": "빙수",
+   "ro": "bingsu",
+   "src": "llm"
+  },
+  "蛋糕": {
+   "ko": "케이크",
+   "ro": "keikeu",
+   "src": "wiki"
+  },
+  "馬芬": {
+   "ko": "머핀",
+   "ro": "meopin",
+   "src": "mymemory"
+  },
+  "派": {
+   "ko": "파이",
+   "ro": "pai",
+   "src": "mymemory"
+  },
+  "塔": {
+   "ko": "탑파",
+   "ro": "tappa",
+   "src": "wiki"
+  },
+  "鬆餅": {
+   "ko": "팬케이크",
+   "ro": "paenkeikeu",
+   "src": "llm"
+  },
+  "華夫餅": {
+   "ko": "와플",
+   "ro": "wapeul",
+   "src": "mymemory"
+  },
+  "可麗餅": {
+   "ko": "크레프",
+   "ro": "keurepeu",
+   "src": "wiki"
+  },
+  "爆米花": {
+   "ko": "팝콘",
+   "ro": "papkon",
+   "src": "wiki"
+  },
+  "提拉米蘇": {
+   "ko": "티라미수",
+   "ro": "tiramisu",
+   "src": "wiki"
+  },
+  "鳳梨酥": {
+   "ko": "펑리수",
+   "ro": "peongrisu",
+   "src": "wiki"
+  },
+  "麻糬": {
+   "ko": "모찌",
+   "ro": "mojji",
+   "src": "wiki"
+  },
+  "和菓子": {
+   "ko": "화과자",
+   "ro": "hwagwaja",
+   "src": "wiki"
+  },
+  "椪糖": {
+   "ko": "벌집사탕",
+   "ro": "beoljipsatang",
+   "src": "wiki"
+  }
+ },
+ "生鮮食品": {
+  "生鮮食品": {
+   "ko": "신선식품",
+   "ro": "sinseonsikpum",
+   "src": "llm"
+  },
+  "米": {
+   "ko": "쌀",
+   "ro": "ssal",
+   "src": "wiki"
+  },
+  "蛋": {
+   "ko": "알",
+   "ro": "al",
+   "src": "wiki"
+  },
+  "皮蛋": {
+   "ko": "피단",
+   "ro": "pidan",
+   "src": "wiki"
+  },
+  "黃油": {
+   "ko": "버터",
+   "ro": "beoteo",
+   "src": "mymemory"
+  },
+  "起司": {
+   "ko": "치즈",
+   "ro": "chijeu",
+   "src": "mymemory"
+  },
+  "肉": {
+   "ko": "고기",
+   "ro": "gogi",
+   "src": "llm"
+  },
+  "雞肉": {
+   "ko": "닭고기",
+   "ro": "dakgogi",
+   "src": "wiki"
+  },
+  "牛肉": {
+   "ko": "쇠고기",
+   "ro": "soegogi",
+   "src": "wiki"
+  },
+  "豬肉": {
+   "ko": "돼지고기",
+   "ro": "dwaejigogi",
+   "src": "wiki"
+  },
+  "羊肉": {
+   "ko": "양고기",
+   "ro": "yanggogi",
+   "src": "mymemory"
+  },
+  "火腿": {
+   "ko": "햄",
+   "ro": "haem",
+   "src": "wiki"
+  },
+  "香腸": {
+   "ko": "소시지",
+   "ro": "sosiji",
+   "src": "wiki"
+  },
+  "培根": {
+   "ko": "베이컨",
+   "ro": "beikeon",
+   "src": "wiki"
+  },
+  "豆腐": {
+   "ko": "두부",
+   "ro": "dubu",
+   "src": "wiki"
+  }
+ },
+ "夜市小吃": {
+  "夜市小吃": {
+   "ko": "야시장",
+   "ro": "yasijang",
+   "src": "llm"
+  },
+  "蚵仔煎": {
+   "ko": "어아찌안",
+   "ro": "eoajjian",
+   "src": "wiki"
+  },
+  "臭豆腐": {
+   "ko": "취두부",
+   "ro": "chwidubu",
+   "src": "wiki"
+  },
+  "肉圓": {
+   "ko": "미트볼",
+   "ro": "miteubol",
+   "src": "wiki"
+  },
+  "麵線糊": {
+   "ko": "어아미수앙",
+   "ro": "eoamisuang",
+   "src": "wiki"
+  },
+  "鹽酥雞": {
+   "ko": "소금치킨",
+   "ro": "sogeumchikin",
+   "src": "llm"
+  },
+  "豬血糕": {
+   "ko": "띠후에꾸에",
+   "ro": "ttihuekkue",
+   "src": "wiki"
+  },
+  "棺材板": {
+   "ko": "꾸앙차빵",
+   "ro": "kkuangchappang",
+   "src": "wiki"
+  },
+  "韭菜盒子": {
+   "ko": "부추",
+   "ro": "buchu",
+   "src": "llm"
+  },
+  "蔥油餅": {
+   "ko": "충유빙",
+   "ro": "chungyubing",
+   "src": "wiki"
+  },
+  "大腸包小腸": {
+   "ko": "다창바오샤오창",
+   "ro": "dachangbaosyaochang",
+   "src": "wiki"
+  },
+  "胡椒餅": {
+   "ko": "후추빵",
+   "ro": "huchuppang",
+   "src": "llm"
+  },
+  "刈包": {
+   "ko": "꾸아빠우",
+   "ro": "kkuappau",
+   "src": "wiki"
+  },
+  "豆花": {
+   "ko": "두부푸딩",
+   "ro": "dubupuding",
+   "src": "wiki"
+  },
+  "車輪餅": {
+   "ko": "이마가와야키",
+   "ro": "imagawayaki",
+   "src": "wiki"
+  },
+  "雞蛋糕": {
+   "ko": "치킨케이크",
+   "ro": "chikinkeikeu",
+   "src": "mymemory"
+  },
+  "潤餅": {
+   "ko": "룬삐앙",
+   "ro": "runppiang",
+   "src": "wiki"
+  },
+  "粽子": {
+   "ko": "쭝쯔",
+   "ro": "jjungjjeu",
+   "src": "wiki"
+  }
+ },
+ "交通工具": {
+  "交通工具": {
+   "ko": "탈것",
+   "ro": "talgeot",
+   "src": "wiki"
+  },
+  "腳踏車": {
+   "ko": "자전거",
+   "ro": "jajeongeo",
+   "src": "mymemory"
+  },
+  "三輪車": {
+   "ko": "삼륜차",
+   "ro": "samryuncha",
+   "src": "wiki"
+  },
+  "獨輪車": {
+   "ko": "외발자전거",
+   "ro": "oebaljajeongeo",
+   "src": "mymemory"
+  },
+  "摩托車": {
+   "ko": "모터사이클",
+   "ro": "moteosaikeul",
+   "src": "wiki"
+  },
+  "汽車": {
+   "ko": "자동차",
+   "ro": "jadongcha",
+   "src": "wiki"
+  },
+  "跑車": {
+   "ko": "스포츠카",
+   "ro": "seupocheuka",
+   "src": "wiki"
+  },
+  "敞篷車": {
+   "ko": "컨버터블",
+   "ro": "keonbeoteobeul",
+   "src": "mymemory"
+  },
+  "箱型車": {
+   "ko": "박스트럭",
+   "ro": "bakseuteureok",
+   "src": "llm"
+  },
+  "露營車": {
+   "ko": "레크리에이션용탈것",
+   "ro": "rekeurieisyeonyongtalgeot",
+   "src": "wiki"
+  },
+  "計程車": {
+   "ko": "택시",
+   "ro": "taeksi",
+   "src": "wiki"
+  },
+  "公車": {
+   "ko": "버스",
+   "ro": "beoseu",
+   "src": "mymemory"
+  },
+  "校車": {
+   "ko": "통학버스",
+   "ro": "tonghakbeoseu",
+   "src": "wiki"
+  },
+  "郵務車": {
+   "ko": "우체차량",
+   "ro": "uchecharyang",
+   "src": "llm"
+  },
+  "垃圾車": {
+   "ko": "쓰레기차",
+   "ro": "sseuregicha",
+   "src": "mymemory"
+  },
+  "拖吊車": {
+   "ko": "견인차",
+   "ro": "gyeonincha",
+   "src": "wiki"
+  },
+  "施救車": {
+   "ko": "구조차",
+   "ro": "gujocha",
+   "src": "llm"
+  },
+  "吊卡車": {
+   "ko": "호이스트트럭",
+   "ro": "hoiseuteuteureok",
+   "src": "mymemory"
+  },
+  "警車": {
+   "ko": "경찰차",
+   "ro": "gyeongchalcha",
+   "src": "wiki"
+  },
+  "消防車": {
+   "ko": "소방차",
+   "ro": "sobangcha",
+   "src": "wiki"
+  },
+  "雲梯車": {
+   "ko": "소방차",
+   "ro": "sobangcha",
+   "src": "llm"
+  },
+  "救護車": {
+   "ko": "구급차",
+   "ro": "gugeupcha",
+   "src": "wiki"
+  },
+  "挖土機": {
+   "ko": "굴삭기",
+   "ro": "gulsakgi",
+   "src": "mymemory"
+  },
+  "推土機": {
+   "ko": "불도저",
+   "ro": "buldojeo",
+   "src": "wiki"
+  },
+  "水泥車": {
+   "ko": "콘크리트믹서",
+   "ro": "konkeuriteumikseo",
+   "src": "wiki"
+  },
+  "壓路機": {
+   "ko": "로드롤러",
+   "ro": "rodeurolreo",
+   "src": "wiki"
+  },
+  "砂石車": {
+   "ko": "트럭",
+   "ro": "teureok",
+   "src": "wiki"
+  },
+  "吊車": {
+   "ko": "크레인",
+   "ro": "keurein",
+   "src": "mymemory"
+  },
+  "水泥泵浦車": {
+   "ko": "시멘트펌프트럭",
+   "ro": "simenteupeompeuteureok",
+   "src": "mymemory"
+  },
+  "高空作業車": {
+   "ko": "공중작업트럭",
+   "ro": "gongjungjageopteureok",
+   "src": "mymemory"
+  },
+  "貨車": {
+   "ko": "트럭",
+   "ro": "teureok",
+   "src": "wiki"
+  },
+  "連結車": {
+   "ko": "연결차",
+   "ro": "yeongyeolcha",
+   "src": "llm"
+  },
+  "油罐車": {
+   "ko": "유조차",
+   "ro": "yujocha",
+   "src": "llm"
+  },
+  "灑水車": {
+   "ko": "살수차",
+   "ro": "salsucha",
+   "src": "wiki"
+  },
+  "汽車運載車": {
+   "ko": "운송차",
+   "ro": "unsongcha",
+   "src": "llm"
+  },
+  "堆高機": {
+   "ko": "지게차",
+   "ro": "jigecha",
+   "src": "wiki"
+  },
+  "越野車": {
+   "ko": "오프로드차량",
+   "ro": "opeurodeucharyang",
+   "src": "wiki"
+  },
+  "吉普車": {
+   "ko": "지프",
+   "ro": "jipeu",
+   "src": "mymemory"
+  },
+  "戰車": {
+   "ko": "탱크",
+   "ro": "taengkeu",
+   "src": "mymemory"
+  },
+  "拖拉機": {
+   "ko": "트랙터",
+   "ro": "teuraekteo",
+   "src": "mymemory"
+  },
+  "捷運": {
+   "ko": "지하철",
+   "ro": "jihacheol",
+   "src": "human"
+  },
+  "火車": {
+   "ko": "열차",
+   "ro": "yeolcha",
+   "src": "wiki"
+  },
+  "高鐵": {
+   "ko": "고속철도",
+   "ro": "gosokcheoldo",
+   "src": "wiki"
+  },
+  "輕軌": {
+   "ko": "라이트레일",
+   "ro": "raiteureil",
+   "src": "wiki"
+  },
+  "飛機": {
+   "ko": "비행기",
+   "ro": "bihaenggi",
+   "src": "wiki"
+  },
+  "噴射機": {
+   "ko": "제트기",
+   "ro": "jeteugi",
+   "src": "wiki"
+  },
+  "戰鬥機": {
+   "ko": "전투기",
+   "ro": "jeontugi",
+   "src": "mymemory"
+  },
+  "水上飛機": {
+   "ko": "수상기",
+   "ro": "susanggi",
+   "src": "wiki"
+  },
+  "雙翼機": {
+   "ko": "이익기",
+   "ro": "iikgi",
+   "src": "llm"
+  },
+  "直升機": {
+   "ko": "헬리콥터",
+   "ro": "helrikopteo",
+   "src": "wiki"
+  },
+  "航機拖車": {
+   "ko": "항공기",
+   "ro": "hanggonggi",
+   "src": "llm"
+  },
+  "登機梯車": {
+   "ko": "탑승",
+   "ro": "tapseung",
+   "src": "llm"
+  },
+  "熱氣球": {
+   "ko": "열기구",
+   "ro": "yeolgigu",
+   "src": "mymemory"
+  },
+  "飛行船": {
+   "ko": "비행선",
+   "ro": "bihaengseon",
+   "src": "mymemory"
+  },
+  "火箭": {
+   "ko": "로켓",
+   "ro": "roket",
+   "src": "wiki"
+  },
+  "太空梭": {
+   "ko": "우주왕복선",
+   "ro": "ujuwangbokseon",
+   "src": "mymemory"
+  },
+  "無人機": {
+   "ko": "드론",
+   "ro": "deuron",
+   "src": "mymemory"
+  },
+  "纜車": {
+   "ko": "케이블카",
+   "ro": "keibeulka",
+   "src": "mymemory"
+  },
+  "船": {
+   "ko": "선",
+   "ro": "seon",
+   "src": "llm"
+  },
+  "筏": {
+   "ko": "뗏목",
+   "ro": "ttetmok",
+   "src": "human"
+  },
+  "獨木舟": {
+   "ko": "카누",
+   "ro": "kanu",
+   "src": "llm"
+  },
+  "水上摩托車": {
+   "ko": "제트스키",
+   "ro": "jeteuseuki",
+   "src": "mymemory"
+  },
+  "快艇": {
+   "ko": "스피드보트",
+   "ro": "seupideuboteu",
+   "src": "mymemory"
+  },
+  "帆船": {
+   "ko": "범선",
+   "ro": "beomseon",
+   "src": "wiki"
+  },
+  "輪船": {
+   "ko": "선박",
+   "ro": "seonbak",
+   "src": "llm"
+  },
+  "水翼船": {
+   "ko": "하이드로포일",
+   "ro": "haideuropoil",
+   "src": "wiki"
+  },
+  "漁船": {
+   "ko": "어선",
+   "ro": "eoseon",
+   "src": "mymemory"
+  },
+  "貨櫃船": {
+   "ko": "컨테이너선",
+   "ro": "keonteineoseon",
+   "src": "wiki"
+  },
+  "破冰船": {
+   "ko": "아이스브레이커",
+   "ro": "aiseubeureikeo",
+   "src": "mymemory"
+  },
+  "遊輪": {
+   "ko": "크루즈",
+   "ro": "keurujeu",
+   "src": "mymemory"
+  },
+  "油輪": {
+   "ko": "유조선",
+   "ro": "yujoseon",
+   "src": "mymemory"
+  },
+  "潛水艇": {
+   "ko": "잠수함",
+   "ro": "jamsuham",
+   "src": "wiki"
+  },
+  "雪橇": {
+   "ko": "썰매",
+   "ro": "sseolmae",
+   "src": "llm"
+  },
+  "雪地摩托車": {
+   "ko": "스노모빌",
+   "ro": "seunomobil",
+   "src": "mymemory"
+  },
+  "鏟雪車": {
+   "ko": "눈제거차",
+   "ro": "nunjegeocha",
+   "src": "llm"
+  },
+  "轎子": {
+   "ko": "전차",
+   "ro": "jeoncha",
+   "src": "llm"
+  },
+  "人力車": {
+   "ko": "인력거",
+   "ro": "inryeokgeo",
+   "src": "mymemory"
+  },
+  "馬車": {
+   "ko": "마차",
+   "ro": "macha",
+   "src": "llm"
+  },
+  "古董車": {
+   "ko": "앤티크",
+   "ro": "aentikeu",
+   "src": "llm"
+  },
+  "雙層巴士": {
+   "ko": "층버스",
+   "ro": "cheungbeoseu",
+   "src": "llm"
+  },
+  "叮叮車": {
+   "ko": "딩딩차",
+   "ro": "dingdingcha",
+   "src": "llm"
+  },
+  "鴨子車": {
+   "ko": "오리차",
+   "ro": "oricha",
+   "src": "llm"
+  },
+  "嘟嘟車": {
+   "ko": "투크",
+   "ro": "tukeu",
+   "src": "llm"
+  },
+  "貢多拉": {
+   "ko": "곤돌라",
+   "ro": "gondolra",
+   "src": "mymemory"
+  }
+ },
+ "遊樂場設施": {
+  "遊樂場設施": {
+   "ko": "놀이터",
+   "ro": "noriteo",
+   "src": "llm"
+  },
+  "滑梯": {
+   "ko": "미끄럼틀",
+   "ro": "mikkeureomteul",
+   "src": "wiki"
+  },
+  "鞦韆": {
+   "ko": "그네",
+   "ro": "geune",
+   "src": "wiki"
+  },
+  "翹翹板": {
+   "ko": "스윙",
+   "ro": "seuwing",
+   "src": "llm"
+  },
+  "攀爬架": {
+   "ko": "정글짐",
+   "ro": "jeonggeuljim",
+   "src": "wiki"
+  },
+  "搖搖馬": {
+   "ko": "흔들마",
+   "ro": "heundeulma",
+   "src": "mymemory"
+  }
+ },
+ "遊樂園設施": {
+  "遊樂園設施": {
+   "ko": "놀이시설",
+   "ro": "norisiseol",
+   "src": "llm"
+  },
+  "雲霄飛車": {
+   "ko": "롤러코스터",
+   "ro": "rolreokoseuteo",
+   "src": "wiki"
+  },
+  "摩天輪": {
+   "ko": "대관람차",
+   "ro": "daegwanramcha",
+   "src": "wiki"
+  },
+  "旋轉木馬": {
+   "ko": "회전목마",
+   "ro": "hoejeonmokma",
+   "src": "wiki"
+  },
+  "海盜船": {
+   "ko": "해적선",
+   "ro": "haejeokseon",
+   "src": "mymemory"
+  },
+  "咖啡杯": {
+   "ko": "커피잔",
+   "ro": "keopijan",
+   "src": "wiki"
+  },
+  "碰碰車": {
+   "ko": "범퍼카",
+   "ro": "beompeoka",
+   "src": "wiki"
+  },
+  "輻射椅": {
+   "ko": "방사선의자",
+   "ro": "bangsaseonuija",
+   "src": "llm"
+  },
+  "大怒神": {
+   "ko": "분노의",
+   "ro": "bunnoui",
+   "src": "llm"
+  }
+ },
+ "居家空間": {
+  "居家空間": {
+   "ko": "거주공간",
+   "ro": "geojugonggan",
+   "src": "llm"
+  },
+  "客廳": {
+   "ko": "응접실",
+   "ro": "eungjeopsil",
+   "src": "wiki"
+  },
+  "廚房": {
+   "ko": "주방",
+   "ro": "jubang",
+   "src": "wiki"
+  },
+  "飯廳": {
+   "ko": "식당",
+   "ro": "sikdang",
+   "src": "wiki"
+  },
+  "浴室": {
+   "ko": "욕실",
+   "ro": "yoksil",
+   "src": "wiki"
+  },
+  "廁所": {
+   "ko": "화장실",
+   "ro": "hwajangsil",
+   "src": "wiki"
+  },
+  "臥室": {
+   "ko": "침실",
+   "ro": "chimsil",
+   "src": "wiki"
+  },
+  "書房": {
+   "ko": "서재",
+   "ro": "seojae",
+   "src": "wiki"
+  },
+  "花園": {
+   "ko": "정원",
+   "ro": "jeongwon",
+   "src": "wiki"
+  },
+  "院子": {
+   "ko": "마당",
+   "ro": "madang",
+   "src": "mymemory"
+  },
+  "陽台": {
+   "ko": "발코니",
+   "ro": "balkoni",
+   "src": "wiki"
+  },
+  "閣樓": {
+   "ko": "다락방",
+   "ro": "darakbang",
+   "src": "wiki"
+  },
+  "車庫": {
+   "ko": "차고",
+   "ro": "chago",
+   "src": "mymemory"
+  },
+  "玄關": {
+   "ko": "겐칸",
+   "ro": "genkan",
+   "src": "wiki"
+  }
+ },
+ "家具": {
+  "家具": {
+   "ko": "가구",
+   "ro": "gagu",
+   "src": "mymemory"
+  },
+  "門": {
+   "ko": "문",
+   "ro": "mun",
+   "src": "mymemory"
+  },
+  "窗戶": {
+   "ko": "창문",
+   "ro": "changmun",
+   "src": "mymemory"
+  },
+  "桌子": {
+   "ko": "탁자",
+   "ro": "takja",
+   "src": "mymemory"
+  },
+  "椅子": {
+   "ko": "의자",
+   "ro": "uija",
+   "src": "mymemory"
+  },
+  "書桌": {
+   "ko": "책상",
+   "ro": "chaeksang",
+   "src": "mymemory"
+  },
+  "抽屜": {
+   "ko": "서랍",
+   "ro": "seorap",
+   "src": "mymemory"
+  },
+  "床": {
+   "ko": "침대",
+   "ro": "chimdae",
+   "src": "mymemory"
+  },
+  "沙發": {
+   "ko": "소파",
+   "ro": "sopa",
+   "src": "mymemory"
+  },
+  "梳妝台": {
+   "ko": "화장대",
+   "ro": "hwajangdae",
+   "src": "llm"
+  },
+  "櫃子": {
+   "ko": "장",
+   "ro": "jang",
+   "src": "llm"
+  },
+  "衣櫃": {
+   "ko": "옷장",
+   "ro": "otjang",
+   "src": "mymemory"
+  },
+  "書櫃": {
+   "ko": "책장",
+   "ro": "chaekjang",
+   "src": "mymemory"
+  }
+ },
+ "電器": {
+  "電器": {
+   "ko": "가전",
+   "ro": "gajeon",
+   "src": "llm"
+  },
+  "電視機": {
+   "ko": "텔레비전",
+   "ro": "telrebijeon",
+   "src": "human"
+  },
+  "收音機": {
+   "ko": "라디오",
+   "ro": "radio",
+   "src": "mymemory"
+  },
+  "冰箱": {
+   "ko": "냉장고",
+   "ro": "naengjanggo",
+   "src": "mymemory"
+  },
+  "吹風機": {
+   "ko": "헤어드라이어",
+   "ro": "heeodeuraieo",
+   "src": "mymemory"
+  },
+  "電風扇": {
+   "ko": "선풍기",
+   "ro": "seonpunggi",
+   "src": "mymemory"
+  },
+  "洗衣機": {
+   "ko": "세탁기",
+   "ro": "setakgi",
+   "src": "mymemory"
+  },
+  "烘衣機": {
+   "ko": "건조기",
+   "ro": "geonjogi",
+   "src": "mymemory"
+  },
+  "冷氣機": {
+   "ko": "에어컨",
+   "ro": "eeokeon",
+   "src": "mymemory"
+  },
+  "暖氣機": {
+   "ko": "히터",
+   "ro": "hiteo",
+   "src": "mymemory"
+  },
+  "烤箱": {
+   "ko": "오븐",
+   "ro": "obeun",
+   "src": "mymemory"
+  },
+  "微波爐": {
+   "ko": "전자레인지",
+   "ro": "jeonjareinji",
+   "src": "mymemory"
+  },
+  "果汁機": {
+   "ko": "주스기",
+   "ro": "juseugi",
+   "src": "llm"
+  },
+  "手持攪拌機": {
+   "ko": "핸드블렌더",
+   "ro": "haendeubeulrendeo",
+   "src": "mymemory"
+  },
+  "電動打蛋器": {
+   "ko": "전기비터",
+   "ro": "jeongibiteo",
+   "src": "llm"
+  },
+  "烤麵包機": {
+   "ko": "토스터",
+   "ro": "toseuteo",
+   "src": "mymemory"
+  },
+  "電水壺": {
+   "ko": "전기주전자",
+   "ro": "jeongijujeonja",
+   "src": "mymemory"
+  },
+  "熱水瓶": {
+   "ko": "보온병",
+   "ro": "boonbyeong",
+   "src": "mymemory"
+  },
+  "調理機": {
+   "ko": "조리기",
+   "ro": "jorigi",
+   "src": "llm"
+  },
+  "電飯鍋": {
+   "ko": "밥솥",
+   "ro": "bapsot",
+   "src": "mymemory"
+  },
+  "咖啡機": {
+   "ko": "커피메이커",
+   "ro": "keopimeikeo",
+   "src": "mymemory"
+  },
+  "摩卡壺": {
+   "ko": "모카포트",
+   "ro": "mokapoteu",
+   "src": "llm"
+  },
+  "氣泡水機": {
+   "ko": "스파클링머신",
+   "ro": "seupakeulringmeosin",
+   "src": "llm"
+  },
+  "洗碗機": {
+   "ko": "식기세척기",
+   "ro": "sikgisecheokgi",
+   "src": "mymemory"
+  },
+  "氣炸鍋": {
+   "ko": "에어프라이어",
+   "ro": "eeopeuraieo",
+   "src": "mymemory"
+  },
+  "電動牙刷": {
+   "ko": "전동칫솔",
+   "ro": "jeondongchitsol",
+   "src": "mymemory"
+  },
+  "電動刮鬍刀": {
+   "ko": "전동면도기",
+   "ro": "jeondongmyeondogi",
+   "src": "llm"
+  },
+  "吸塵器": {
+   "ko": "진공청소기",
+   "ro": "jingongcheongsogi",
+   "src": "mymemory"
+  },
+  "熨斗": {
+   "ko": "다리미",
+   "ro": "darimi",
+   "src": "mymemory"
+  },
+  "加濕器": {
+   "ko": "가습기",
+   "ro": "gaseupgi",
+   "src": "mymemory"
+  },
+  "電腦": {
+   "ko": "컴푸터",
+   "ro": "keomputeo",
+   "src": "llm"
+  },
+  "碎紙機": {
+   "ko": "분쇄기",
+   "ro": "bunswaegi",
+   "src": "mymemory"
+  },
+  "掃地機器人": {
+   "ko": "로봇청소기",
+   "ro": "robotcheongsogi",
+   "src": "llm"
+  }
+ },
+ "電腦硬體": {
+  "電腦硬體": {
+   "ko": "하드웨어",
+   "ro": "hadeuweeo",
+   "src": "llm"
+  },
+  "螢幕": {
+   "ko": "디스플레이장치",
+   "ro": "diseupeulreijangchi",
+   "src": "wiki"
+  },
+  "主機": {
+   "ko": "컴퓨터",
+   "ro": "keompyuteo",
+   "src": "llm"
+  },
+  "鍵盤": {
+   "ko": "컴퓨터자판",
+   "ro": "keompyuteojapan",
+   "src": "wiki"
+  },
+  "滑鼠": {
+   "ko": "마우스",
+   "ro": "mauseu",
+   "src": "wiki"
+  },
+  "喇叭": {
+   "ko": "음향혼",
+   "ro": "eumhyanghon",
+   "src": "wiki"
+  },
+  "掃描器": {
+   "ko": "이미지스캐너",
+   "ro": "imijiseukaeneo",
+   "src": "wiki"
+  },
+  "照相機": {
+   "ko": "사진기",
+   "ro": "sajingi",
+   "src": "wiki"
+  },
+  "攝影機": {
+   "ko": "비디오카메라",
+   "ro": "bidiokamera",
+   "src": "wiki"
+  },
+  "麥克風": {
+   "ko": "마이크로폰",
+   "ro": "maikeuropon",
+   "src": "wiki"
+  },
+  "數位板": {
+   "ko": "디지털패드",
+   "ro": "dijiteolpaedeu",
+   "src": "llm"
+  },
+  "印表機": {
+   "ko": "프린터",
+   "ro": "peurinteo",
+   "src": "wiki"
+  },
+  "投影機": {
+   "ko": "프로젝터",
+   "ro": "peurojekteo",
+   "src": "wiki"
+  },
+  "耳機": {
+   "ko": "헤드폰",
+   "ro": "hedeupon",
+   "src": "wiki"
+  },
+  "硬碟": {
+   "ko": "하드디스크드라이브",
+   "ro": "hadeudiseukeudeuraibeu",
+   "src": "wiki"
+  },
+  "外接硬碟": {
+   "ko": "디스크인클로저",
+   "ro": "diseukeuinkeulrojeo",
+   "src": "wiki"
+  },
+  "光碟片": {
+   "ko": "광디스크",
+   "ro": "gwangdiseukeu",
+   "src": "wiki"
+  },
+  "隨身碟": {
+   "ko": "USB플래시드라이브",
+   "ro": "usbpeulraesideuraibeu",
+   "src": "wiki"
+  },
+  "記憶卡": {
+   "ko": "메모리카드",
+   "ro": "memorikadeu",
+   "src": "wiki"
+  }
+ },
+ "餐具": {
+  "餐具": {
+   "ko": "식기",
+   "ro": "sikgi",
+   "src": "wiki"
+  },
+  "湯匙": {
+   "ko": "탕츠",
+   "ro": "tangcheu",
+   "src": "wiki"
+  },
+  "叉子": {
+   "ko": "포크",
+   "ro": "pokeu",
+   "src": "mymemory"
+  },
+  "餐刀": {
+   "ko": "테이블나이프",
+   "ro": "teibeulnaipeu",
+   "src": "wiki"
+  },
+  "叉匙": {
+   "ko": "스포크",
+   "ro": "seupokeu",
+   "src": "wiki"
+  },
+  "筷子": {
+   "ko": "젓가락",
+   "ro": "jeotgarak",
+   "src": "wiki"
+  },
+  "碗": {
+   "ko": "볼",
+   "ro": "bol",
+   "src": "wiki"
+  },
+  "碗公": {
+   "ko": "볼",
+   "ro": "bol",
+   "src": "wiki"
+  },
+  "盤子": {
+   "ko": "접시",
+   "ro": "jeopsi",
+   "src": "wiki"
+  },
+  "杯子": {
+   "ko": "잔",
+   "ro": "jan",
+   "src": "wiki"
+  },
+  "玻璃杯": {
+   "ko": "유리잔",
+   "ro": "yurijan",
+   "src": "wiki"
+  },
+  "馬克杯": {
+   "ko": "머그잔",
+   "ro": "meogeujan",
+   "src": "wiki"
+  }
+ },
+ "文具": {
+  "文具": {
+   "ko": "문방구",
+   "ro": "munbanggu",
+   "src": "wiki"
+  },
+  "鉛筆": {
+   "ko": "연필",
+   "ro": "yeonpil",
+   "src": "wiki"
+  },
+  "橡皮擦": {
+   "ko": "지우개",
+   "ro": "jiugae",
+   "src": "wiki"
+  },
+  "尺": {
+   "ko": "자",
+   "ro": "ja",
+   "src": "wiki"
+  },
+  "鉛筆盒": {
+   "ko": "필통",
+   "ro": "piltong",
+   "src": "wiki"
+  },
+  "原子筆": {
+   "ko": "볼펜",
+   "ro": "bolpen",
+   "src": "wiki"
+  },
+  "鋼筆": {
+   "ko": "만년필",
+   "ro": "mannyeonpil",
+   "src": "wiki"
+  },
+  "彩色筆": {
+   "ko": "마커펜",
+   "ro": "makeopen",
+   "src": "wiki"
+  },
+  "蠟筆": {
+   "ko": "크레용",
+   "ro": "keureyong",
+   "src": "wiki"
+  },
+  "毛筆": {
+   "ko": "붓",
+   "ro": "but",
+   "src": "wiki"
+  },
+  "水彩筆": {
+   "ko": "수채화",
+   "ro": "suchaehwa",
+   "src": "llm"
+  },
+  "剪刀": {
+   "ko": "가위",
+   "ro": "gawi",
+   "src": "wiki"
+  },
+  "膠水": {
+   "ko": "접착제",
+   "ro": "jeopchakje",
+   "src": "wiki"
+  },
+  "口紅膠": {
+   "ko": "고체풀",
+   "ro": "gochepul",
+   "src": "wiki"
+  },
+  "膠帶": {
+   "ko": "접착테이프",
+   "ro": "jeopchakteipeu",
+   "src": "wiki"
+  },
+  "立可白": {
+   "ko": "리코백",
+   "ro": "rikobaek",
+   "src": "llm"
+  },
+  "修正帶": {
+   "ko": "수정테이프",
+   "ro": "sujeongteipeu",
+   "src": "llm"
+  },
+  "書": {
+   "ko": "책",
+   "ro": "chaek",
+   "src": "wiki"
+  },
+  "筆記本": {
+   "ko": "공책",
+   "ro": "gongchaek",
+   "src": "wiki"
+  },
+  "字典": {
+   "ko": "한자사전",
+   "ro": "hanjasajeon",
+   "src": "wiki"
+  },
+  "墊板": {
+   "ko": "패드",
+   "ro": "paedeu",
+   "src": "llm"
+  },
+  "紙": {
+   "ko": "종이",
+   "ro": "jongi",
+   "src": "wiki"
+  },
+  "圓規": {
+   "ko": "컴퍼스",
+   "ro": "keompeoseu",
+   "src": "wiki"
+  },
+  "三角板": {
+   "ko": "삼각자",
+   "ro": "samgakja",
+   "src": "wiki"
+  },
+  "量角器": {
+   "ko": "각도기",
+   "ro": "gakdogi",
+   "src": "wiki"
+  },
+  "削鉛筆機": {
+   "ko": "연필깎이",
+   "ro": "yeonpilkkakki",
+   "src": "mymemory"
+  },
+  "計算機": {
+   "ko": "컴퓨터",
+   "ro": "keompyuteo",
+   "src": "wiki"
+  }
+ },
+ "工具": {
+  "工具": {
+   "ko": "도구",
+   "ro": "dogu",
+   "src": "wiki"
+  },
+  "鐵鎚": {
+   "ko": "망치",
+   "ro": "mangchi",
+   "src": "mymemory"
+  },
+  "木槌": {
+   "ko": "나무망치",
+   "ro": "namumangchi",
+   "src": "mymemory"
+  },
+  "螺絲起子": {
+   "ko": "스크루드라이버",
+   "ro": "seukeurudeuraibeo",
+   "src": "wiki"
+  },
+  "扳手": {
+   "ko": "스패너",
+   "ro": "seupaeneo",
+   "src": "wiki"
+  },
+  "活動扳手": {
+   "ko": "어저스터블스패너",
+   "ro": "eojeoseuteobeulseupaeneo",
+   "src": "wiki"
+  },
+  "鋸子": {
+   "ko": "톱",
+   "ro": "top",
+   "src": "wiki"
+  },
+  "鉗子": {
+   "ko": "플라이어",
+   "ro": "peulraieo",
+   "src": "wiki"
+  },
+  "水平儀": {
+   "ko": "수준기",
+   "ro": "sujungi",
+   "src": "wiki"
+  },
+  "鐵撬": {
+   "ko": "쇠지렛대",
+   "ro": "soejiretdae",
+   "src": "wiki"
+  },
+  "電鑽": {
+   "ko": "전동드릴",
+   "ro": "jeondongdeuril",
+   "src": "mymemory"
+  },
+  "電鋸": {
+   "ko": "사슬톱",
+   "ro": "saseultop",
+   "src": "wiki"
+  }
+ },
+ "零件": {
+  "零件": {
+   "ko": "부품",
+   "ro": "bupum",
+   "src": "mymemory"
+  },
+  "釘子": {
+   "ko": "못",
+   "ro": "mot",
+   "src": "llm"
+  },
+  "螺絲": {
+   "ko": "나사",
+   "ro": "nasa",
+   "src": "mymemory"
+  },
+  "螺栓": {
+   "ko": "볼트",
+   "ro": "bolteu",
+   "src": "mymemory"
+  },
+  "墊圈": {
+   "ko": "링",
+   "ro": "ring",
+   "src": "llm"
+  },
+  "螺帽": {
+   "ko": "머리",
+   "ro": "meori",
+   "src": "llm"
+  },
+  "彈簧": {
+   "ko": "스프링",
+   "ro": "seupeuring",
+   "src": "llm"
+  },
+  "輪": {
+   "ko": "바퀴",
+   "ro": "bakwi",
+   "src": "llm"
+  },
+  "軸": {
+   "ko": "축",
+   "ro": "chuk",
+   "src": "mymemory"
+  },
+  "滑輪": {
+   "ko": "풀리",
+   "ro": "pulri",
+   "src": "mymemory"
+  },
+  "齒輪": {
+   "ko": "기어",
+   "ro": "gieo",
+   "src": "mymemory"
+  },
+  "培林": {
+   "ko": "베어링",
+   "ro": "beeoring",
+   "src": "llm"
+  },
+  "門把": {
+   "ko": "문손잡이",
+   "ro": "munsonjabi",
+   "src": "mymemory"
+  },
+  "方向盤": {
+   "ko": "스티어링",
+   "ro": "seutieoring",
+   "src": "llm"
+  },
+  "插頭": {
+   "ko": "플러그",
+   "ro": "peulreogeu",
+   "src": "mymemory"
+  },
+  "插座": {
+   "ko": "소켓",
+   "ro": "soket",
+   "src": "mymemory"
+  },
+  "按鈕": {
+   "ko": "버튼",
+   "ro": "beoteun",
+   "src": "mymemory"
+  },
+  "開關": {
+   "ko": "스위치",
+   "ro": "seuwichi",
+   "src": "llm"
+  },
+  "電線": {
+   "ko": "전선",
+   "ro": "jeonseon",
+   "src": "llm"
+  },
+  "電阻": {
+   "ko": "저항",
+   "ro": "jeohang",
+   "src": "mymemory"
+  }
+ },
+ "實驗器材": {
+  "實驗器材": {
+   "ko": "실험장비",
+   "ro": "silheomjangbi",
+   "src": "mymemory"
+  },
+  "試管": {
+   "ko": "시험관",
+   "ro": "siheomgwan",
+   "src": "wiki"
+  },
+  "燒杯": {
+   "ko": "비커",
+   "ro": "bikeo",
+   "src": "llm"
+  },
+  "燒瓶": {
+   "ko": "플라스크",
+   "ro": "peulraseukeu",
+   "src": "mymemory"
+  },
+  "錐形瓶": {
+   "ko": "삼각플라스크",
+   "ro": "samgakpeulraseukeu",
+   "src": "wiki"
+  },
+  "量筒": {
+   "ko": "눈금실린더",
+   "ro": "nungeumsilrindeo",
+   "src": "wiki"
+  },
+  "漏斗": {
+   "ko": "깔때기",
+   "ro": "kkalttaegi",
+   "src": "wiki"
+  },
+  "滴管": {
+   "ko": "점안기",
+   "ro": "jeomangi",
+   "src": "wiki"
+  },
+  "酒精燈": {
+   "ko": "알코올램프",
+   "ro": "alkoolraempeu",
+   "src": "wiki"
+  },
+  "磁鐵": {
+   "ko": "자석",
+   "ro": "jaseok",
+   "src": "wiki"
+  }
+ },
+ "服飾": {
+  "服飾": {
+   "ko": "의류",
+   "ro": "uiryu",
+   "src": "mymemory"
+  },
+  "T恤": {
+   "ko": "티셔츠",
+   "ro": "tisyeocheu",
+   "src": "wiki"
+  },
+  "襯衫": {
+   "ko": "셔츠",
+   "ro": "syeocheu",
+   "src": "wiki"
+  },
+  "外套": {
+   "ko": "겉옷",
+   "ro": "geotot",
+   "src": "wiki"
+  },
+  "雨衣": {
+   "ko": "비옷",
+   "ro": "biot",
+   "src": "wiki"
+  },
+  "背心": {
+   "ko": "민소매셔츠",
+   "ro": "minsomaesyeocheu",
+   "src": "wiki"
+  },
+  "長褲": {
+   "ko": "장바지",
+   "ro": "jangbaji",
+   "src": "llm"
+  },
+  "短褲": {
+   "ko": "반바지",
+   "ro": "banbaji",
+   "src": "wiki"
+  },
+  "洋裝": {
+   "ko": "드레스",
+   "ro": "deureseu",
+   "src": "wiki"
+  },
+  "裙子": {
+   "ko": "치마",
+   "ro": "chima",
+   "src": "wiki"
+  },
+  "手套": {
+   "ko": "장갑",
+   "ro": "janggap",
+   "src": "wiki"
+  },
+  "襪子": {
+   "ko": "양말",
+   "ro": "yangmal",
+   "src": "mymemory"
+  },
+  "鞋子": {
+   "ko": "신발",
+   "ro": "sinbal",
+   "src": "wiki"
+  },
+  "球鞋": {
+   "ko": "스니커즈",
+   "ro": "seunikeojeu",
+   "src": "wiki"
+  },
+  "靴子": {
+   "ko": "부츠",
+   "ro": "bucheu",
+   "src": "wiki"
+  },
+  "夾腳拖": {
+   "ko": "플립플롭스",
+   "ro": "peulrippeulropseu",
+   "src": "wiki"
+  },
+  "拖鞋": {
+   "ko": "슬리퍼",
+   "ro": "seulripeo",
+   "src": "wiki"
+  },
+  "高跟鞋": {
+   "ko": "하이힐",
+   "ro": "haihil",
+   "src": "wiki"
+  },
+  "眼鏡": {
+   "ko": "안경",
+   "ro": "angyeong",
+   "src": "wiki"
+  },
+  "墨鏡": {
+   "ko": "선글라스",
+   "ro": "seongeulraseu",
+   "src": "mymemory"
+  },
+  "帽子": {
+   "ko": "모자",
+   "ro": "moja",
+   "src": "wiki"
+  },
+  "棒球帽": {
+   "ko": "야구모자",
+   "ro": "yagumoja",
+   "src": "mymemory"
+  },
+  "領帶": {
+   "ko": "넥타이",
+   "ro": "nektai",
+   "src": "wiki"
+  },
+  "領結": {
+   "ko": "나비넥타이",
+   "ro": "nabinektai",
+   "src": "wiki"
+  },
+  "圍巾": {
+   "ko": "스카프",
+   "ro": "seukapeu",
+   "src": "wiki"
+  },
+  "內褲": {
+   "ko": "속옷",
+   "ro": "sogot",
+   "src": "wiki"
+  },
+  "胸罩": {
+   "ko": "브래지어",
+   "ro": "beuraejieo",
+   "src": "wiki"
+  },
+  "泳衣": {
+   "ko": "수영복",
+   "ro": "suyeongbok",
+   "src": "wiki"
+  },
+  "比基尼": {
+   "ko": "비키니",
+   "ro": "bikini",
+   "src": "wiki"
+  }
+ },
+ "包裝": {
+  "包裝": {
+   "ko": "포장",
+   "ro": "pojang",
+   "src": "wiki"
+  },
+  "袋子": {
+   "ko": "가방",
+   "ro": "gabang",
+   "src": "wiki"
+  },
+  "盒子": {
+   "ko": "상자",
+   "ro": "sangja",
+   "src": "wiki"
+  },
+  "寶特瓶": {
+   "ko": "페트병",
+   "ro": "peteubyeong",
+   "src": "wiki"
+  },
+  "新鮮屋": {
+   "ko": "신선한",
+   "ro": "sinseonhan",
+   "src": "llm"
+  },
+  "鋁箔包": {
+   "ko": "호일백",
+   "ro": "hoilbaek",
+   "src": "mymemory"
+  },
+  "捲": {
+   "ko": "롤",
+   "ro": "rol",
+   "src": "mymemory"
+  },
+  "廣口瓶": {
+   "ko": "넓은",
+   "ro": "neolbeun",
+   "src": "llm"
+  },
+  "易開罐": {
+   "ko": "원터치캔",
+   "ro": "wonteochikaen",
+   "src": "wiki"
+  },
+  "罐頭": {
+   "ko": "깡통",
+   "ro": "kkangtong",
+   "src": "wiki"
+  },
+  "噴霧罐": {
+   "ko": "스프레이캔",
+   "ro": "seupeureikaen",
+   "src": "mymemory"
+  },
+  "軟管": {
+   "ko": "호스",
+   "ro": "hoseu",
+   "src": "wiki"
+  }
+ },
+ "植物": {
+  "植物": {
+   "ko": "식물",
+   "ro": "sikmul",
+   "src": "wiki"
+  },
+  "仙人掌": {
+   "ko": "선인장",
+   "ro": "seoninjang",
+   "src": "wiki"
+  },
+  "向日葵": {
+   "ko": "해바라기",
+   "ro": "haebaragi",
+   "src": "wiki"
+  },
+  "含羞草": {
+   "ko": "미모사",
+   "ro": "mimosa",
+   "src": "wiki"
+  },
+  "捕蠅草": {
+   "ko": "파리지옥",
+   "ro": "parijiok",
+   "src": "wiki"
+  },
+  "櫻": {
+   "ko": "사쿠라",
+   "ro": "sakura",
+   "src": "mymemory"
+  },
+  "竹子": {
+   "ko": "대나무",
+   "ro": "daenamu",
+   "src": "human"
+  },
+  "玫瑰": {
+   "ko": "해당화",
+   "ro": "haedanghwa",
+   "src": "wiki"
+  },
+  "蓮": {
+   "ko": "연꽃",
+   "ro": "yeonkkot",
+   "src": "wiki"
+  }
+ },
+ "動物": {
+  "動物": {
+   "ko": "동물",
+   "ro": "dongmul",
+   "src": "mymemory"
+  },
+  "狗": {
+   "ko": "개",
+   "ro": "gae",
+   "src": "mymemory"
+  },
+  "貓咪": {
+   "ko": "고양이",
+   "ro": "goyangi",
+   "src": "mymemory"
+  },
+  "老鼠": {
+   "ko": "생쥐",
+   "ro": "saengjwi",
+   "src": "mymemory"
+  },
+  "猴子": {
+   "ko": "원숭이",
+   "ro": "wonsungi",
+   "src": "mymemory"
+  },
+  "兔子": {
+   "ko": "토끼",
+   "ro": "tokki",
+   "src": "mymemory"
+  },
+  "松鼠": {
+   "ko": "다람쥐",
+   "ro": "daramjwi",
+   "src": "mymemory"
+  },
+  "刺蝟": {
+   "ko": "가시고양이",
+   "ro": "gasigoyangi",
+   "src": "llm"
+  },
+  "豪豬": {
+   "ko": "고슴도치",
+   "ro": "goseumdochi",
+   "src": "mymemory"
+  },
+  "樹懶": {
+   "ko": "나무늘보",
+   "ro": "namuneulbo",
+   "src": "mymemory"
+  },
+  "蝙蝠": {
+   "ko": "박쥐",
+   "ro": "bakjwi",
+   "src": "mymemory"
+  },
+  "豬": {
+   "ko": "돼지",
+   "ro": "dwaeji",
+   "src": "human"
+  },
+  "乳牛": {
+   "ko": "젖소",
+   "ro": "jeotso",
+   "src": "mymemory"
+  },
+  "綿羊": {
+   "ko": "양",
+   "ro": "yang",
+   "src": "mymemory"
+  },
+  "山羊": {
+   "ko": "양",
+   "ro": "yang",
+   "src": "llm"
+  },
+  "馬": {
+   "ko": "말",
+   "ro": "mal",
+   "src": "mymemory"
+  },
+  "驢子": {
+   "ko": "당나귀",
+   "ro": "dangnagwi",
+   "src": "mymemory"
+  },
+  "騾子": {
+   "ko": "노새",
+   "ro": "nosae",
+   "src": "mymemory"
+  },
+  "貓熊": {
+   "ko": "판다",
+   "ro": "panda",
+   "src": "mymemory"
+  },
+  "無尾熊": {
+   "ko": "코알라",
+   "ro": "koalra",
+   "src": "mymemory"
+  },
+  "袋鼠": {
+   "ko": "캥거루",
+   "ro": "kaenggeoru",
+   "src": "mymemory"
+  },
+  "大象": {
+   "ko": "코끼리",
+   "ro": "kokkiri",
+   "src": "mymemory"
+  },
+  "長頸鹿": {
+   "ko": "기린",
+   "ro": "girin",
+   "src": "mymemory"
+  },
+  "河馬": {
+   "ko": "하마",
+   "ro": "hama",
+   "src": "mymemory"
+  },
+  "犀牛": {
+   "ko": "코끼리",
+   "ro": "kokkiri",
+   "src": "llm"
+  },
+  "獅子": {
+   "ko": "사자",
+   "ro": "saja",
+   "src": "mymemory"
+  },
+  "老虎": {
+   "ko": "호랑이",
+   "ro": "horangi",
+   "src": "mymemory"
+  },
+  "豹": {
+   "ko": "표범",
+   "ro": "pyobeom",
+   "src": "mymemory"
+  },
+  "狐獴": {
+   "ko": "여우치",
+   "ro": "yeouchi",
+   "src": "mymemory"
+  },
+  "水豚": {
+   "ko": "수",
+   "ro": "su",
+   "src": "llm"
+  },
+  "駱駝": {
+   "ko": "낙타",
+   "ro": "nakta",
+   "src": "mymemory"
+  },
+  "海豹": {
+   "ko": "시",
+   "ro": "si",
+   "src": "llm"
+  },
+  "海獅": {
+   "ko": "해사자",
+   "ro": "haesaja",
+   "src": "llm"
+  },
+  "海象": {
+   "ko": "해바라기",
+   "ro": "haebaragi",
+   "src": "llm"
+  },
+  "海豚": {
+   "ko": "돌고래",
+   "ro": "dolgorae",
+   "src": "mymemory"
+  },
+  "鯨魚": {
+   "ko": "고래",
+   "ro": "gorae",
+   "src": "mymemory"
+  },
+  "虎鯨": {
+   "ko": "오르카",
+   "ro": "oreuka",
+   "src": "llm"
+  },
+  "白鯨": {
+   "ko": "벨루가",
+   "ro": "belruga",
+   "src": "mymemory"
+  }
+ },
+ "鳥類": {
+  "鳥類": {
+   "ko": "새",
+   "ro": "sae",
+   "src": "mymemory"
+  },
+  "雞": {
+   "ko": "닭",
+   "ro": "dak",
+   "src": "mymemory"
+  },
+  "鴨子": {
+   "ko": "오리",
+   "ro": "ori",
+   "src": "mymemory"
+  },
+  "鵝": {
+   "ko": "거위",
+   "ro": "geowi",
+   "src": "mymemory"
+  },
+  "天鵝": {
+   "ko": "백조",
+   "ro": "baekjo",
+   "src": "mymemory"
+  },
+  "鴛鴦": {
+   "ko": "원앙",
+   "ro": "wonang",
+   "src": "human"
+  },
+  "鴿子": {
+   "ko": "비둘기",
+   "ro": "bidulgi",
+   "src": "mymemory"
+  },
+  "麻雀": {
+   "ko": "마귀",
+   "ro": "magwi",
+   "src": "llm"
+  },
+  "燕子": {
+   "ko": "제비",
+   "ro": "jebi",
+   "src": "mymemory"
+  },
+  "烏鴉": {
+   "ko": "까마귀",
+   "ro": "kkamagwi",
+   "src": "mymemory"
+  },
+  "海鷗": {
+   "ko": "갈매기",
+   "ro": "galmaegi",
+   "src": "mymemory"
+  },
+  "信天翁": {
+   "ko": "알바트로스",
+   "ro": "albateuroseu",
+   "src": "mymemory"
+  },
+  "翠鳥": {
+   "ko": "청개구리",
+   "ro": "cheonggaeguri",
+   "src": "llm"
+  },
+  "白鷺鷥": {
+   "ko": "백로",
+   "ro": "baekro",
+   "src": "human"
+  },
+  "夜鷺": {
+   "ko": "야행용",
+   "ro": "yahaengyong",
+   "src": "llm"
+  },
+  "蒼鷺": {
+   "ko": "헤론",
+   "ro": "heron",
+   "src": "mymemory"
+  },
+  "綠繡眼": {
+   "ko": "자수눈",
+   "ro": "jasunun",
+   "src": "llm"
+  },
+  "蜂鳥": {
+   "ko": "벌새",
+   "ro": "beolsae",
+   "src": "mymemory"
+  },
+  "孔雀": {
+   "ko": "공작새",
+   "ro": "gongjaksae",
+   "src": "mymemory"
+  },
+  "企鵝": {
+   "ko": "펭귄",
+   "ro": "penggwin",
+   "src": "mymemory"
+  },
+  "巨嘴鳥": {
+   "ko": "대머리새",
+   "ro": "daemeorisae",
+   "src": "llm"
+  },
+  "貓頭鷹": {
+   "ko": "올빼미",
+   "ro": "olppaemi",
+   "src": "mymemory"
+  },
+  "鸚鵡": {
+   "ko": "앵무새",
+   "ro": "aengmusae",
+   "src": "mymemory"
+  },
+  "啄木鳥": {
+   "ko": "딱따구리",
+   "ro": "ttakttaguri",
+   "src": "mymemory"
+  },
+  "紅鶴": {
+   "ko": "레드크레인",
+   "ro": "redeukeurein",
+   "src": "mymemory"
+  },
+  "知更鳥": {
+   "ko": "지빠귀",
+   "ro": "jippagwi",
+   "src": "llm"
+  },
+  "老鷹": {
+   "ko": "독수리",
+   "ro": "doksuri",
+   "src": "mymemory"
+  },
+  "奇異鳥": {
+   "ko": "키위",
+   "ro": "kiwi",
+   "src": "mymemory"
+  },
+  "走鵑": {
+   "ko": "시작",
+   "ro": "sijak",
+   "src": "llm"
+  },
+  "火雞": {
+   "ko": "터키",
+   "ro": "teoki",
+   "src": "mymemory"
+  },
+  "鴕鳥": {
+   "ko": "타조",
+   "ro": "tajo",
+   "src": "mymemory"
+  },
+  "鴯鶓": {
+   "ko": "에뮤",
+   "ro": "emyu",
+   "src": "human"
+  }
+ },
+ "爬蟲類": {
+  "爬蟲類": {
+   "ko": "파충류",
+   "ro": "pachungryu",
+   "src": "wiki"
+  },
+  "蜥蜴": {
+   "ko": "도마뱀아목",
+   "ro": "domabaemamok",
+   "src": "wiki"
+  },
+  "壁虎": {
+   "ko": "도마뱀붙이과",
+   "ro": "domabaembutigwa",
+   "src": "wiki"
+  },
+  "變色龍": {
+   "ko": "카멜레온",
+   "ro": "kamelreon",
+   "src": "wiki"
+  },
+  "蛇": {
+   "ko": "뱀",
+   "ro": "baem",
+   "src": "wiki"
+  },
+  "鱷魚": {
+   "ko": "악어",
+   "ro": "ageo",
+   "src": "wiki"
+  },
+  "烏龜": {
+   "ko": "거북",
+   "ro": "geobuk",
+   "src": "wiki"
+  }
+ },
+ "魚類": {
+  "魚類": {
+   "ko": "물고기",
+   "ro": "mulgogi",
+   "src": "wiki"
+  },
+  "金魚": {
+   "ko": "금붕어",
+   "ro": "geumbungeo",
+   "src": "mymemory"
+  },
+  "小丑魚": {
+   "ko": "흰동가리",
+   "ro": "huindonggari",
+   "src": "human"
+  },
+  "燈籠魚": {
+   "ko": "등등어",
+   "ro": "deungdeungeo",
+   "src": "llm"
+  },
+  "海馬": {
+   "ko": "해마",
+   "ro": "haema",
+   "src": "wiki"
+  },
+  "鯊魚": {
+   "ko": "상어",
+   "ro": "sangeo",
+   "src": "wiki"
+  },
+  "魟魚": {
+   "ko": "색가오리과",
+   "ro": "saekgaorigwa",
+   "src": "wiki"
+  },
+  "河魨": {
+   "ko": "복어",
+   "ro": "bogeo",
+   "src": "wiki"
+  },
+  "食人魚": {
+   "ko": "피라냐",
+   "ro": "piranya",
+   "src": "mymemory"
+  },
+  "鮭魚": {
+   "ko": "연어",
+   "ro": "yeoneo",
+   "src": "mymemory"
+  },
+  "鮪魚": {
+   "ko": "다랑어",
+   "ro": "darangeo",
+   "src": "wiki"
+  },
+  "鰻魚": {
+   "ko": "장어",
+   "ro": "jangeo",
+   "src": "wiki"
+  },
+  "沙丁魚": {
+   "ko": "정어리",
+   "ro": "jeongeori",
+   "src": "wiki"
+  },
+  "鱈魚": {
+   "ko": "대구류",
+   "ro": "daeguryu",
+   "src": "wiki"
+  },
+  "鯉魚": {
+   "ko": "잉어",
+   "ro": "ingeo",
+   "src": "wiki"
+  },
+  "鯛魚": {
+   "ko": "참돔",
+   "ro": "chamdom",
+   "src": "wiki"
+  },
+  "飛魚": {
+   "ko": "날치과",
+   "ro": "nalchigwa",
+   "src": "wiki"
+  },
+  "鬼頭刀": {
+   "ko": "만새기",
+   "ro": "mansaegi",
+   "src": "human"
+  },
+  "石狗公": {
+   "ko": "쏨뱅이",
+   "ro": "ssombaengi",
+   "src": "wiki"
+  },
+  "獅子魚": {
+   "ko": "사자고기",
+   "ro": "sajagogi",
+   "src": "llm"
+  }
+ },
+ "昆蟲": {
+  "昆蟲": {
+   "ko": "곤충",
+   "ro": "gonchung",
+   "src": "wiki"
+  },
+  "螞蟻": {
+   "ko": "개미",
+   "ro": "gaemi",
+   "src": "wiki"
+  },
+  "毛毛蟲": {
+   "ko": "애벌레",
+   "ro": "aebeolre",
+   "src": "wiki"
+  },
+  "蝴蝶": {
+   "ko": "나비",
+   "ro": "nabi",
+   "src": "wiki"
+  },
+  "蜜蜂": {
+   "ko": "꿀벌",
+   "ro": "kkulbeol",
+   "src": "wiki"
+  },
+  "蜻蜓": {
+   "ko": "잠자리하목",
+   "ro": "jamjarihamok",
+   "src": "wiki"
+  },
+  "螢火蟲": {
+   "ko": "반딧불이과",
+   "ro": "banditburigwa",
+   "src": "wiki"
+  },
+  "瓢蟲": {
+   "ko": "무당벌레과",
+   "ro": "mudangbeolregwa",
+   "src": "wiki"
+  },
+  "螳螂": {
+   "ko": "사마귀목",
+   "ro": "samagwimok",
+   "src": "wiki"
+  },
+  "獨角仙": {
+   "ko": "장수풍뎅이",
+   "ro": "jangsupungdengi",
+   "src": "wiki"
+  },
+  "鍬形蟲": {
+   "ko": "사슴벌레과",
+   "ro": "saseumbeolregwa",
+   "src": "wiki"
+  },
+  "金龜子": {
+   "ko": "황금거북이",
+   "ro": "hwanggeumgeobugi",
+   "src": "llm"
+  },
+  "孑孓": {
+   "ko": "장구벌레",
+   "ro": "janggubeolre",
+   "src": "wiki"
+  },
+  "蚊子": {
+   "ko": "모기",
+   "ro": "mogi",
+   "src": "wiki"
+  },
+  "蒼蠅": {
+   "ko": "파리",
+   "ro": "pari",
+   "src": "wiki"
+  },
+  "蟑螂": {
+   "ko": "바퀴벌레",
+   "ro": "bakwibeolre",
+   "src": "wiki"
+  },
+  "葉脩": {
+   "ko": "예수",
+   "ro": "yesu",
+   "src": "llm"
+  },
+  "竹節蟲": {
+   "ko": "대벌레목",
+   "ro": "daebeolremok",
+   "src": "wiki"
+  },
+  "蠶寶寶": {
+   "ko": "누에아기",
+   "ro": "nueagi",
+   "src": "mymemory"
+  },
+  "飛蛾": {
+   "ko": "나방",
+   "ro": "nabang",
+   "src": "mymemory"
+  },
+  "糞金龜": {
+   "ko": "황금거북이",
+   "ro": "hwanggeumgeobugi",
+   "src": "llm"
+  },
+  "天牛": {
+   "ko": "하늘소",
+   "ro": "haneulso",
+   "src": "wiki"
+  },
+  "椿象": {
+   "ko": "노린재아목",
+   "ro": "norinjaeamok",
+   "src": "wiki"
+  },
+  "蟻獅": {
+   "ko": "명주잠자리과",
+   "ro": "myeongjujamjarigwa",
+   "src": "wiki"
+  },
+  "蟬": {
+   "ko": "까르르거림",
+   "ro": "kkareureugeorim",
+   "src": "llm"
+  }
+ },
+ "五官": {
+  "五官": {
+   "ko": "오장",
+   "ro": "ojang",
+   "src": "llm"
+  },
+  "眼睛": {
+   "ko": "눈",
+   "ro": "nun",
+   "src": "wiki"
+  },
+  "鼻子": {
+   "ko": "코",
+   "ro": "ko",
+   "src": "wiki"
+  },
+  "嘴巴": {
+   "ko": "입",
+   "ro": "ip",
+   "src": "wiki"
+  },
+  "耳朵": {
+   "ko": "귀",
+   "ro": "gwi",
+   "src": "wiki"
+  }
+ },
+ "體內器官": {
+  "體內器官": {
+   "ko": "내부기관",
+   "ro": "naebugigwan",
+   "src": "mymemory"
+  },
+  "大腦": {
+   "ko": "뇌",
+   "ro": "noe",
+   "src": "mymemory"
+  },
+  "胃": {
+   "ko": "위",
+   "ro": "wi",
+   "src": "mymemory"
+  },
+  "小腸": {
+   "ko": "소장",
+   "ro": "sojang",
+   "src": "mymemory"
+  },
+  "大腸": {
+   "ko": "대장",
+   "ro": "daejang",
+   "src": "mymemory"
+  },
+  "胰臟": {
+   "ko": "쑤장",
+   "ro": "ssujang",
+   "src": "llm"
+  },
+  "肝臟": {
+   "ko": "간",
+   "ro": "gan",
+   "src": "mymemory"
+  },
+  "心臟": {
+   "ko": "심장",
+   "ro": "simjang",
+   "src": "mymemory"
+  },
+  "肺臟": {
+   "ko": "폐",
+   "ro": "pye",
+   "src": "mymemory"
+  },
+  "腎臟": {
+   "ko": "신장",
+   "ro": "sinjang",
+   "src": "mymemory"
+  },
+  "膀胱": {
+   "ko": "방광",
+   "ro": "banggwang",
+   "src": "mymemory"
+  }
+ },
+ "恐龍": {
+  "恐龍": {
+   "ko": "공룡",
+   "ro": "gongryong",
+   "src": "mymemory"
+  },
+  "迷惑龍": {
+   "ko": "혼란룡",
+   "ro": "honranryong",
+   "src": "llm"
+  },
+  "腕龍": {
+   "ko": "브라키오사우루스",
+   "ro": "beurakiosauruseu",
+   "src": "mymemory"
+  },
+  "三角龍": {
+   "ko": "트리케라톱스",
+   "ro": "teurikeratopseu",
+   "src": "mymemory"
+  },
+  "劍龍": {
+   "ko": "스테고사우루스",
+   "ro": "seutegosauruseu",
+   "src": "llm"
+  },
+  "副龍節龍": {
+   "ko": "파라사우로플라스",
+   "ro": "parasauropeulraseu",
+   "src": "llm"
+  },
+  "腫頭龍": {
+   "ko": "코리토사우루스",
+   "ro": "koritosauruseu",
+   "src": "llm"
+  },
+  "甲龍": {
+   "ko": "카프라이오사우루스",
+   "ro": "kapeuraiosauruseu",
+   "src": "llm"
+  },
+  "竊蛋龍": {
+   "ko": "오비랍토로사우루스",
+   "ro": "obiraptorosauruseu",
+   "src": "mymemory"
+  },
+  "似鳥龍": {
+   "ko": "트리케라톱스",
+   "ro": "teurikeratopseu",
+   "src": "llm"
+  },
+  "似雞龍": {
+   "ko": "알로사우루스",
+   "ro": "alrosauruseu",
+   "src": "llm"
+  },
+  "迅猛龍": {
+   "ko": "벨로키랍토르",
+   "ro": "belrokiraptoreu",
+   "src": "mymemory"
+  },
+  "恐爪龍": {
+   "ko": "드레드클로스",
+   "ro": "deuredeukeulroseu",
+   "src": "llm"
+  },
+  "細顎龍": {
+   "ko": "케노사우루스",
+   "ro": "kenosauruseu",
+   "src": "llm"
+  },
+  "腔骨龍": {
+   "ko": "코리아코사우루스",
+   "ro": "koriakosauruseu",
+   "src": "llm"
+  },
+  "異特龍": {
+   "ko": "알로사우루스",
+   "ro": "alrosauruseu",
+   "src": "mymemory"
+  },
+  "暴龍": {
+   "ko": "레코드",
+   "ro": "rekodeu",
+   "src": "llm"
+  }
+ },
+ "星球": {
+  "星球": {
+   "ko": "천체",
+   "ro": "cheonche",
+   "src": "wiki"
+  },
+  "太陽": {
+   "ko": "태양",
+   "ro": "taeyang",
+   "src": "wiki"
+  },
+  "月亮": {
+   "ko": "플레이어",
+   "ro": "peulreieo",
+   "src": "llm"
+  },
+  "水星": {
+   "ko": "수성",
+   "ro": "suseong",
+   "src": "wiki"
+  },
+  "金星": {
+   "ko": "금성",
+   "ro": "geumseong",
+   "src": "wiki"
+  },
+  "地球": {
+   "ko": "지구",
+   "ro": "jigu",
+   "src": "wiki"
+  },
+  "火星": {
+   "ko": "화성",
+   "ro": "hwaseong",
+   "src": "wiki"
+  },
+  "木星": {
+   "ko": "목성",
+   "ro": "mokseong",
+   "src": "wiki"
+  },
+  "土星": {
+   "ko": "토성",
+   "ro": "toseong",
+   "src": "wiki"
+  },
+  "天王星": {
+   "ko": "천왕성",
+   "ro": "cheonwangseong",
+   "src": "wiki"
+  },
+  "海王星": {
+   "ko": "해왕성",
+   "ro": "haewangseong",
+   "src": "wiki"
+  },
+  "冥王星": {
+   "ko": "명왕성",
+   "ro": "myeongwangseong",
+   "src": "wiki"
+  }
+ },
+ "古董": {
+  "古董": {
+   "ko": "골동품",
+   "ro": "goldongpum",
+   "src": "wiki"
+  },
+  "打字機": {
+   "ko": "타자기",
+   "ro": "tajagi",
+   "src": "wiki"
+  },
+  "唱片": {
+   "ko": "레코드",
+   "ro": "rekodeu",
+   "src": "llm"
+  },
+  "唱片機": {
+   "ko": "레코드",
+   "ro": "rekodeu",
+   "src": "llm"
+  },
+  "留聲機": {
+   "ko": "축음기",
+   "ro": "chugeumgi",
+   "src": "wiki"
+  },
+  "點唱機": {
+   "ko": "주크박스",
+   "ro": "jukeubakseu",
+   "src": "wiki"
+  },
+  "磁帶": {
+   "ko": "자기테이프",
+   "ro": "jagiteipeu",
+   "src": "wiki"
+  },
+  "錄影帶": {
+   "ko": "비디오테이프",
+   "ro": "bidioteipeu",
+   "src": "mymemory"
+  },
+  "錄音帶": {
+   "ko": "카세트테이프",
+   "ro": "kaseteuteipeu",
+   "src": "wiki"
+  },
+  "磁帶機": {
+   "ko": "테이프드라이브",
+   "ro": "teipeudeuraibeu",
+   "src": "wiki"
+  },
+  "底片": {
+   "ko": "필름",
+   "ro": "pilreum",
+   "src": "llm"
+  },
+  "傳呼機": {
+   "ko": "무선호출기",
+   "ro": "museonhochulgi",
+   "src": "wiki"
+  }
+ },
+ "蔬菜": {
+  "蔬菜": {
+   "ko": "채소",
+   "ro": "chaeso",
+   "src": "wiki"
+  },
+  "白蘿蔔": {
+   "ko": "무",
+   "ro": "mu",
+   "src": "wiki"
+  },
+  "甜菜": {
+   "ko": "비트",
+   "ro": "biteu",
+   "src": "wiki"
+  },
+  "高麗菜": {
+   "ko": "양배추",
+   "ro": "yangbaechu",
+   "src": "wiki"
+  },
+  "生菜": {
+   "ko": "상추",
+   "ro": "sangchu",
+   "src": "wiki"
+  },
+  "芹菜": {
+   "ko": "셀러리",
+   "ro": "selreori",
+   "src": "wiki"
+  },
+  "香菜": {
+   "ko": "고수",
+   "ro": "gosu",
+   "src": "wiki"
+  },
+  "韭菜": {
+   "ko": "부추",
+   "ro": "buchu",
+   "src": "wiki"
+  },
+  "黃瓜": {
+   "ko": "오이",
+   "ro": "oi",
+   "src": "wiki"
+  },
+  "冬瓜": {
+   "ko": "동아",
+   "ro": "donga",
+   "src": "wiki"
+  },
+  "南瓜": {
+   "ko": "호박",
+   "ro": "hobak",
+   "src": "wiki"
+  },
+  "馬鈴薯": {
+   "ko": "감자",
+   "ro": "gamja",
+   "src": "wiki"
+  },
+  "芋頭": {
+   "ko": "토란",
+   "ro": "toran",
+   "src": "wiki"
+  },
+  "玉米": {
+   "ko": "옥수수",
+   "ro": "oksusu",
+   "src": "wiki"
+  },
+  "茄子": {
+   "ko": "가지",
+   "ro": "gaji",
+   "src": "wiki"
+  },
+  "苦瓜": {
+   "ko": "여주",
+   "ro": "yeoju",
+   "src": "wiki"
+  },
+  "辣椒": {
+   "ko": "고추",
+   "ro": "gochu",
+   "src": "wiki"
+  },
+  "紅蘿蔔": {
+   "ko": "당근",
+   "ro": "danggeun",
+   "src": "wiki"
+  }
+ },
+ "調味料": {
+  "調味料": {
+   "ko": "조미료",
+   "ro": "jomiryo",
+   "src": "wiki"
+  },
+  "鹽": {
+   "ko": "소금",
+   "ro": "sogeum",
+   "src": "wiki"
+  },
+  "糖": {
+   "ko": "설탕",
+   "ro": "seoltang",
+   "src": "wiki"
+  },
+  "味精": {
+   "ko": "글루탐산나트륨",
+   "ro": "geulrutamsannateuryum",
+   "src": "wiki"
+  },
+  "辣椒粉": {
+   "ko": "고춧가루",
+   "ro": "gochutgaru",
+   "src": "wiki"
+  },
+  "醬油": {
+   "ko": "간장",
+   "ro": "ganjang",
+   "src": "wiki"
+  },
+  "醋": {
+   "ko": "식초",
+   "ro": "sikcho",
+   "src": "wiki"
+  },
+  "番茄醬": {
+   "ko": "케첩",
+   "ro": "kecheop",
+   "src": "wiki"
+  },
+  "芥末醬": {
+   "ko": "머스터드",
+   "ro": "meoseuteodeu",
+   "src": "wiki"
+  },
+  "美乃滋": {
+   "ko": "마요네즈",
+   "ro": "mayonejeu",
+   "src": "wiki"
+  },
+  "塔塔醬": {
+   "ko": "타르타르소스",
+   "ro": "tareutareusoseu",
+   "src": "wiki"
+  },
+  "咖哩": {
+   "ko": "커리",
+   "ro": "keori",
+   "src": "wiki"
+  },
+  "味噌": {
+   "ko": "미소",
+   "ro": "miso",
+   "src": "wiki"
+  },
+  "塔巴斯科辣醬": {
+   "ko": "타바스코소스",
+   "ro": "tabaseukososeu",
+   "src": "wiki"
+  },
+  "果醬": {
+   "ko": "잼",
+   "ro": "jaem",
+   "src": "wiki"
+  },
+  "花生醬": {
+   "ko": "땅콩버터",
+   "ro": "ttangkongbeoteo",
+   "src": "wiki"
+  },
+  "蜂蜜": {
+   "ko": "벌꿀",
+   "ro": "beolkkul",
+   "src": "wiki"
+  },
+  "楓糖漿": {
+   "ko": "단풍당밀",
+   "ro": "danpungdangmil",
+   "src": "wiki"
+  },
+  "酪梨醬": {
+   "ko": "과카몰레",
+   "ro": "gwakamolre",
+   "src": "wiki"
+  },
+  "山葵": {
+   "ko": "고추냉이",
+   "ro": "gochunaengi",
+   "src": "wiki"
+  },
+  "胡椒粉": {
+   "ko": "후추",
+   "ro": "huchu",
+   "src": "wiki"
+  }
+ },
+ "速食": {
+  "速食": {
+   "ko": "패스트푸드",
+   "ro": "paeseuteupudeu",
+   "src": "wiki"
+  },
+  "漢堡": {
+   "ko": "함부르크",
+   "ro": "hambureukeu",
+   "src": "wiki"
+  },
+  "三明治": {
+   "ko": "샌드위치",
+   "ro": "saendeuwichi",
+   "src": "wiki"
+  },
+  "熱狗": {
+   "ko": "핫도그",
+   "ro": "hatdogeu",
+   "src": "wiki"
+  },
+  "披薩": {
+   "ko": "피자",
+   "ro": "pija",
+   "src": "wiki"
+  },
+  "薯條": {
+   "ko": "감자튀김",
+   "ro": "gamjatwigim",
+   "src": "wiki"
+  },
+  "洋芋片": {
+   "ko": "감자칩",
+   "ro": "gamjachip",
+   "src": "wiki"
+  },
+  "炸雞": {
+   "ko": "닭튀김",
+   "ro": "daktwigim",
+   "src": "wiki"
+  },
+  "雞塊": {
+   "ko": "치킨너겟",
+   "ro": "chikinneoget",
+   "src": "wiki"
+  }
+ },
+ "日本料理": {
+  "日本料理": {
+   "ko": "일본요리",
+   "ro": "ilbonyori",
+   "src": "wiki"
+  },
+  "壽司": {
+   "ko": "스시",
+   "ro": "seusi",
+   "src": "wiki"
+  },
+  "生魚片": {
+   "ko": "회",
+   "ro": "hoe",
+   "src": "wiki"
+  },
+  "章魚燒": {
+   "ko": "타코야끼",
+   "ro": "takoyakki",
+   "src": "wiki"
+  },
+  "壽喜燒": {
+   "ko": "스키야키",
+   "ro": "seukiyaki",
+   "src": "wiki"
+  },
+  "大阪燒": {
+   "ko": "오코노미야키",
+   "ro": "okonomiyaki",
+   "src": "wiki"
+  },
+  "鐵板燒": {
+   "ko": "뎃판야키",
+   "ro": "detpanyaki",
+   "src": "wiki"
+  },
+  "茶碗蒸": {
+   "ko": "자완무시",
+   "ro": "jawanmusi",
+   "src": "wiki"
+  },
+  "關東煮": {
+   "ko": "오뎅",
+   "ro": "odeng",
+   "src": "wiki"
+  },
+  "拉麵": {
+   "ko": "납면",
+   "ro": "napmyeon",
+   "src": "wiki"
+  },
+  "烏龍麵": {
+   "ko": "우동",
+   "ro": "udong",
+   "src": "wiki"
+  },
+  "蕎麥麵": {
+   "ko": "소바",
+   "ro": "soba",
+   "src": "wiki"
+  },
+  "味噌湯": {
+   "ko": "미소시루",
+   "ro": "misosiru",
+   "src": "wiki"
+  },
+  "甜不辣": {
+   "ko": "사쓰마아게",
+   "ro": "sasseumaage",
+   "src": "wiki"
+  },
+  "蓋飯": {
+   "ko": "가이판",
+   "ro": "gaipan",
+   "src": "wiki"
+  },
+  "玉子燒": {
+   "ko": "다마고야키",
+   "ro": "damagoyaki",
+   "src": "wiki"
+  },
+  "便當": {
+   "ko": "도시락",
+   "ro": "dosirak",
+   "src": "wiki"
+  }
+ },
+ "樂器": {
+  "樂器": {
+   "ko": "악기",
+   "ro": "akgi",
+   "src": "wiki"
+  },
+  "鋼琴": {
+   "ko": "피아노",
+   "ro": "piano",
+   "src": "wiki"
+  },
+  "小提琴": {
+   "ko": "바이올린",
+   "ro": "baiolrin",
+   "src": "wiki"
+  },
+  "中提琴": {
+   "ko": "비올라",
+   "ro": "biolra",
+   "src": "wiki"
+  },
+  "羽管鍵琴": {
+   "ko": "하프시코드",
+   "ro": "hapeusikodeu",
+   "src": "wiki"
+  },
+  "吉他": {
+   "ko": "기타",
+   "ro": "gita",
+   "src": "wiki"
+  },
+  "小號": {
+   "ko": "트럼펫",
+   "ro": "teureompet",
+   "src": "wiki"
+  },
+  "長號": {
+   "ko": "트롬본",
+   "ro": "teurombon",
+   "src": "wiki"
+  },
+  "手風琴": {
+   "ko": "아코디언",
+   "ro": "akodieon",
+   "src": "wiki"
+  },
+  "管風琴": {
+   "ko": "파이프오르간",
+   "ro": "paipeuoreugan",
+   "src": "wiki"
+  },
+  "大提琴": {
+   "ko": "첼로",
+   "ro": "chelro",
+   "src": "wiki"
+  },
+  "貝斯": {
+   "ko": "베이스",
+   "ro": "beiseu",
+   "src": "wiki"
+  },
+  "直笛": {
+   "ko": "리코더",
+   "ro": "rikodeo",
+   "src": "wiki"
+  },
+  "單簧管": {
+   "ko": "클라리넷",
+   "ro": "keulrarinet",
+   "src": "wiki"
+  },
+  "雙簧管": {
+   "ko": "오보에",
+   "ro": "oboe",
+   "src": "wiki"
+  },
+  "法國號": {
+   "ko": "호른",
+   "ro": "horeun",
+   "src": "wiki"
+  },
+  "口琴": {
+   "ko": "하모니카",
+   "ro": "hamonika",
+   "src": "wiki"
+  },
+  "鼓": {
+   "ko": "북",
+   "ro": "buk",
+   "src": "wiki"
+  },
+  "木琴": {
+   "ko": "실로폰",
+   "ro": "silropon",
+   "src": "wiki"
+  },
+  "爵士鼓": {
+   "ko": "드럼세트",
+   "ro": "deureomseteu",
+   "src": "wiki"
+  },
+  "低音提琴": {
+   "ko": "콘트라베이스",
+   "ro": "konteurabeiseu",
+   "src": "wiki"
+  },
+  "豎琴": {
+   "ko": "하프",
+   "ro": "hapeu",
+   "src": "wiki"
+  },
+  "烏克麗麗": {
+   "ko": "우쿨렐레",
+   "ro": "ukulrelre",
+   "src": "wiki"
+  },
+  "班卓琴": {
+   "ko": "밴조",
+   "ro": "baenjo",
+   "src": "wiki"
+  },
+  "曼陀林": {
+   "ko": "만돌린",
+   "ro": "mandolrin",
+   "src": "wiki"
+  },
+  "橫笛": {
+   "ko": "플루트",
+   "ro": "peulruteu",
+   "src": "wiki"
+  },
+  "大號": {
+   "ko": "튜바",
+   "ro": "tyuba",
+   "src": "wiki"
+  },
+  "薩克斯風": {
+   "ko": "색소폰",
+   "ro": "saeksopon",
+   "src": "wiki"
+  },
+  "卡祖笛": {
+   "ko": "카주",
+   "ro": "kaju",
+   "src": "wiki"
+  },
+  "口風琴": {
+   "ko": "멜로디언",
+   "ro": "melrodieon",
+   "src": "wiki"
+  },
+  "迪吉里杜管": {
+   "ko": "디저리두",
+   "ro": "dijeoridu",
+   "src": "wiki"
+  },
+  "鈴鼓": {
+   "ko": "탬버린",
+   "ro": "taembeorin",
+   "src": "wiki"
+  },
+  "三角鐵": {
+   "ko": "트라이앵글",
+   "ro": "teuraiaenggeul",
+   "src": "wiki"
+  },
+  "沙鈴": {
+   "ko": "마라카스",
+   "ro": "marakaseu",
+   "src": "wiki"
+  },
+  "鈸": {
+   "ko": "심벌즈",
+   "ro": "simbeoljeu",
+   "src": "wiki"
+  }
+ }
+}
