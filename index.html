@@ -10,9 +10,14 @@ a{text-decoration:none;color:inherit}
 /* 2026-12-09 孝瓏「中間好像被束縛住」→ 數字頁不限 1200px，跟著螢幕寬度展開 */
 html[data-u4wide] .wrap{max-width:1760px!important}
 /* 2026-12-11 孝瓏：主頁卡片左右不要被束縛、卡片放大但維持每列 5 個 */
-.wrap{max-width:none!important;width:calc(100% - 24px)!important;margin:0 auto}
-@media(min-width:1000px){body{padding-left:24px;padding-right:24px}}
-@media(min-width:1000px){#topicGrid{grid-template-columns:repeat(5,1fr)!important;gap:14px}}
+/* ⚠️ 頁眉載入器會注入 music-library/style.css，裡面 .wrap{max-width:960px} 特異度比本頁 .wrap 高（後載入）
+   → 用 html body .wrap 提高特異度才能壓過，否則內容一直卡在 960px 中間 */
+html body .wrap{max-width:none!important;width:auto!important;margin:0!important;padding:0 12px!important}
+html body main.wrap,html body div.wrap{max-width:none!important;margin-left:0!important;margin-right:0!important;transform:none!important}
+body{max-width:none!important}
+.wrap{max-width:none!important;width:auto!important;margin:0!important;padding:0 12px!important}
+@media(min-width:1000px){#topicGrid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:14px}}
+@media(min-width:1000px){.card{aspect-ratio:1/1}}
 @media(max-width:999px){#topicGrid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))!important}}
 h1{font-size:26px;text-align:center;margin:10px 0 4px;color:#1f6b3a}
 .sub{text-align:center;color:#6b8a77;font-size:13px;margin-bottom:18px}
