@@ -10,7 +10,8 @@ a{text-decoration:none;color:inherit}
 /* 2026-12-09 孝瓏「中間好像被束縛住」→ 數字頁不限 1200px，跟著螢幕寬度展開 */
 html[data-u4wide] .wrap{max-width:1760px!important}
 /* 2026-12-11 孝瓏：主頁卡片左右不要被束縛、卡片放大但維持每列 5 個 */
-.wrap{max-width:min(1560px,calc(100vw - 32px))!important}
+.wrap{max-width:none!important;width:calc(100% - 24px)!important;margin:0 auto}
+@media(min-width:1000px){body{padding-left:24px;padding-right:24px}}
 @media(min-width:1000px){#topicGrid{grid-template-columns:repeat(5,1fr)!important;gap:14px}}
 @media(max-width:999px){#topicGrid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))!important}}
 h1{font-size:26px;text-align:center;margin:10px 0 4px;color:#1f6b3a}
