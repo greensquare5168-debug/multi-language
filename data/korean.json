@@ -2287,9 +2287,9 @@
    "src": "llm"
   },
   "人力車": {
-   "ko": "인력거",
-   "ro": "inryeokgeo",
-   "src": "mymemory"
+   "ko": "인력차",
+   "ro": "inryeokcha",
+   "src": "llm"
   },
   "馬車": {
    "ko": "마차",
