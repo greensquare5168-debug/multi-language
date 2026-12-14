@@ -1992,9 +1992,9 @@
    "src": "llm"
   },
   "吊卡車": {
-   "ko": "호이스트트럭",
-   "ro": "hoiseuteuteureok",
-   "src": "mymemory"
+   "ko": "크레인",
+   "ro": "keurein",
+   "src": "llm"
   },
   "警車": {
    "ko": "경찰차",
