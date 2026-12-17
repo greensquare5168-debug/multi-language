@@ -21,8 +21,8 @@
   var panel = document.createElement('div');
   panel.style.cssText = 'position:absolute;left:0;top:100%;margin-top:6px;min-width:190px;background:#fff;border:1px solid #e3ecf3;border-radius:10px;box-shadow:0 8px 22px rgba(16,24,40,.14);padding:6px;display:none;z-index:120';
   [
-    ['圖書館音樂研究所', 'https://greensquare5168-debug.github.io/music-library/index.html'],
-    ['知識補給站', 'https://greensquare5168-debug.github.io/music-library/%E7%9F%A5%E8%AD%98%E8%A3%9C%E7%B5%A6%E7%AB%99/index.html']
+    ['圖書館音樂研究所', 'https://greensquare5168-debug.github.io/Knowledge-platform.com/index.html'],
+    ['知識補給站', 'https://greensquare5168-debug.github.io/Knowledge-platform.com/%E7%9F%A5%E8%AD%98%E8%A3%9C%E7%B5%A6%E7%AB%99/index.html']
   ].forEach(function (it) {
     var a = document.createElement('a');
     a.href = it[1];
