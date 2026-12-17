@@ -4,7 +4,7 @@
         → 已登入：藏掉「登入 | 註冊」，換成「名字 ▾」（點開：個人資料 / 登出）
         → 未登入：維持原本的「登入 | 註冊」 */
 (function () {
-  var MAIN = 'https://greensquare5168-debug.github.io/Knowledge-platform.com/';
+  var MAIN = 'https://greensquare5168-debug.github.io/library-music-lab/';
 
   function u4SessionFrom(o) {
     if (!o || typeof o !== 'object') return null;
